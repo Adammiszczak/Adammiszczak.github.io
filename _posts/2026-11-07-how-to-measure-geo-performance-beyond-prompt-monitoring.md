@@ -15,6 +15,11 @@ locale: "en_US"
 permalink: "/articles/how-to-measure-geo-performance-beyond-prompt-monitoring"
 author: {"name": "Adam Miszczak", "url": "https://adammiszczak.github.io/about-me/"}
 image_alt: "Cyan data streams connect Search Console, Bing Webmaster, Merchant Center, Clarity and OpenAI marked WIP to visibility, citations, referrals, user behaviour and business impact."
+essence: >-
+  Prompt monitoring captures a designed test set, not the full AI Search experience or its
+  business result. Combine provider analytics, synthetic tests, crawl observations, referrals,
+  and conversions, and report each with its method and limits so teams can choose what to
+  investigate or invest in next.
 ---
 
 Prompt monitoring has become one of the default ways to measure GEO.

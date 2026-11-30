@@ -323,6 +323,10 @@ def validate!
     fail_check("#{label} article must use layout: article and section: articles.") unless data["layout"] == "article" && data["section"] == "articles"
     fail_check("#{label} article must include categories: [articles].") unless data["categories"] == ["articles"]
     fail_check("#{label} title and description are required.") unless [data["title"], data["description"]].all? { |value| value.is_a?(String) && !value.strip.empty? }
+    essence = data["essence"]
+    fail_check("#{label} article must include a non-empty decision summary in essence.") unless essence.is_a?(String) && !essence.strip.empty?
+    essence_word_count = essence.split.size
+    fail_check("#{label} essence should contain 20–80 words; found #{essence_word_count}.") unless essence_word_count.between?(20, 80)
     fail_check("#{label} article title must not contain an em dash.") if data["title"].include?("—")
     fail_check("#{label} article must not have an empty body.") if post[:body].strip.empty?
     fail_check("#{label} article headings must not contain an em dash.") if post[:body].match?(/^\s{0,3}\#{1,6}.*—/)
@@ -333,6 +337,7 @@ def validate!
     expected_author_path = language == "pl" ? "/pl/o-mnie/" : "/about-me/"
     fail_check("#{label} article author URL must follow the localized site route.") unless data.dig("author", "url") == "https://adammiszczak.github.io#{expected_author_path}"
   end
+  fail_check("English and Polish essence values must be localized separately.") if en_data["essence"] == pl_data["essence"]
   fail_check("Polish metadata must use locale: pl_PL.") unless pl_data["locale"] == "pl_PL"
   fail_check("English locale, when explicit, must be en_US.") if en_data["locale"] && en_data["locale"] != "en_US"
   fail_check("English and Polish image_alt text must be localized separately.") if en_data["image_alt"] == pl_data["image_alt"]

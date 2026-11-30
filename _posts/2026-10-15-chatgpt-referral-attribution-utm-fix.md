@@ -17,6 +17,11 @@ image_alt: "Chart by Cedric Huesler showing ChatGPT-attributed visits falling as
 image_caption: "Source: Cedric Huesler, reporting Adobe Brand Visibility telemetry. The chart notes a sample of about 500 pages and describes the comparison as directional."
 linkedin_url: "https://www.linkedin.com/feed/update/urn:li:activity:7516785204255125505/"
 substack_url: "https://substack.com/@adammiszczak/note/c-362349160"
+essence: >-
+  Before interpreting a fall in ChatGPT referrals as lost demand, audit UTM tagging, referrer
+  handling, and Direct traffic classification. The reported October 2026 fix may restore future
+  attribution, but cannot recover uncaptured historical visits; compare the affected period with
+  internal logs and analytics before changing channel investment.
 ---
 
 {% capture update_note %}

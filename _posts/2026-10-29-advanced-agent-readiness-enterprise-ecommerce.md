@@ -15,6 +15,11 @@ image: "/assets/img/articles/agent-readiness-safe-task-completion.jpg"
 image_alt: "Diagram of agent actions branching through latency, safe retries, stale state, partial failure, recovery and human confirmation toward safe task completion."
 linkedin_url: "https://lnkd.in/p/dcfjqVEP"
 substack_url: "https://amiszczak.substack.com/p/advanced-agent-readiness-for-enterprise"
+essence: >-
+  Agent readiness should be tested beyond the successful path. Before exposing purchase actions,
+  teams need to handle latency, stale state, partial failure, retries, recovery, and human
+  confirmation; measure safe task completion and operating cost, then roll out with clear
+  ownership and rollback criteria.
 ---
 
 ## Can your website handle an agent that is uncertain?

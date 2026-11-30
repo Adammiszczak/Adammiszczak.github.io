@@ -1,5 +1,6 @@
 _site
 .automation/
+logs_*/
 gha-creds-*.json
 .sass-cache
 .jekyll-metadata

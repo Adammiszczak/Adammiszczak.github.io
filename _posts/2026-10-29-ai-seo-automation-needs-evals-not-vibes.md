@@ -15,6 +15,11 @@ image: "/assets/img/articles/seo-geo-evaluation-dashboard.jpg"
 image_alt: "Laptop showing evaluation scores beside an AI SEO/GEO headline and a prompt, run, evaluate, deploy and improve workflow."
 linkedin_url: "https://lnkd.in/p/d39ejTD3"
 substack_url: "https://amiszczak.substack.com/p/ai-seo-automation-needs-evals-not"
+essence: >-
+  Automation that changes SEO content needs release gates that test factuality, source fidelity,
+  protected content, and output quality. Start with representative examples and evaluate
+  failures before scaling; use thresholds to decide when AI can draft, when a human must review,
+  and when a workflow should stop.
 ---
 
 If AI is creating, updating or making decisions about SEO content, evaluation needs to become part of the operating model.

@@ -15,6 +15,11 @@ locale: "en_US"
 permalink: "/articles/no-chatgpt-app-you-may-lose-more-than-traffic"
 author: {"name": "Adam Miszczak", "url": "https://adammiszczak.github.io/about-me/"}
 image_alt: "ChatGPT, Gemini and Claude icons connect through cyan data streams to find, compare, check availability and book or buy actions."
+essence: >-
+  Decide whether a ChatGPT app is worth building by assessing reusable service capabilities,
+  safe actions, user need, and measurable task outcomes, not referral traffic alone. An agent
+  integration can improve access to services, but platform presence does not guarantee adoption,
+  conversions, or incremental revenue.
 ---
 
 That sounds intentionally provocative. But the interesting part is not really the traffic.

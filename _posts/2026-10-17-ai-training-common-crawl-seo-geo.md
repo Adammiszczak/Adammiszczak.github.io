@@ -21,6 +21,11 @@ image_alt: "Editorial graphic reading 'BLOCK TRAINING. LOSE TRAFFIC?' and 'TRAIN
 image_caption: "Training access and AI search are different mechanisms. AI-generated editorial illustration."
 linkedin_url: "https://lnkd.in/p/dNU6TCT3"
 substack_url: "https://adammiszczak.substack.com/p/let-ai-train-on-your-website-or-lose"
+essence: >-
+  For teams deciding how to manage AI crawler access, separate training crawlers from search and
+  user agents, and assess each against data-use policy, discovery needs, and infrastructure
+  cost. The article outlines possible strategic benefits, but training access alone does not
+  guarantee retrieval, citations, referrals, or sales.
 ---
 
 **"Let AI train on your website. Or lose traffic."**

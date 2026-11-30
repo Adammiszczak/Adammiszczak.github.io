@@ -16,6 +16,12 @@ image_alt: "Photo of a Google Search Central Live Barcelona slide introducing co
 image_caption: "A Google Search Central Live Barcelona slide on conversational attributes."
 linkedin_url: https://lnkd.in/p/dhztAFTU
 substack_url: https://substack.com/@adammiszczak/note/c-357565684
+essence: >-
+  For e-commerce teams deciding where to invest in AI-assisted product discovery, treat Merchant
+  Center feeds, product structured data, and visible page content as one data contract. Assign
+  owners for consistency and freshness across variants and markets, and measure eligibility,
+  visibility, and downstream outcomes separately; no single field guarantees placement or
+  citations.
 ---
 
 E-commerce SEO is becoming a product data problem, not just an HTML problem.

@@ -14,6 +14,10 @@ date: "YYYY-MM-DD HH:MM:SS +0000"
 
 description: "A concise and factual summary of the article and its practical takeaway."
 
+# Visible decision summary shown below the lead image. Derive this from the full article.
+essence: >-
+  State the decision the article informs, its strongest supported takeaway, and a practical implication in 1–3 sentences.
+
 section: articles
 
 categories:

@@ -22,6 +22,11 @@ substack_url: "https://amiszczak.substack.com/p/seo-and-geo-should-work-as-a-sys
 author:
   name: Adam Miszczak
   url: https://adammiszczak.github.io/about-me/
+essence: >-
+  Treat SEO and GEO as connected parts of a customer journey, not isolated visibility programs.
+  Align Search, Product, Paid, CRM, and Commercial around reliable information and shared
+  measures; use the evidence to decide which discovery gaps to fix and where cross-channel
+  investment can improve qualified demand.
 ---
 
 *Connecting search, AI discovery and marketing channels around the customer journey and measurable business value.*

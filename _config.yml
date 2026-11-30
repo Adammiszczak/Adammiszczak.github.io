@@ -46,3 +46,4 @@ defaults:
       sitemap: false
 exclude:
   - testsite
+  - logs_*

@@ -17,6 +17,11 @@ image_alt: "OpenAI product-feed specification showing the is_eligible_search fla
 image_caption: "The OpenAI product specification separates search eligibility from guaranteed visibility."
 linkedin_url: "https://lnkd.in/p/dQ3DHgtG"
 substack_url: "https://substack.com/@adammiszczak/note/c-358921633"
+essence: >-
+  An OpenAI product feed is a discovery input, not a placement or sales promise. Before scaling,
+  check item eligibility and data freshness, resolve product destination URLs, preserve price
+  and availability accuracy, and use stable attribution to compare qualified referrals and
+  commerce outcomes across markets.
 ---
 
 OpenAI and ChatGPT product feeds are not just for ads. They are another reason to treat product data as part of an enterprise e-commerce search and discovery system.

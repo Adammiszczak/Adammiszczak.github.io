@@ -15,6 +15,11 @@ permalink: "/articles/seo-geo-needs-an-agent-layer"
 description: "Why e-commerce agent readiness requires semantic HTML, accessible state, consistent product data and task-completion testing across Product and Engineering."
 author: {"name": "Adam Miszczak", "url": "https://adammiszczak.github.io/about-me/"}
 image_alt: "Five-stage shopping diagram showing search, shoe and size selection, availability and price, basket confirmation, and checkout."
+essence: >-
+  Discovery alone does not complete an e-commerce task: agents also need reliable product facts,
+  accessible controls, and safe, testable interactions. Product and Engineering teams should map
+  the purchase journey, identify failure states, and verify task completion before investing in
+  agent-facing features.
 ---
 
 Being discoverable is no longer enough. Websites increasingly need to be understandable, operable and testable by AI agents.

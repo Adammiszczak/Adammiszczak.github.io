@@ -17,6 +17,11 @@ image: /assets/img/articles/ai-bot-observability-data-streams.jpg
 image_alt: "Editorial graphic showing request, status-code, URL, category and market data streams converging toward visibility, revenue and platform-health measures."
 linkedin_url: "https://lnkd.in/p/djfy5a_b"
 substack_url: "https://amiszczak.substack.com/p/beyond-prompt-monitoring"
+essence: >-
+  For a large e-commerce site, bot logs reveal request and response behavior, not whether a
+  shopper saw or acted on an AI recommendation. Segment verified user agents, URLs, HTTP
+  outcomes, and markets, then connect them carefully with visibility and commerce data to
+  prioritize crawl issues without treating crawl volume as demand.
 ---
 
 *Why AI bot observability matters for SEO and GEO.*

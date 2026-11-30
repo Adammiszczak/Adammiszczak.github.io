@@ -15,6 +15,11 @@ image: "/assets/img/articles/brand-evidence-reviews-products-delivery.png"
 image_alt: "Cyan connections link a crown with review, community, article, parcel and delivery icons beside a search panel and the title “Brand is becoming a GEO asset”."
 linkedin_url: "https://lnkd.in/p/dGhfipGV"
 substack_url: "https://amiszczak.substack.com/p/brand-is-becoming-a-geo-asset"
+essence: >-
+  Brand representation across reviews, mentions, product data, and customer experience shapes
+  the evidence available about a retailer, but no single signal proves AI visibility or causes
+  sales. Map real shopper questions to public evidence, correct factual gaps, and measure
+  recommendations, referrals, and commerce outcomes separately.
 ---
 
 GEO is not only about making pages retrievable. It is increasingly about making the brand understandable, credible and consistently represented across the wider web.

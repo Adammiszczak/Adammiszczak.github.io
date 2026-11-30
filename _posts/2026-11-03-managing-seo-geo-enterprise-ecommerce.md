@@ -15,6 +15,11 @@ locale: "en_US"
 permalink: "/articles/managing-seo-geo-enterprise-ecommerce"
 author: {"name": "Adam Miszczak", "url": "https://adammiszczak.github.io/about-me/"}
 image_alt: "Eight teams connect to a central shopping cart: SEO/GEO, Product, Engineering, Data, Merchandising, Content/Brand, Markets and Analytics."
+essence: >-
+  Enterprise SEO and GEO need an operating model that assigns ownership across platform teams,
+  markets, product data, and measurement. Prioritize shared technical capabilities and high-
+  value market needs, then use business outcomes and implementation cost to decide what to
+  scale, change, or stop.
 ---
 
 Enterprise SEO/GEO is not a bigger backlog. It is an operating model connecting search, AI discovery, product data, engineering, markets and business value.

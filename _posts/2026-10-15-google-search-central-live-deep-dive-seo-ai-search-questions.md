@@ -18,6 +18,11 @@ image_alt: "Slido screen at Google Search Central Live Deep Dive Europe 2026 in 
 image_caption: "Questions from the Slido Q&A at Google Search Central Live Deep Dive Europe 2026."
 linkedin_url: "https://lnkd.in/p/disgpEvQ"
 substack_url: "https://substack.com/@adammiszczak/note/c-354362248"
+essence: >-
+  Enterprise teams should use Google's published guidance to separate what is documented from
+  what remains unknown in AI Search. Validate crawling, indexing, product data, structured data,
+  and reporting fundamentals first, then assign owners to unresolved questions instead of
+  treating event answers as ranking guarantees.
 ---
 
 Google Search Central Live Deep Dive Europe 2026 in Barcelona was an energizing opportunity to discuss how search is changing with people who work on Google Search every day. I was glad to put questions directly to Search team members including John Mueller and Gary Illyes, and to hear the discussion around topics that matter to enterprise e-commerce.

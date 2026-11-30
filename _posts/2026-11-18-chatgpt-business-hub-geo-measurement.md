@@ -15,6 +15,11 @@ image: "/assets/img/articles/business-hub-geo-measurement.png"
 image_alt: "Diagram connecting Business Hub mentions, clicks and topics to competitors, share of voice, scenario tests, cross-platform monitoring and revenue."
 linkedin_url: "https://lnkd.in/p/dh6RdPxb"
 substack_url: "https://amiszczak.substack.com/p/chatgpt-business-hub-adds-a-new-first"
+essence: >-
+  ChatGPT Business Hub adds first-party reporting for website references and clicks, which can
+  validate some GEO activity but not every mention or transaction. Combine it with independent
+  scenario testing and commerce analytics, verify definitions and coverage, and use the results
+  to prioritize improvements without treating citations as revenue.
 ---
 
 OpenAI now gives businesses native visibility and click data. That strengthens the GEO measurement stack, but it does not replace independent AI monitoring.

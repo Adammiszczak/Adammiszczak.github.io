@@ -22,6 +22,11 @@ substack_url: "https://adammiszczak.substack.com/p/ai-prompt-monitoring-is-broke
 author:
   name: Adam Miszczak
   url: https://adammiszczak.github.io/about-me/
+essence: >-
+  API prompt checks are a controlled sample, not a full measure of what customers see in an AI
+  product. Pair repeatable benchmarks with realistic multi-turn browser tasks, observed
+  citations, and downstream referral and conversion data, then state which decisions each signal
+  can support.
 ---
 
 *A repeatable API benchmark can still miss the AI experience your customers actually see.*

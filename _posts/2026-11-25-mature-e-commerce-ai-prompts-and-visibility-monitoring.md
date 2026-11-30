@@ -15,6 +15,11 @@ image: "/assets/img/articles/ai-visibility-monitoring-framework.png"
 image_alt: "Diagram linking seven AI products and modes to search and discovery, shopping recommendations and agent actions, alongside metrics and alerts."
 linkedin_url: "https://lnkd.in/p/dx5DRp-R"
 substack_url: "https://amiszczak.substack.com/p/mature-e-commerce-ai-prompts-and-visibility-monitoring"
+essence: >-
+  An e-commerce AI monitor should test shopper tasks, product recommendations, shopping results,
+  and agent actions across repeatable scenarios. Connect responses to current catalogue facts
+  and observed task outcomes, report changes by market and engine, and use the evidence to
+  prioritize product, data, or experience fixes.
 ---
 
 One prompt, one answer and one visibility score are no longer enough. What should a serious AI / Prompt monitor measure?

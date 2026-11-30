@@ -25,6 +25,7 @@ en:
   substack_publication: Read on Substack
   github_repository: View the website repository on GitHub
   article_label: Article
+  article_essence_label: Decision summary
   by: By
   explore_articles: Explore articles
   connect_linkedin: Connect on LinkedIn
@@ -82,6 +83,7 @@ pl:
   substack_publication: Czytaj na Substacku
   github_repository: Zobacz repozytorium strony w serwisie GitHub
   article_label: Artykuł
+  article_essence_label: Podsumowanie dla decydentów
   by: "Autor:"
   explore_articles: Zobacz artykuły
   connect_linkedin: Skontaktuj się na LinkedIn

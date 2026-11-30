@@ -12,6 +12,7 @@ layout: default
     <p class="post-meta">{{ copy.by }} <a href="{{ routes.about | relative_url }}">Adam Miszczak</a></p>
     {% if page.tags %}<p class="tag-list">{% for tag in page.tags %}{% assign localized_tag = copy.tags[tag] | default: tag | replace: "-", " " %}<span>{{ localized_tag }}</span>{% endfor %}</p>{% endif %}
     {% if page.image %}{% assign image_path = page.image.path | default: page.image %}{% assign image_alt = page.image.alt | default: page.image_alt | default: page.title %}<figure class="article-hero-image"><img src="{{ image_path | relative_url }}" alt="{{ image_alt | escape }}"><figcaption>{{ page.image_caption | default: image_alt | default: page.title | escape }}</figcaption></figure>{% endif %}
+    {% if page.essence %}<aside class="article-essence" aria-label="{{ copy.article_essence_label | escape }}"><p class="article-essence-label">{{ copy.article_essence_label | escape }}</p><p class="article-essence-copy">{{ page.essence | escape }}</p></aside>{% endif %}
   </header>
   <div class="prose">{{ content }}</div>
   <details class="article-toc" data-article-toc open>

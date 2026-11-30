@@ -15,6 +15,11 @@ title: "llms.txt Is Not the New robots.txt"
 permalink: "/articles/llmstxt-is-not-the-new-robotstxt"
 description: "What llms.txt does, how providers use it for documentation, and why agent navigation differs from crawler control and AI Search visibility."
 image_alt: "Diagram contrasting llms.txt as a site guide for AI agents with robots.txt crawler-access controls, linked to website resources."
+essence: >-
+  Do not replace robots.txt or SEO controls with llms.txt. First decide whether the file helps a
+  defined documentation or agent-navigation task; verify which provider supports it, then
+  measure task completion. It does not control crawling, guarantee AI citations, or substitute
+  for accessible pages and normal discovery.
 ---
 
 What the file actually does, what belongs inside it, what AI providers support, and why Google can check it in Lighthouse while ignoring it in Search

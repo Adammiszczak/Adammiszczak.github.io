@@ -15,6 +15,11 @@ image: "/assets/img/articles/multi-index-search-data-streams.jpg"
 image_alt: "Graphic reading “AI PROVIDERS CAN’T RENT SEARCH FOREVER”, with data streams from five sources converging into one path."
 linkedin_url: "https://lnkd.in/p/dGpiAK-h"
 substack_url: "https://amiszczak.substack.com/p/ai-providers-cant-rent-search-forever"
+essence: >-
+  Search infrastructure can shape what AI products retrieve, so enterprise teams should map each
+  provider's current index and data dependencies before drawing conclusions from model outputs.
+  Keep crawling, indexing, retrieval, citations, and referral measurement distinct, and avoid
+  building an SEO plan around one provider's stated access path.
 ---
 
 Search infrastructure is becoming a competitive layer in AI - and Google’s restrictions on automated SERP access make that dependency increasingly visible.

@@ -21,6 +21,11 @@ image_alt: "Dark report graphic presenting the PromptEye study E-commerce in AI 
 image_caption: "Report visual by PromptEye and Altavia Kamikaze + K2, from the study E-commerce in AI shopping recommendations in Poland."
 linkedin_url: "https://www.linkedin.com/in/adam-miszczak/"
 substack_url: "https://amiszczak.substack.com/p/ai-visibility-is-not-one-ranking"
+essence: >-
+  An AI visibility score cannot tell a retailer whether recommendations match a shopper's task.
+  Segment measurement by category, product need, and question type, inspect the underlying
+  responses and study methodology, then use the gaps to prioritize market-specific content and
+  product-information work.
 ---
 
 AI visibility is often compressed into a single score, position or share of voice. That can be useful as a summary, but it hides the questions that matter to a shopper: what are they trying to do, what does the AI recommend, and does that recommendation change when the need becomes more specific?
