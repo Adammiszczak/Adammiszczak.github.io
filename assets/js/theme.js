@@ -16,6 +16,26 @@
 
   updateControls(root.dataset.theme || 'light');
 
+  const menuToggle = document.querySelector('[data-menu-toggle]');
+  const siteNavigation = document.querySelector('[data-site-navigation]');
+  if (menuToggle && siteNavigation) {
+    const mobileMenu = window.matchMedia('(max-width: 980px)');
+    const updateMenu = () => {
+      if (!mobileMenu.matches) {
+        siteNavigation.classList.remove('is-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      }
+    };
+    menuToggle.addEventListener('click', () => {
+      const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? menuToggle.dataset.openLabel : menuToggle.dataset.closeLabel);
+      siteNavigation.classList.toggle('is-open', !isOpen);
+    });
+    mobileMenu.addEventListener('change', updateMenu);
+    updateMenu();
+  }
+
   toggles.forEach((toggle) => {
     toggle.addEventListener('click', () => {
       const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';

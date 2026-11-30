@@ -50,7 +50,11 @@
         <span class="brand-tagline">{{ copy.tagline }}</span>
       </a>
       <div class="site-header-tools">
-        <nav aria-label="{{ navigation.aria_label }}">
+        <button class="menu-toggle" type="button" data-menu-toggle data-open-label="{{ copy.open_menu }}" data-close-label="{{ copy.close_menu }}" aria-controls="site-navigation" aria-expanded="false" aria-label="{{ copy.open_menu }}">
+          <span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="menu-toggle-label">{{ copy.menu }}</span>
+        </button>
+        <nav id="site-navigation" aria-label="{{ navigation.aria_label }}" data-site-navigation>
           <ul class="site-nav">
             {% for item in navigation.items %}
             <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a></li>
