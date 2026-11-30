@@ -7,6 +7,8 @@ en:
       url: /about-me/
     - title: Recommendations
       url: /recommendations/
+    - title: Research
+      url: /research/
     - title: Articles
       url: /articles/
     - title: History
@@ -20,5 +22,7 @@ pl:
       url: /pl/o-mnie/
     - title: Rekomendacje
       url: /pl/rekomendacje/
+    - title: Badania
+      url: /pl/badania/
     - title: Artykuły
       url: /pl/artykuly/

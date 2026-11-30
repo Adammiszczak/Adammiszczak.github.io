@@ -10,6 +10,10 @@ recommendations:
   en: /recommendations/
   pl: /pl/rekomendacje/
   x_default: /recommendations/
+research_contributions:
+  en: /research/
+  pl: /pl/badania/
+  x_default: /research/
 articles_archive:
   en: /articles/
   pl: /pl/artykuly/
@@ -94,3 +98,7 @@ ecommerce_ai_visibility_monitoring:
   en: /articles/mature-e-commerce-ai-prompts-and-visibility-monitoring
   pl: /pl/artykuly/monitorowanie-widocznosci-w-ai-dla-e-commerce
   x_default: /articles/mature-e-commerce-ai-prompts-and-visibility-monitoring
+ai_visibility_report_contribution:
+  en: /articles/ai-visibility-is-not-one-ranking
+  pl: /pl/artykuly/widocznosc-ai-to-nie-jeden-ranking
+  x_default: /articles/ai-visibility-is-not-one-ranking
