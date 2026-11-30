@@ -1,6 +1,7 @@
 ---
 layout: main-page
 translation_key: home
+permalink: /
 title: Enterprise SEO, GEO & AI Search | Adam Miszczak
 description: Senior SEO specialist working across international enterprise e-commerce, technical SEO, product discovery, GEO and AI Search.
 hero_eyebrow: Adam Miszczak · Enterprise SEO, GEO & AI Search

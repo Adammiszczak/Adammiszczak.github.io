@@ -5,6 +5,8 @@ en:
       url: /
     - title: About
       url: /about-me/
+    - title: Recommendations
+      url: /recommendations/
     - title: Articles
       url: /articles/
     - title: History
@@ -16,5 +18,7 @@ pl:
       url: /pl/
     - title: O mnie
       url: /pl/o-mnie/
+    - title: Rekomendacje
+      url: /pl/rekomendacje/
     - title: Artykuły
       url: /pl/artykuly/

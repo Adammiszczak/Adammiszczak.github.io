@@ -4,6 +4,7 @@ This repository contains Adam Miszczak's Jekyll technical blog and research lab.
 
 ## Site structure
 
+- Main page source files are grouped under `pages/en/` and `pages/pl/`. Their explicit `permalink` values preserve the public routes independently of the source folders.
 - `/` is the English home page; `/about-me/`, `/articles/` and `/history/` remain at their established English URLs. English pages do not use an `/en/` prefix.
 - Polish content lives under `/pl/`, with localized paths such as `/pl/o-mnie/` and `/pl/artykuly/`. Preserve published URLs when editing or translating pages.
 - `/articles/` contains current expert articles. New English articles use `section: articles` and `categories: [articles]`.

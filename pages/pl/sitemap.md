@@ -20,6 +20,7 @@ image:
 
 - [Strona główna]({{ '/pl/' | relative_url }})
 - [O mnie]({{ '/pl/o-mnie/' | relative_url }})
+- [Rekomendacje]({{ '/recommendations/' | relative_url }})
 - [Artykuły]({{ '/pl/artykuly/' | relative_url }})
 - [LinkedIn](https://www.linkedin.com/in/adam-miszczak/)
 - [Substack](https://substack.com/@adammiszczak)

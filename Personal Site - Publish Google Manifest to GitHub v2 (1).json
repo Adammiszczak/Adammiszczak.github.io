@@ -1,0 +1,1237 @@
+{
+  "name": "Personal Site - Publish Google Manifest to GitHub v2",
+  "nodes": [
+    {
+      "parameters": {
+        "updates": [
+          "message"
+        ],
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -8880,
+        1344
+      ],
+      "id": "e0301243-8323-472e-96d0-0d8f68f43456",
+      "name": "Telegram Trigger1",
+      "webhookId": "03a18d17-7f79-4b5a-874f-0212b6ca8361",
+      "credentials": {
+        "telegramApi": {
+          "id": "my317mZUfwWcSjF2",
+          "name": "@Am06GeneralBot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "e961e765-2cf3-46bd-a77e-289cf34efe6e",
+              "leftValue": "={{ $json.message.chat.id }}",
+              "rightValue": 8095672386,
+              "operator": {
+                "type": "number",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "3091bd7c-18a0-406c-bbdf-53b4a43025d8",
+      "name": "Allow Telegram Chat?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        -8688,
+        1344
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "360af767-5b2c-4945-b03c-d6ddd0ab8e7a",
+              "leftValue": "={{ $json.valid }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "13b3824b-6725-4771-91c9-883e7d0eb0dc",
+      "name": "Valid Publish Command?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        -8240,
+        1344
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $json.chat_id }}",
+        "text": "={{ $json.reply_text }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "disable_web_page_preview": true,
+          "parse_mode": "HTML"
+        }
+      },
+      "id": "05fe24f5-54d3-4032-af5b-4b04e327b3a7",
+      "name": "Send Invalid Command",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        -8032,
+        1552
+      ],
+      "webhookId": "04a324cd-d7f8-476b-84e7-a7a61e3f46a1",
+      "credentials": {
+        "telegramApi": {
+          "id": "my317mZUfwWcSjF2",
+          "name": "@Am06GeneralBot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const request = $('Parse Publish Command1').first().json;\nconst rows = $input.all()\n  .map(item => item.json || {})\n  .filter(row => Object.keys(row).length > 0);\n\nconst wanted = String(request.content_id || '').trim().toLowerCase();\n\nconst matches = rows.filter(row =>\n  String(row.content_id || '').trim().toLowerCase() === wanted\n);\n\nconst fail = (message) => [{\n  json: {\n    ...request,\n    valid: false,\n    reply_text: message\n  }\n}];\n\nif (matches.length === 0) {\n  return fail([\n    'No publishing manifest row found.',\n    '',\n    `content_id: ${wanted}`,\n    '',\n    'Check the Google Sheet and ensure the row exists.'\n  ].join('\\n'));\n}\n\nif (matches.length > 1) {\n  return fail([\n    'Duplicate publishing manifest rows detected.',\n    '',\n    `content_id: ${wanted}`,\n    `matches: ${matches.length}`,\n    '',\n    'content_id must be unique. No dispatch was performed.'\n  ].join('\\n'));\n}\n\nconst row = matches[0];\n\nconst required = [\n  'content_id',\n  'status',\n  'doc_file_id',\n  'image_file_id',\n  'substack_url',\n  'linkedin_url',\n  'published_at'\n];\n\nconst missing = required.filter(key =>\n  String(row[key] ?? '').trim() === ''\n);\n\nif (missing.length) {\n  return fail([\n    'Publishing manifest row is incomplete.',\n    '',\n    `content_id: ${wanted}`,\n    '',\n    'Missing fields:',\n    ...missing.map(v => `- ${v}`)\n  ].join('\\n'));\n}\n\nconst status = String(row.status || '').trim().toUpperCase();\n\nif (status !== 'READY') {\n  return fail([\n    'Article is not READY for dispatch.',\n    '',\n    `content_id: ${wanted}`,\n    `status: ${status || '(empty)'}`,\n    '',\n    'Set status to READY after reviewing the manifest row.'\n  ].join('\\n'));\n}\n\nfunction parseHttps(value) {\n  const raw = String(value || '').trim();\n  if (!raw.startsWith('https://')) return null;\n\n  const rest = raw.slice('https://'.length);\n  const slash = rest.indexOf('/');\n  const hostPort = slash === -1 ? rest : rest.slice(0, slash);\n  let path = slash === -1 ? '/' : rest.slice(slash);\n\n  if (!hostPort || hostPort.includes('@')) return null;\n\n  const host = hostPort.split(':')[0].toLowerCase().replace(/\\.$/, '');\n  const hash = path.indexOf('#');\n  if (hash !== -1) path = path.slice(0, hash);\n\n  return { raw, host, path };\n}\n\nconst substack = parseHttps(row.substack_url);\n\nif (\n  !substack ||\n  substack.host !== 'amiszczak.substack.com' ||\n  !substack.path.split('?')[0].startsWith('/p/') ||\n  substack.path.split('?')[0].length <= 3\n) {\n  return fail([\n    'Invalid Substack publication URL in manifest.',\n    '',\n    'Expected:',\n    'https://amiszczak.substack.com/p/<slug>'\n  ].join('\\n'));\n}\n\nconst linkedin = parseHttps(row.linkedin_url);\nconst linkedinHostOk = linkedin && (\n  linkedin.host === 'linkedin.com' ||\n  linkedin.host.endsWith('.linkedin.com') ||\n  linkedin.host === 'lnkd.in'\n);\n\nif (!linkedinHostOk) {\n  return fail([\n    'Invalid LinkedIn URL in manifest.',\n    '',\n    'Accepted hosts:',\n    '- linkedin.com',\n    '- *.linkedin.com',\n    '- lnkd.in'\n  ].join('\\n'));\n}\n\nconst driveIdPattern = /^[A-Za-z0-9_-]{10,}$/;\n\nif (!driveIdPattern.test(String(row.doc_file_id).trim())) {\n  return fail('Invalid doc_file_id in publishing manifest.');\n}\n\nif (!driveIdPattern.test(String(row.image_file_id).trim())) {\n  return fail('Invalid image_file_id in publishing manifest.');\n}\n\nconst publishedAt = String(row.published_at).trim();\nconst publishedMs = Date.parse(publishedAt);\n\nif (!Number.isFinite(publishedMs)) {\n  return fail([\n    'Invalid published_at in publishing manifest.',\n    '',\n    'Use ISO-8601 with timezone, for example:',\n    '2026-10-25T09:30:00+01:00'\n  ].join('\\n'));\n}\n\nconst lastModifiedAt = String(row.last_modified_at || '').trim();\n\nif (lastModifiedAt) {\n  const modifiedMs = Date.parse(lastModifiedAt);\n\n  if (!Number.isFinite(modifiedMs)) {\n    return fail('Invalid last_modified_at in publishing manifest.');\n  }\n\n  if (modifiedMs < publishedMs) {\n    return fail('last_modified_at cannot be earlier than published_at.');\n  }\n}\n\nreturn [{\n  json: {\n    valid: true,\n    chat_id: request.chat_id,\n    telegram_user_id: request.telegram_user_id,\n    telegram_message_id: request.telegram_message_id,\n    request_id: request.request_id,\n    content_id: wanted,\n    config: request.config,\n\n    status,\n    doc_file_id: String(row.doc_file_id).trim(),\n    image_file_id: String(row.image_file_id).trim(),\n    substack_url: substack.raw,\n    linkedin_url: linkedin.raw,\n    published_at: publishedAt,\n    last_modified_at: lastModifiedAt,\n\n    reply_text: ''\n  }\n}];"
+      },
+      "id": "810471f1-f015-46a0-8bc6-54ffd78d74e7",
+      "name": "Validate Manifest",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -7760,
+        1264
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "44017ec4-3375-4baa-845a-1424f5566c5d",
+              "leftValue": "={{ $json.valid }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "aaf818fd-185c-4e2b-b557-fa4027586fac",
+      "name": "Valid Manifest?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        -7552,
+        1264
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $json.chat_id }}",
+        "text": "={{ $json.reply_text }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "disable_web_page_preview": true,
+          "parse_mode": "HTML"
+        }
+      },
+      "id": "a5f3a712-0156-4f16-939b-eaeceb5ab2d7",
+      "name": "Send Manifest Error",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        -7328,
+        1472
+      ],
+      "webhookId": "8d238527-0eec-4b32-8bdd-469430496b8a",
+      "credentials": {
+        "telegramApi": {
+          "id": "my317mZUfwWcSjF2",
+          "name": "@Am06GeneralBot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "authentication": "serviceAccount",
+        "resource": "fileFolder",
+        "searchMethod": "query",
+        "queryString": "trashed = false",
+        "returnAll": true,
+        "filter": {
+          "folderId": {
+            "__rl": true,
+            "value": "={{ $('Validate Manifest').first().json.config.source_folder_id }}",
+            "mode": "id"
+          },
+          "whatToSearch": "files",
+          "includeTrashed": false
+        },
+        "options": {
+          "fields": [
+            "*"
+          ]
+        }
+      },
+      "id": "281055f5-654f-4371-87f7-a30b8bf7fd9f",
+      "name": "List Source Folder Files",
+      "type": "n8n-nodes-base.googleDrive",
+      "typeVersion": 3,
+      "position": [
+        -7312,
+        1184
+      ],
+      "alwaysOutputData": true,
+      "credentials": {
+        "googleApi": {
+          "id": "ipiaGpZEpUVV3l4Q",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const manifest = $('Validate Manifest').first().json;\n\nconst files = $input.all()\n  .map(item => item.json || {})\n  .filter(file => String(file.id || '').trim() !== '');\n\nconst fail = (message) => [{\n  json: {\n    ...manifest,\n    valid: false,\n    reply_text: message\n  }\n}];\n\nconst docs = files.filter(file =>\n  String(file.id || '') === String(manifest.doc_file_id)\n);\n\nconst images = files.filter(file =>\n  String(file.id || '') === String(manifest.image_file_id)\n);\n\nif (docs.length !== 1) {\n  return fail([\n    'Google Doc source file was not found exactly once in the configured source folder.',\n    '',\n    `doc_file_id: ${manifest.doc_file_id}`,\n    `matches: ${docs.length}`,\n    '',\n    'The file must be a direct child of the configured source folder.'\n  ].join('\\n'));\n}\n\nif (images.length !== 1) {\n  return fail([\n    'Lead image source file was not found exactly once in the configured source folder.',\n    '',\n    `image_file_id: ${manifest.image_file_id}`,\n    `matches: ${images.length}`,\n    '',\n    'The file must be a direct child of the configured source folder.'\n  ].join('\\n'));\n}\n\nconst doc = docs[0];\nconst image = images[0];\n\nif (doc.trashed === true) {\n  return fail('The Google Doc source is trashed.');\n}\n\nif (String(doc.mimeType || '') !== 'application/vnd.google-apps.document') {\n  return fail([\n    'The source document is not a Google Doc.',\n    '',\n    `mimeType: ${String(doc.mimeType || '(missing)')}`\n  ].join('\\n'));\n}\n\nconst allowedImageTypes = new Set([\n  'image/jpeg',\n  'image/png',\n  'image/webp',\n  'image/gif',\n  'image/avif'\n]);\n\nif (image.trashed === true) {\n  return fail('The lead image source is trashed.');\n}\n\nif (!allowedImageTypes.has(String(image.mimeType || ''))) {\n  return fail([\n    'Unsupported lead image MIME type.',\n    '',\n    `mimeType: ${String(image.mimeType || '(missing)')}`,\n    '',\n    'Allowed:',\n    'image/jpeg, image/png, image/webp, image/gif, image/avif'\n  ].join('\\n'));\n}\n\nconst docVersion = String(doc.version || '').trim();\nconst imageVersion = String(image.version || '').trim();\n\nif (!docVersion) {\n  return fail('Google Drive did not return a version for the source document.');\n}\n\nif (!imageVersion) {\n  return fail('Google Drive did not return a version for the lead image.');\n}\n\nreturn [{\n  json: {\n    ...manifest,\n    valid: true,\n\n    doc_version: docVersion,\n    doc_name: String(doc.name || ''),\n    doc_modified_time: String(doc.modifiedTime || ''),\n\n    image_version: imageVersion,\n    image_name: String(image.name || ''),\n    image_mime_type: String(image.mimeType || ''),\n    image_modified_time: String(image.modifiedTime || ''),\n\n    reply_text: ''\n  }\n}];"
+      },
+      "id": "fb46a470-134a-4ff5-b725-e71ade9389b3",
+      "name": "Validate Source Files",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -7072,
+        1184
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $json.chat_id }}",
+        "text": "={{ $json.reply_text }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "disable_web_page_preview": true,
+          "parse_mode": "HTML"
+        }
+      },
+      "id": "6217e410-0e32-49f5-bd72-9a783a68ae40",
+      "name": "Send Source Error",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        -6624,
+        1392
+      ],
+      "webhookId": "b6cfceca-6ad9-449f-9980-6ae9fd191469",
+      "credentials": {
+        "telegramApi": {
+          "id": "my317mZUfwWcSjF2",
+          "name": "@Am06GeneralBot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://api.github.com/repos/{{ $('Validate Source Files').first().json.config.github_owner }}/{{ $('Validate Source Files').first().json.config.github_repo }}/actions/workflows/{{ $('Validate Source Files').first().json.config.github_workflow }}/dispatches",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2026-03-10"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  ref: $('Validate Source Files').first().json.config.github_ref,\n  inputs: {\n    content_id: $('Validate Source Files').first().json.content_id,\n    doc_file_id: $('Validate Source Files').first().json.doc_file_id,\n    doc_version: $('Validate Source Files').first().json.doc_version,\n    image_file_id: $('Validate Source Files').first().json.image_file_id,\n    image_version: $('Validate Source Files').first().json.image_version,\n    substack_url: $('Validate Source Files').first().json.substack_url,\n    linkedin_url: $('Validate Source Files').first().json.linkedin_url,\n    published_at: $('Validate Source Files').first().json.published_at,\n    last_modified_at: $('Validate Source Files').first().json.last_modified_at || '',\n    request_id: $('Validate Source Files').first().json.request_id\n  }\n}) }}",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true,
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "id": "ca75599c-ad0d-4203-963a-a36274baf05c",
+      "name": "Dispatch GitHub Workflow",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -6368,
+        1104
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "HAtCCtz3zRuyUSii",
+          "name": "Github workflow dispatch - gh page"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $('Build Dispatch Result1').first().json.chat_id }}",
+        "text": "={{ $('Build Dispatch Result1').first().json.reply_text }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "disable_web_page_preview": true,
+          "parse_mode": "HTML"
+        }
+      },
+      "id": "d129c09a-da97-4422-a5bb-c8b6fc10a412",
+      "name": "Send Dispatch Error",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        -5424,
+        1216
+      ],
+      "webhookId": "9344a2f1-ba78-4e79-b256-2f2e027df246",
+      "credentials": {
+        "telegramApi": {
+          "id": "my317mZUfwWcSjF2",
+          "name": "@Am06GeneralBot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const CONFIG = {\n  allowed_chat_id: 8095672386,\n  spreadsheet_id: '1YpRPxwfaEC6CdW3_-0zICuZm_GIJjQ3WJRjGoau3uu8',\n  sheet_name: 'publishing',\n  source_folder_id: '1avmoFBPQu1MZGZuI7d9nmbY1hUdNPn3a',\n  github_owner: 'Adammiszczak',\n  github_repo: 'Adammiszczak.github.io',\n  github_workflow: 'ingest-article.yml',\n  github_ref: 'master',\n};\n\nconst items = $input.all();\nif (items.length === 0) return [];\n\nconst input = items[0].json;\nconst msg = input.message || {};\nconst text = String(msg.text || '').trim();\n\nconst chatId = msg.chat?.id;\nconst messageId = msg.message_id;\nconst userId = msg.from?.id;\n\nconst safeChatId = String(chatId ?? '').replace(/[^0-9-]/g, '');\nconst safeMessageId = String(messageId ?? '').replace(/[^0-9]/g, '');\nconst requestId = 'tg-' + safeChatId + '-' + safeMessageId;\n\nconst usage = [\n  'Usage:',\n  '/publish <content_id>',\n  '',\n  'Example:',\n  '/publish beyond-prompt-monitoring'\n].join('\\n');\n\nconst result = {\n  valid: false,\n  chat_id: chatId,\n  telegram_user_id: userId,\n  telegram_message_id: messageId,\n  request_id: requestId,\n  content_id: '',\n  config: CONFIG,\n  reply_text: usage\n};\n\nif (Number(chatId) !== Number(CONFIG.allowed_chat_id)) {\n  result.reply_text = 'Unauthorized Telegram chat.';\n  return [{ json: result }];\n}\n\nif (!text) {\n  result.reply_text = 'Empty Telegram message.\\n\\n' + usage;\n  return [{ json: result }];\n}\n\nconst parts = text.split(/\\s+/).filter(Boolean);\nconst command = String(parts[0] || '').split('@')[0].toLowerCase();\n\nif (command !== '/publish') {\n  result.reply_text = 'Unknown command.\\n\\n' + usage;\n  return [{ json: result }];\n}\n\nif (parts.length !== 2) {\n  result.reply_text = [\n    'Invalid publish command.',\n    '',\n    'Exactly one content_id is required.',\n    '',\n    usage\n  ].join('\\n');\n  return [{ json: result }];\n}\n\nconst contentId = String(parts[1] || '').trim().toLowerCase();\n\nif (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(contentId)) {\n  result.reply_text = [\n    'Invalid content_id.',\n    '',\n    'Allowed format:',\n    'lowercase letters, numbers and hyphens.',\n    '',\n    'Example:',\n    'beyond-prompt-monitoring'\n  ].join('\\n');\n  return [{ json: result }];\n}\n\nresult.valid = true;\nresult.content_id = contentId;\nresult.reply_text = '';\n\nreturn [{ json: result }];"
+      },
+      "id": "8e2df6a3-6bd1-4571-89d4-aec317df4f06",
+      "name": "Parse Publish Command1",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -8464,
+        1344
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "serviceAccount",
+        "documentId": {
+          "__rl": true,
+          "value": "1YpRPxwfaEC6CdW3_-0zICuZm_GIJjQ3WJRjGoau3uu8",
+          "mode": "list",
+          "cachedResultName": "github-pages-publishing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1YpRPxwfaEC6CdW3_-0zICuZm_GIJjQ3WJRjGoau3uu8/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "publishing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1YpRPxwfaEC6CdW3_-0zICuZm_GIJjQ3WJRjGoau3uu8/edit#gid=0"
+        },
+        "filtersUI": {
+          "values": []
+        },
+        "options": {}
+      },
+      "id": "3c967e55-32dc-45f9-a660-7c378edc9dc7",
+      "name": "Read Publishing Manifest1",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -8000,
+        1264
+      ],
+      "alwaysOutputData": true,
+      "credentials": {
+        "googleApi": {
+          "id": "ipiaGpZEpUVV3l4Q",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "7b8e3e1c-49a0-477e-92df-180553a72ea4",
+              "leftValue": "={{ $json.valid }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "87cabf45-dce5-4311-8af7-dc60959855ef",
+      "name": "Valid Source Files?1",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        -6848,
+        1184
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "serviceAccount",
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $('Validate Source Files').first().json.config.spreadsheet_id }}"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "={{ $('Validate Source Files').first().json.config.sheet_name }}",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "row_number": 0,
+            "content_id": "={{ $json.content_id }}",
+            "status": "DISPATCHING"
+          },
+          "matchingColumns": [
+            "content_id"
+          ],
+          "schema": [
+            {
+              "id": "content_id",
+              "displayName": "content_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "status",
+              "displayName": "status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "doc_file_id",
+              "displayName": "doc_file_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "image_file_id",
+              "displayName": "image_file_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "substack_url",
+              "displayName": "substack_url",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "linkedin_url",
+              "displayName": "linkedin_url",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "published_at",
+              "displayName": "published_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "last_modified_at",
+              "displayName": "last_modified_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "last_request_id",
+              "displayName": "last_request_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "dispatch_started_at",
+              "displayName": "dispatch_started_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "dispatched_at",
+              "displayName": "dispatched_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "last_error",
+              "displayName": "last_error",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "row_number",
+              "displayName": "row_number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true,
+              "readOnly": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "b5fb2a6f-2776-457a-abaa-d0cdd40435cc",
+      "name": "Mark DISPATCHING1",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -6608,
+        1104
+      ],
+      "credentials": {
+        "googleApi": {
+          "id": "ipiaGpZEpUVV3l4Q",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const source = $('Validate Source Files').first().json;\n\nconst statusCode = Number($json.statusCode || 0);\n\nlet body = $json.body || {};\n\nif (typeof body === 'string') {\n  try {\n    body = JSON.parse(body);\n  } catch {\n    // GitHub workflow_dispatch normally returns an empty body on success.\n  }\n}\n\nconst ok = statusCode >= 200 && statusCode < 300;\n\nlet responseText = '';\n\nif (!ok) {\n  if (typeof $json.body === 'string') {\n    responseText = $json.body.slice(0, 700);\n  } else {\n    try {\n      responseText = JSON.stringify($json.body || {}).slice(0, 700);\n    } catch {\n      responseText = '';\n    }\n  }\n}\n\nlet replyText;\nlet lastError = '';\n\nif (ok) {\n  replyText = [\n    'Accepted.',\n    '',\n    'GitHub article import has been started.',\n    `Request ID: ${source.request_id}`,\n    `Content ID: ${source.content_id}`,\n    '',\n    `Google Doc version: ${source.doc_version}`,\n    `Image version: ${source.image_version}`,\n    '',\n    `Substack: ${source.substack_url}`,\n    `LinkedIn: ${source.linkedin_url}`,\n    '',\n    'Next step: GitHub will create a Pull Request only after acquisition, Codex and repository validation succeed.'\n  ].join('\\n');\n} else {\n  lastError = [\n    `GitHub workflow dispatch failed with HTTP ${statusCode || 'unknown'}.`,\n    responseText ? `Response: ${responseText}` : ''\n  ].filter(Boolean).join(' ');\n\n  replyText = [\n    'GitHub did not accept the workflow dispatch.',\n    '',\n    `HTTP status: ${statusCode || 'unknown'}`,\n    `Request ID: ${source.request_id}`,\n    `Content ID: ${source.content_id}`,\n    '',\n    responseText ? `Response: ${responseText}` : 'No response body returned.',\n    '',\n    'The manifest row will be marked ERROR.'\n  ].join('\\n');\n}\n\nreturn [{\n  json: {\n    ...source,\n    dispatch_ok: ok,\n    github_status_code: statusCode,\n    github_workflow_run_id:\n      body && typeof body === 'object'\n        ? (body.workflow_run_id || null)\n        : null,\n    github_run_url:\n      body && typeof body === 'object'\n        ? (body.html_url || body.run_url || null)\n        : null,\n    last_error: lastError,\n    reply_text: replyText\n  }\n}];"
+      },
+      "id": "e56e2864-66e2-42e1-ac4f-164af79199ab",
+      "name": "Build Dispatch Result1",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -6128,
+        1104
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "6f1c38bf-ea9f-4103-b125-c02774bc54e8",
+              "leftValue": "={{ $json.dispatch_ok }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "2f987e68-9b6f-4ffe-8a46-8a340c501314",
+      "name": "Dispatch Accepted?1",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        -5904,
+        1104
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "serviceAccount",
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "={{ $('Build Dispatch Result1').first().json.config.spreadsheet_id }}",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "={{ $('Build Dispatch Result1').first().json.config.sheet_name }}",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "content_id": "={{ $('Build Dispatch Result1').first().json.content_id }}",
+            "status": "DISPATCHED",
+            "last_request_id": "={{ $('Build Dispatch Result1').first().json.request_id }}",
+            "dispatched_at": "={{ $now.toISO() }}",
+            "last_error": ""
+          },
+          "matchingColumns": [
+            "content_id"
+          ],
+          "schema": [
+            {
+              "id": "content_id",
+              "displayName": "content_id",
+              "required": false,
+              "defaultMatch": true,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "status",
+              "displayName": "status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "doc_file_id",
+              "displayName": "doc_file_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "image_file_id",
+              "displayName": "image_file_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "substack_url",
+              "displayName": "substack_url",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "linkedin_url",
+              "displayName": "linkedin_url",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "published_at",
+              "displayName": "published_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "last_modified_at",
+              "displayName": "last_modified_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "last_request_id",
+              "displayName": "last_request_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "dispatch_started_at",
+              "displayName": "dispatch_started_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "dispatched_at",
+              "displayName": "dispatched_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "last_error",
+              "displayName": "last_error",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "2b5b732f-136e-4b95-8aeb-d3c8878f98e5",
+      "name": "Mark DISPATCHED1",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -5664,
+        992
+      ],
+      "credentials": {
+        "googleApi": {
+          "id": "ipiaGpZEpUVV3l4Q",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "authentication": "serviceAccount",
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "={{ $('Build Dispatch Result1').first().json.config.spreadsheet_id }}",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "={{ $('Build Dispatch Result1').first().json.config.sheet_name }}",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "content_id": "={{ $('Build Dispatch Result1').first().json.content_id }}",
+            "status": "ERROR",
+            "last_request_id": "={{ $('Build Dispatch Result1').first().json.request_id }}",
+            "last_error": "={{ $('Build Dispatch Result1').first().json.last_error }}"
+          },
+          "matchingColumns": [
+            "content_id"
+          ],
+          "schema": [
+            {
+              "id": "content_id",
+              "displayName": "content_id",
+              "required": false,
+              "defaultMatch": true,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "status",
+              "displayName": "status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "doc_file_id",
+              "displayName": "doc_file_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "image_file_id",
+              "displayName": "image_file_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "substack_url",
+              "displayName": "substack_url",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "linkedin_url",
+              "displayName": "linkedin_url",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "published_at",
+              "displayName": "published_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "last_modified_at",
+              "displayName": "last_modified_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "last_request_id",
+              "displayName": "last_request_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "dispatch_started_at",
+              "displayName": "dispatch_started_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "dispatched_at",
+              "displayName": "dispatched_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "last_error",
+              "displayName": "last_error",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "dafb2452-505d-43af-94eb-a27c94426026",
+      "name": "Mark ERROR1",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -5664,
+        1216
+      ],
+      "credentials": {
+        "googleApi": {
+          "id": "ipiaGpZEpUVV3l4Q",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $('Build Dispatch Result1').first().json.chat_id }}",
+        "text": "={{ $('Build Dispatch Result1').first().json.reply_text }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "disable_web_page_preview": true,
+          "parse_mode": "HTML"
+        }
+      },
+      "id": "9b954e8d-f778-4200-a165-e355168c8231",
+      "name": "Send Success1",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        -5424,
+        992
+      ],
+      "webhookId": "3263bdad-e070-45b3-b0a4-ef893f865071",
+      "credentials": {
+        "telegramApi": {
+          "id": "my317mZUfwWcSjF2",
+          "name": "@Am06GeneralBot"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Telegram Trigger1": {
+      "main": [
+        [
+          {
+            "node": "Allow Telegram Chat?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Allow Telegram Chat?": {
+      "main": [
+        [
+          {
+            "node": "Parse Publish Command1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Valid Publish Command?": {
+      "main": [
+        [
+          {
+            "node": "Read Publishing Manifest1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Send Invalid Command",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate Manifest": {
+      "main": [
+        [
+          {
+            "node": "Valid Manifest?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Valid Manifest?": {
+      "main": [
+        [
+          {
+            "node": "List Source Folder Files",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Send Manifest Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "List Source Folder Files": {
+      "main": [
+        [
+          {
+            "node": "Validate Source Files",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate Source Files": {
+      "main": [
+        [
+          {
+            "node": "Valid Source Files?1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dispatch GitHub Workflow": {
+      "main": [
+        [
+          {
+            "node": "Build Dispatch Result1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Publish Command1": {
+      "main": [
+        [
+          {
+            "node": "Valid Publish Command?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Publishing Manifest1": {
+      "main": [
+        [
+          {
+            "node": "Validate Manifest",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Valid Source Files?1": {
+      "main": [
+        [
+          {
+            "node": "Mark DISPATCHING1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Send Source Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mark DISPATCHING1": {
+      "main": [
+        [
+          {
+            "node": "Dispatch GitHub Workflow",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Dispatch Result1": {
+      "main": [
+        [
+          {
+            "node": "Dispatch Accepted?1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dispatch Accepted?1": {
+      "main": [
+        [
+          {
+            "node": "Mark DISPATCHED1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Mark ERROR1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mark DISPATCHED1": {
+      "main": [
+        [
+          {
+            "node": "Send Success1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mark ERROR1": {
+      "main": [
+        [
+          {
+            "node": "Send Dispatch Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "5c22281c-1026-482b-b51d-b702055a6b5d",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "f64773554e4d4e7fa3cec1e220283d28bfe9a3a0ef3300a4463972bf7dc63a4e"
+  },
+  "id": "DqRR5xeDMT4kezdi",
+  "tags": []
+}

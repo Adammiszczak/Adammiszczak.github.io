@@ -6,6 +6,10 @@ about:
   en: /about-me/
   pl: /pl/o-mnie/
   x_default: /about-me/
+recommendations:
+  en: /recommendations/
+  pl: /pl/rekomendacje/
+  x_default: /recommendations/
 articles_archive:
   en: /articles/
   pl: /pl/artykuly/
