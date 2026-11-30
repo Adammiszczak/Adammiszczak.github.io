@@ -30,6 +30,11 @@ substack_url: "https://amiszczak.substack.com/p/seo-and-geo-should-work-as-a-sys
 author:
   name: Adam Miszczak
   url: https://adammiszczak.github.io/pl/o-mnie/
+essence: >-
+  Traktuj SEO i GEO jako powiązane elementy ścieżki klienta, a nie osobne programy widoczności.
+  Zespoły Search, Product, Paid, CRM i Commercial powinny pracować na wiarygodnych informacjach
+  i wspólnych miarach. Wykorzystuj dane, by wskazać luki w odkrywaniu oferty oraz miejsca, w
+  których działania międzykanałowe mogą wzmocnić popyt wśród właściwych segmentów klientów.
 ---
 
 *Połączmy wyszukiwarki, odkrywanie w AI i kanały marketingowe wokół ścieżki klienta oraz mierzalnej wartości biznesowej.*

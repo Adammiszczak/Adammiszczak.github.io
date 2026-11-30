@@ -16,6 +16,12 @@ image_alt: "Schemat działań agenta: opóźnienia, bezpieczne ponawianie, nieak
 linkedin_url: "https://lnkd.in/p/dcfjqVEP"
 substack_url: "https://amiszczak.substack.com/p/advanced-agent-readiness-for-enterprise"
 localized_keywords: ["techniczne SEO", "SEO e-commerce", "GEO", "automatyzacja agentowa"]
+essence: >-
+  Gotowość na agentów AI trzeba sprawdzać nie tylko w scenariuszu bez zakłóceń. Przed
+  udostępnieniem działań zakupowych przygotuj obsługę opóźnień, nieaktualnego stanu, częściowych
+  błędów, ponowień, przywracania po błędzie i potwierdzenia przez człowieka. Mierz bezpieczne
+  ukończenie zadań oraz koszt operacyjny, a wdrożeniem zarządzaj według jasnych zasad
+  odpowiedzialności i wycofania.
 ---
 
 ## Czy Twoja witryna poradzi sobie z agentem, który nie ma pewności?

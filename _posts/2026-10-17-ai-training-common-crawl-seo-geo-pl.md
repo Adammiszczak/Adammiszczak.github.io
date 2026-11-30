@@ -31,6 +31,12 @@ substack_url: "https://adammiszczak.substack.com/p/let-ai-train-on-your-website-
 author:
   name: Adam Miszczak
   url: https://adammiszczak.github.io/pl/o-mnie/
+essence: >-
+  Jeśli zespół decyduje o dostępie botów AI, powinien rozróżnić crawlery treningowe od botów
+  wyszukiwawczych i agentów działających na żądanie użytkownika, a następnie ocenić każdy
+  przypadek pod kątem zasad wykorzystania danych, potrzeb odkrywania treści i kosztów
+  infrastruktury. Artykuł omawia możliwe korzyści strategiczne; samo udostępnienie treści do
+  treningu nie gwarantuje retrieval, cytowań, ruchu odsyłającego ani sprzedaży.
 ---
 
 **„Pozwól AI trenować na swojej witrynie. Albo strać ruch”.**

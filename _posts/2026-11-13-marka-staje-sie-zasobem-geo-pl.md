@@ -16,6 +16,12 @@ image_alt: "Turkusowe połączenia łączą koronę z ikonami opinii, społeczno
 linkedin_url: "https://lnkd.in/p/dGhfipGV"
 substack_url: "https://amiszczak.substack.com/p/brand-is-becoming-a-geo-asset"
 localized_keywords: ["GEO", "AI Search", "SEO e-commerce"]
+essence: >-
+  Obecność marki w recenzjach, wzmiankach, danych produktowych i doświadczeniach klientów
+  współtworzy publiczne informacje o sprzedawcy, ale żaden pojedynczy sygnał nie potwierdza
+  widoczności w AI ani nie dowodzi wpływu na sprzedaż. Zestawiaj realne pytania kupujących z
+  publicznymi źródłami, koryguj luki faktograficzne i osobno mierz rekomendacje, ruch odsyłający
+  oraz wyniki handlowe.
 ---
 
 GEO to nie tylko zapewnienie możliwości pobrania treści stron. Coraz większe znaczenie ma to, czy marka jest zrozumiała, wiarygodna i spójnie przedstawiana w różnych miejscach w sieci.

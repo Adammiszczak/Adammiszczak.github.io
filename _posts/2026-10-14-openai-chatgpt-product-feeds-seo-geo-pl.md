@@ -31,6 +31,12 @@ substack_url: "https://substack.com/@adammiszczak/note/c-358921633"
 author:
   name: Adam Miszczak
   url: https://adammiszczak.github.io/pl/o-mnie/
+essence: >-
+  Feed produktowy OpenAI jest źródłem danych dla odkrywania produktów, a nie obietnicą
+  ekspozycji ani sprzedaży. Zanim zwiększysz skalę, sprawdź kwalifikację produktów, aktualność
+  danych, działanie adresów docelowych oraz zgodność cen i dostępności. Utrzymuj stabilne
+  oznaczenia atrybucji, by porównywać wartościowy ruch odsyłający i wyniki handlowe na
+  poszczególnych rynkach.
 ---
 
 Feedy produktowe OpenAI i ChatGPT nie służą wyłącznie reklamom. To kolejny powód, by traktować dane produktowe jako część systemu wyszukiwania i odkrywania produktów w dużym e-commerce.

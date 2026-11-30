@@ -18,6 +18,12 @@ image_alt: "Grafika pokazująca strumienie danych o żądaniach, kodach HTTP, ad
 linkedin_url: "https://lnkd.in/p/djfy5a_b"
 substack_url: "https://amiszczak.substack.com/p/beyond-prompt-monitoring"
 localized_keywords: [techniczne SEO, SEO e-commerce, GEO, AI Search, monitorowanie botów]
+essence: >-
+  Logi botów pokazują żądania i odpowiedzi HTTP, ale same nie potwierdzają, że klient zobaczył
+  rekomendację AI lub na nią zareagował. Segmentuj zweryfikowane boty według user-agenta, adresu
+  URL, kodu odpowiedzi i rynku. Ostrożnie łącz te dane z miarami widoczności i wynikami
+  handlowymi, by ustalać priorytety problemów z crawlowaniem bez utożsamiania liczby żądań z
+  popytem.
 ---
 
 *Dlaczego obserwowalność botów AI ma znaczenie dla SEO i GEO.*

@@ -16,6 +16,11 @@ permalink: "/pl/artykuly/bez-aplikacji-chatgpt-mozesz-stracic-wiecej-niz-ruch"
 author: {"name": "Adam Miszczak", "url": "https://adammiszczak.github.io/pl/o-mnie/"}
 image_alt: "Ikony ChatGPT, Gemini i Claude połączone turkusowymi strumieniami danych z działaniami: wyszukanie, porównanie, sprawdzenie dostępności oraz rezerwacja lub zakup."
 localized_keywords: ["GEO", "AI Search", "automatyzacja agentowa"]
+essence: >-
+  Decydując o budowie aplikacji w ChatGPT, oceń, czy istniejące usługi i funkcje można
+  bezpiecznie udostępnić agentom, czy odpowiada to realnej potrzebie użytkowników oraz jak
+  mierzyć realizację zadań. Integracja może ułatwić dostęp do usługi, ale obecność na platformie
+  nie gwarantuje adopcji, konwersji ani przyrostu przychodów.
 ---
 
 Brzmi to celowo prowokacyjnie. Ale najciekawszy wcale nie jest sam ruch.

@@ -26,6 +26,11 @@ image_alt: "Ciemna grafika raportu PromptEye E-commerce w rekomendacjach zakupow
 image_caption: "Grafika raportu PromptEye i Altavia Kamikaze + K2 E-commerce w rekomendacjach zakupowych AI w Polsce."
 linkedin_url: "https://www.linkedin.com/in/adam-miszczak/"
 substack_url: "https://amiszczak.substack.com/p/ai-visibility-is-not-one-ranking"
+essence: >-
+  Jeden wynik widoczności w AI nie pokazuje, czy rekomendacje odpowiadają na konkretne zadanie
+  kupującego. Dziel pomiar według kategorii, potrzeby produktowej i rodzaju pytania; analizuj
+  odpowiedzi oraz metodologię badania, a wykryte luki wykorzystuj do priorytetyzacji treści i
+  danych produktowych na poszczególnych rynkach.
 ---
 
 Widoczność w AI często sprowadza się do jednego wyniku, pozycji albo udziału wzmianek. Taki skrót może być przydatny, ale nie pokazuje pytań ważnych dla kupującego: czego chce się dowiedzieć, co poleca mu AI i czy rekomendacja zmienia się, gdy potrzeba staje się bardziej konkretna.

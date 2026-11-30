@@ -29,6 +29,11 @@ substack_url: "https://adammiszczak.substack.com/p/ai-prompt-monitoring-is-broke
 author:
   name: Adam Miszczak
   url: https://adammiszczak.github.io/pl/o-mnie/
+essence: >-
+  Testy promptów przez API są kontrolowaną próbą, a nie pełnym obrazem tego, co klient widzi w
+  produkcie AI. Łącz powtarzalne benchmarki z realistycznymi, wieloturowymi zadaniami w
+  przeglądarce, obserwowanymi cytowaniami oraz danymi o ruchu odsyłającym i konwersjach. Określ,
+  jakie decyzje wspiera każdy z tych sygnałów.
 ---
 
 *Powtarzalny benchmark API może pomijać doświadczenie AI, które klienci faktycznie widzą.*

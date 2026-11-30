@@ -16,6 +16,12 @@ description: "Dlaczego gotowość e-commerce na agentów wymaga semantycznego HT
 author: {"name": "Adam Miszczak", "url": "https://adammiszczak.github.io/pl/o-mnie/"}
 image_alt: "Pięcioetapowy schemat zakupów: wyszukiwanie, wybór buta i rozmiaru, dostępność i cena, potwierdzenie dodania do koszyka oraz finalizacja zamówienia."
 localized_keywords: ["techniczne SEO", "GEO", "AI Search", "automatyzacja agentowa", "gotowość witryny na agentów AI"]
+essence: >-
+  Sama możliwość odnalezienia sklepu nie wystarcza do realizacji zadania: agenci potrzebują
+  wiarygodnych danych o produktach, elementów interfejsu dostępnych dla agentów oraz
+  bezpiecznych, testowalnych interakcji. Zespoły Product i Engineering powinny rozpisać ścieżkę
+  zakupu, zidentyfikować scenariusze błędów i sprawdzić realizację zadania przed inwestycją w
+  funkcje dla agentów.
 ---
 
 Sama możliwość odnalezienia witryny już nie wystarcza. Witryny coraz częściej muszą być zrozumiałe dla agentów AI, umożliwiać im wykonywanie działań i pozwalać na testowanie tych interakcji.

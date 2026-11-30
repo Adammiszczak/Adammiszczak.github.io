@@ -16,6 +16,11 @@ image_alt: "Diagram łączy wzmianki, kliknięcia i tematy z Business Hub z anal
 linkedin_url: "https://lnkd.in/p/dh6RdPxb"
 substack_url: "https://amiszczak.substack.com/p/chatgpt-business-hub-adds-a-new-first"
 localized_keywords: ["GEO", "AI Search", "SEO e-commerce"]
+essence: >-
+  ChatGPT Business Hub dostarcza firmom własne dane o wzmiankach i kliknięciach prowadzących do
+  witryny, ale nie obejmuje każdej wzmianki ani transakcji. Łącz te dane z niezależnymi testami
+  scenariuszy i analityką e-commerce, sprawdzaj definicje oraz zakres pomiaru i ustalaj
+  priorytety bez utożsamiania cytowań z przychodem.
 ---
 
 OpenAI udostępnia firmom własne dane o widoczności i kliknięciach. Wzbogaca to pomiar GEO, a niezależny monitoring AI nadal ma w nim swoje miejsce.

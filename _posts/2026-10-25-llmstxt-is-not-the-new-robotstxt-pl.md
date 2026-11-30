@@ -16,6 +16,12 @@ permalink: "/pl/artykuly/llms-txt-to-nie-nowy-robots-txt"
 description: "Do czego służy llms.txt, jak dostawcy AI wykorzystują go w dokumentacji i dlaczego nawigacja agentów różni się od kontroli crawlerów i widoczności w AI Search."
 image_alt: "Diagram porównujący llms.txt jako przewodnik po witrynie dla agentów AI z kontrolą dostępu crawlerów w robots.txt, połączony z zasobami witryny."
 localized_keywords: ["techniczne SEO", "GEO", "AI Search", "automatyzacja agentowa", "llms.txt"]
+essence: >-
+  Nie zastępuj robots.txt ani standardowych mechanizmów SEO plikiem llms.txt. Najpierw określ,
+  czy rozwiązuje konkretny problem nawigacji po dokumentacji lub obsługi agentów; sprawdź
+  wsparcie dostawców i mierz ukończenie zadania. llms.txt nie steruje crawlowaniem, nie
+  gwarantuje cytowań i nie zastępuje stron dostępnych dla użytkowników ani standardowych
+  sposobów ich odkrywania.
 ---
 
 Co ten plik faktycznie robi, co powinien zawierać, jakie zastosowania wspierają dostawcy AI i dlaczego Google może sprawdzać go w Lighthouse, a jednocześnie ignorować w Search.

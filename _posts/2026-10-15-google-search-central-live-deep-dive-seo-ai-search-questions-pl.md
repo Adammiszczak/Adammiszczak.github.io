@@ -32,6 +32,12 @@ substack_url: "https://substack.com/@adammiszczak/note/c-354362248"
 author:
   name: Adam Miszczak
   url: https://adammiszczak.github.io/pl/o-mnie/
+essence: >-
+  Zespoły SEO w dużych organizacjach powinny oddzielać fakty potwierdzone w dokumentacji Google
+  od kwestii, które w AI Search pozostają niewyjaśnione. Najpierw zweryfikuj możliwość
+  crawlowania witryny, indeksowanie, dane produktowe, dane strukturalne i pomiar.
+  Nierozstrzygniętym pytaniom przypisz właścicieli i nie traktuj odpowiedzi z wydarzenia jako
+  gwarancji pozycji.
 ---
 
 Google Search Central Live Deep Dive Europe 2026 w Barcelonie był świetną okazją do rozmów z osobami pracującymi na co dzień nad wyszukiwarką Google. Cieszę się, że mogłem zadać bezpośrednie pytania członkom zespołu Search, w tym Johnowi Muellerowi i Gary’emu Illyesowi, oraz posłuchać dyskusji o tematach ważnych dla e-commerce.

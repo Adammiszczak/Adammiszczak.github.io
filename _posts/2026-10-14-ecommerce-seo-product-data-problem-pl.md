@@ -31,6 +31,12 @@ substack_url: https://substack.com/@adammiszczak/note/c-357565684
 author:
   name: Adam Miszczak
   url: https://adammiszczak.github.io/pl/o-mnie/
+essence: >-
+  Jeśli zespół e-commerce decyduje, gdzie inwestować w odkrywanie produktów wspierane przez AI,
+  powinien traktować feedy Google Merchant Center, dane strukturalne produktów i widoczną treść
+  strony jako jeden kontrakt danych. Zapewnij spójność i aktualność informacji o wariantach na
+  poszczególnych rynkach, a kwalifikację do wyświetlania, widoczność i wyniki handlowe mierz
+  osobno. Żadne pojedyncze pole nie gwarantuje wyświetlenia produktu ani cytowania strony.
 ---
 
 SEO e-commerce coraz bardziej zależy od danych produktowych, a nie tylko od kodu HTML.

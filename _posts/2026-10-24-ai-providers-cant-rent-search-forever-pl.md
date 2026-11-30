@@ -16,6 +16,12 @@ image_alt: "Grafika z napisem „AI PROVIDERS CAN’T RENT SEARCH FOREVER” i s
 linkedin_url: "https://lnkd.in/p/dGpiAK-h"
 substack_url: "https://amiszczak.substack.com/p/ai-providers-cant-rent-search-forever"
 localized_keywords: ["techniczne SEO", "GEO", "AI Search", "indeksy wyszukiwania", "infrastruktura wyszukiwania"]
+essence: >-
+  Infrastruktura wyszukiwania wpływa na to, jakie treści produkty AI mogą pobierać. Zespoły
+  dużych organizacji powinny ustalić, z jakich indeksów i źródeł danych obecnie korzysta każdy
+  dostawca, zanim wyciągną wnioski z odpowiedzi modeli. Mierz osobno crawlowanie, indeksowanie,
+  retrieval, cytowania i ruch odsyłający; nie opieraj strategii SEO na jednej deklarowanej
+  ścieżce dostępu.
 ---
 
 Infrastruktura wyszukiwania staje się kolejnym obszarem konkurencji w AI, a ograniczenia Google dotyczące automatycznego dostępu do SERP sprawiają, że zależność od cudzych wyszukiwarek jest coraz bardziej widoczna.

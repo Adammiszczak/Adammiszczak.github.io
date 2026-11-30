@@ -16,6 +16,11 @@ permalink: "/pl/artykuly/jak-mierzyc-wyniki-geo-poza-monitorowaniem-promptow"
 author: {"name": "Adam Miszczak", "url": "https://adammiszczak.github.io/pl/o-mnie/"}
 image_alt: "Turkusowe strumienie danych łączą Search Console, Bing Webmaster, Merchant Center, Clarity i OpenAI oznaczone jako WIP z widocznością, cytowaniami, ruchem odsyłającym, zachowaniem użytkowników i wpływem na biznes."
 localized_keywords: ["GEO", "AI Search", "SEO e-commerce", "Google Merchant Center"]
+essence: >-
+  Monitoring promptów obejmuje zaprojektowany zestaw testowy, a nie pełne doświadczenie AI
+  Search ani jego wynik biznesowy. Łącz analitykę dostawców, testy syntetyczne, dane o
+  crawlowaniu, ruch odsyłający i konwersje, opisując metodę oraz ograniczenia każdego sygnału.
+  Dzięki temu zespół może zdecydować, co dalej badać lub finansować.
 ---
 
 Monitorowanie promptów stało się jednym z domyślnych sposobów pomiaru GEO.

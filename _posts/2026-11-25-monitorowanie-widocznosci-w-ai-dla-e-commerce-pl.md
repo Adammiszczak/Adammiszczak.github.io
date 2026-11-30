@@ -16,6 +16,12 @@ image_alt: "Diagram łączy siedem produktów i trybów AI z wyszukiwaniem i odk
 linkedin_url: "https://lnkd.in/p/dx5DRp-R"
 substack_url: "https://amiszczak.substack.com/p/mature-e-commerce-ai-prompts-and-visibility-monitoring"
 localized_keywords: ["GEO", "AI Search", "monitorowanie widoczności w AI", "testowanie agentów AI w e-commerce"]
+essence: >-
+  System monitorowania AI dla e-commerce powinien sprawdzać zadania kupujących, rekomendacje
+  produktów, wyniki wyszukiwania produktów i działania agentów w powtarzalnych scenariuszach.
+  Zestawiaj odpowiedzi z aktualnymi danymi katalogowymi i obserwowanymi wynikami zadań, raportuj
+  zmiany według rynku i platformy AI, a ustalenia wykorzystuj do priorytetyzacji poprawek w
+  produktach, danych lub doświadczeniu zakupowym.
 ---
 
 Pojedynczy prompt, jedna odpowiedź i jeden wskaźnik widoczności już nie wystarczają. Co powinien mierzyć system monitorowania widoczności w AI?

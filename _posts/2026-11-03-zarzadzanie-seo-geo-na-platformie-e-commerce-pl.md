@@ -16,6 +16,11 @@ permalink: "/pl/artykuly/zarzadzanie-seo-geo-na-platformie-e-commerce"
 author: {"name": "Adam Miszczak", "url": "https://adammiszczak.github.io/pl/o-mnie/"}
 image_alt: "Osiem zespołów połączonych z koszykiem w centrum: SEO/GEO, Product, Engineering, Data, Merchandising, Content/Brand, Markets i Analytics."
 localized_keywords: ["techniczne SEO", "międzynarodowe SEO", "SEO w e-commerce", "GEO"]
+essence: >-
+  Enterprise SEO i GEO wymagają modelu operacyjnego, który przypisuje odpowiedzialność zespołom
+  platformowym, rynkom, danym produktowym i pomiarowi. Rozwijaj wspólne możliwości techniczne i
+  obsługę rynków o dużej wartości, a następnie na podstawie efektów biznesowych i kosztu
+  wdrożenia decyduj, co skalować, zmienić lub zatrzymać.
 ---
 
 SEO/GEO w dużej organizacji to nie po prostu większy backlog. To model operacyjny łączący wyszukiwanie, odkrywanie oferty przez AI, dane produktowe, pracę inżynierów, rynki i wartość biznesową.

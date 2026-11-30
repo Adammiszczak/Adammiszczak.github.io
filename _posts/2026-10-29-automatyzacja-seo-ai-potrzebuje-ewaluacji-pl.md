@@ -15,6 +15,12 @@ image: "/assets/img/articles/seo-geo-evaluation-dashboard.jpg"
 image_alt: "Laptop z ocenami jakości obok hasła o ewaluacji AI w SEO/GEO i schematu: prompt, uruchomienie, ocena, wdrożenie i doskonalenie."
 linkedin_url: "https://lnkd.in/p/d39ejTD3"
 substack_url: "https://amiszczak.substack.com/p/ai-seo-automation-needs-evals-not"
+essence: >-
+  Automatyzacja zmieniająca treści SEO wymaga bramek wdrożeniowych, które sprawdzają zgodność z
+  faktami, wierność źródłom, zachowanie chronionych treści i jakość wyników. Zanim zwiększysz
+  skalę, oceniaj błędy na reprezentatywnej próbce. Ustal progi określające, kiedy AI może
+  przygotować wersję roboczą, kiedy potrzebna jest kontrola człowieka, a kiedy proces trzeba
+  zatrzymać.
 ---
 
 Jeśli AI tworzy lub aktualizuje treści SEO albo podejmuje decyzje dotyczące tych treści, ewaluacja powinna stać się częścią modelu operacyjnego.

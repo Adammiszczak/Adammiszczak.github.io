@@ -31,6 +31,11 @@ substack_url: "https://substack.com/@adammiszczak/note/c-362349160"
 author:
   name: Adam Miszczak
   url: https://adammiszczak.github.io/pl/o-mnie/
+essence: >-
+  Zanim uznasz spadek ruchu z ChatGPT za utratę popytu, sprawdź tagowanie UTM, obsługę referrera
+  oraz klasyfikację ruchu Direct. Opisana poprawka z października 2026 r. może przywracać
+  atrybucję przyszłych wizyt, ale nie odtworzy brakujących danych historycznych. Porównaj
+  analitykę z logami, zanim zmienisz inwestycje w kanały.
 ---
 
 {% capture update_note %}
