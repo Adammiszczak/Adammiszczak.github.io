@@ -1,5 +1,6 @@
 ---
 layout: repo-desc
+translation_key: history_initial_post
 title:  "Initial post"
 author: "Adam Miszczak"
 categories: [history]

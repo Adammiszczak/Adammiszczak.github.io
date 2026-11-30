@@ -26,3 +26,5 @@ pl:
       url: /pl/badania/
     - title: Artykuły
       url: /pl/artykuly/
+    - title: Archiwum
+      url: /pl/historia/

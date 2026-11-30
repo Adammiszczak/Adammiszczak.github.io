@@ -18,6 +18,58 @@ articles_archive:
   en: /articles/
   pl: /pl/artykuly/
   x_default: /articles/
+history_archive:
+  en: /history/
+  pl: /pl/historia/
+  x_default: /history/
+history_initial_post:
+  en: /other/seo-initial-post
+  pl: /pl/historia/pierwszy-wpis-seo
+  x_default: /other/seo-initial-post
+history_seo_content_orderer:
+  en: /repo-description/seo-content-orderer
+  pl: /pl/historia/seo-content-orderer
+  x_default: /repo-description/seo-content-orderer
+history_photovoltaic_calculator:
+  en: /repo-description/photovoltaic-calculator
+  pl: /pl/historia/kalkulator-fotowoltaiczny
+  x_default: /repo-description/photovoltaic-calculator
+history_github_users_resume:
+  en: /repo-description/github-users-resume
+  pl: /pl/historia/wizytowka-uzytkownikow-github
+  x_default: /repo-description/github-users-resume
+history_custom_form_validation:
+  en: /repo-description/custom-form-validation
+  pl: /pl/historia/walidacja-formularza
+  x_default: /repo-description/custom-form-validation
+history_react_pokedex:
+  en: /repo-description/react-js-pokedex
+  pl: /pl/historia/react-js-pokedex
+  x_default: /repo-description/react-js-pokedex
+history_blog_jekyll:
+  en: /repo-description/blog-with-jekyll-md
+  pl: /pl/historia/blog-z-jekyll
+  x_default: /repo-description/blog-with-jekyll-md
+history_backlinks_checker:
+  en: /repo-description/backlinks-life-checker
+  pl: /pl/historia/kontroler-zywotnosci-linkow
+  x_default: /repo-description/backlinks-life-checker
+history_docker_blog:
+  en: /repo-description/docker-for-blog
+  pl: /pl/historia/docker-dla-bloga
+  x_default: /repo-description/docker-for-blog
+history_scraper_comparer:
+  en: /repo-description/commercial-scrapper-and-comparer
+  pl: /pl/historia/komercyjny-scraper-i-porownywarka
+  x_default: /repo-description/commercial-scrapper-and-comparer
+history_github_actions_monitor:
+  en: /repo-description/github-actions-seo-monitoring-and-automation
+  pl: /pl/historia/monitoring-seo-i-automatyzacja-github-actions
+  x_default: /repo-description/github-actions-seo-monitoring-and-automation
+history_har_exporter:
+  en: /article/har-exporter-chrome-extension
+  pl: /pl/historia/rozszerzenie-chrome-har-exporter
+  x_default: /article/har-exporter-chrome-extension
 google_live_deep_dive:
   en: /articles/google-search-central-live-deep-dive-seo-ai-search-questions
   pl: /pl/artykuly/google-search-central-live-barcelona-10-pytan-seo-ai-search

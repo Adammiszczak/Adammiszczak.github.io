@@ -1,5 +1,6 @@
 ---
 layout: repo-desc
+translation_key: history_react_pokedex
 title:  "React.js Pokedex"
 author: "Adam Miszczak"
 categories: [history]

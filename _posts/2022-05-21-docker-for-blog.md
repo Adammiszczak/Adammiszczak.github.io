@@ -1,5 +1,6 @@
 ---
 layout: repo-desc
+translation_key: history_docker_blog
 title:  "Docker support for blog"
 author: "Adam Miszczak"
 categories: [history]

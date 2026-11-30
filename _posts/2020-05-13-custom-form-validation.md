@@ -1,5 +1,6 @@
 ---
 layout: repo-desc
+translation_key: history_custom_form_validation
 title:  "Custom Form Validation"
 author: "Adam Miszczak"
 categories: [history]

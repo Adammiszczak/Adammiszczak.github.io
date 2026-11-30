@@ -22,6 +22,7 @@ image:
 - [O mnie]({{ '/pl/o-mnie/' | relative_url }})
 - [Rekomendacje]({{ '/recommendations/' | relative_url }})
 - [Artykuły]({{ '/pl/artykuly/' | relative_url }})
+- [Archiwum wcześniejszych projektów]({{ '/pl/historia/' | relative_url }})
 - [LinkedIn](https://www.linkedin.com/in/adam-miszczak/)
 - [Substack](https://substack.com/@adammiszczak)
 
@@ -37,3 +38,12 @@ image:
 {% else %}
 <p>Nie opublikowano jeszcze artykułów.</p>
 {% endif %}
+
+## Archiwum wcześniejszych projektów
+
+{% assign history = site.posts | where: "section", "history" | where: "lang", "pl" | sort: "date" | reverse %}
+<ul>
+{% for post in history %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <span class="post-meta">{{ post.date | date: "%Y-%m-%d" }}</span></li>
+{% endfor %}
+</ul>

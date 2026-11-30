@@ -1,5 +1,6 @@
 ---
 layout: repo-desc
+translation_key: history_backlinks_checker
 title:  "Backlinks life checker"
 author: "Adam Miszczak"
 categories: [history]

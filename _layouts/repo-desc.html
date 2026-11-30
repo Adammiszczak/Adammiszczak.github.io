@@ -3,9 +3,9 @@ layout: default
 ---
 <article class="post-page">
   <header class="page-heading">
-    <p class="eyebrow">History archive</p>
+    <p class="eyebrow">{% if page.lang == 'pl' %}Archiwum wcześniejszych projektów{% else %}History archive{% endif %}</p>
     <h1>{{ page.title | escape }}</h1>
-    <p class="post-meta">Published {{ page.date | date: "%B %-d, %Y" }} · Adam Miszczak</p>
+    <p class="post-meta">{% if page.lang == 'pl' %}Opublikowano {{ page.date | date: "%Y-%m-%d" }}{% else %}Published {{ page.date | date: "%B %-d, %Y" }}{% endif %} · Adam Miszczak</p>
     {% if page.technologies %}<p class="tag-list">{% for technology in page.technologies %}<span>{{ technology | escape }}</span>{% endfor %}</p>{% endif %}
   </header>
   <div class="prose">{{ content }}</div>

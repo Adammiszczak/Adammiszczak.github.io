@@ -1,5 +1,6 @@
 ---
 layout: repo-desc
+translation_key: history_har_exporter
 title: "HAR Exporter Chrome Extension"
 author: "Adam Miszczak"
 description: "A Chrome extension project for exporting browser network requests as HTTP Archive files, preserved in the history archive."

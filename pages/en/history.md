@@ -1,5 +1,6 @@
 ---
 layout: main-page
+translation_key: history_archive
 title: History
 description: Earlier writing and technical projects by Adam Miszczak.
 permalink: /history/

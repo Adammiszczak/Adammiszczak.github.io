@@ -1,5 +1,6 @@
 ---
 layout: repo-desc
+translation_key: history_github_actions_monitor
 title:  "Github Actions SEO monitoring and automation"
 author: "Adam Miszczak"
 categories: [history]

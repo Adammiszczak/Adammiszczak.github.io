@@ -1,5 +1,6 @@
 ---
 layout: repo-desc
+translation_key: history_seo_content_orderer
 title:  "SEO Content Orderer"
 author: "Adam Miszczak"
 categories: [history]

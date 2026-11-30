@@ -1,5 +1,6 @@
 ---
 layout: repo-desc
+translation_key: history_photovoltaic_calculator
 title:  "Photovoltaic Calculator"
 author: "Adam Miszczak"
 categories: [history]

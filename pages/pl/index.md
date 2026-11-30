@@ -60,7 +60,7 @@ Celem jest tworzenie rozwiązań SEO, które są poprawne technicznie, możliwe 
 
 Publikuję badania i praktyczne analizy dotyczące SEO dla dużych serwisów, międzynarodowego e-commerce, GEO, AI Search, danych produktowych i automatyzacji. Oddzielam funkcje opisane w dokumentacji od obserwacji i hipotez, wyjaśniam ograniczenia metodologiczne i skupiam się na wnioskach przydatnych w decyzjach technicznych oraz strategicznych.
 
-[Zobacz najnowsze artykuły]({{ '/pl/artykuly/' | relative_url }}) · [Zobacz archiwum wcześniejszych projektów (po angielsku)]({{ '/history/' | relative_url }})
+[Zobacz najnowsze artykuły]({{ '/pl/artykuly/' | relative_url }}) · [Zobacz archiwum wcześniejszych projektów]({{ '/pl/historia/' | relative_url }})
 
 ### Najnowsze artykuły
 

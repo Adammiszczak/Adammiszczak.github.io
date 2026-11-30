@@ -1,5 +1,6 @@
 ---
 layout: repo-desc
+translation_key: history_scraper_comparer
 title:  "Commercial scrapper and records comparer"
 author: "Adam Miszczak"
 categories: [history]

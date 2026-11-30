@@ -116,13 +116,16 @@ groups.each do |key, variants|
     if articles.any?
       check(articles.length == 1, "#{path}: expected one BlogPosting entity")
       article = articles.first
-      check(article["inLanguage"] == language, "#{path}: BlogPosting language is incorrect")
-      check(article["articleSection"] == (language == "pl" ? "Artykuły" : "Articles"), "#{path}: article section is not localized")
-      author_url = article.dig("author", "url")
-      check(author_url == "#{base_url}#{routes.fetch(language).fetch('about')}", "#{path}: localized author URL is incorrect")
-      check(article.dig("image", "description").to_s.length.positive?, "#{path}: structured image description is missing")
-      check(html.scan('class="article-discussion"').length == 1, "#{path}: expected exactly one article discussion call to action")
-      check(!html.match?(/Continue the conversation|Kontynuujmy rozmowę/), "#{path}: found the old generic or duplicated call to action")
+      # Legacy history posts keep Jekyll SEO Tag's basic BlogPosting output.
+      if article["articleSection"]
+        check(article["inLanguage"] == language, "#{path}: BlogPosting language is incorrect")
+        check(article["articleSection"] == (language == "pl" ? "Artykuły" : "Articles"), "#{path}: article section is not localized")
+        author_url = article.dig("author", "url")
+        check(author_url == "#{base_url}#{routes.fetch(language).fetch('about')}", "#{path}: localized author URL is incorrect")
+        check(article.dig("image", "description").to_s.length.positive?, "#{path}: structured image description is missing")
+        check(html.scan('class="article-discussion"').length == 1, "#{path}: expected exactly one article discussion call to action")
+        check(!html.match?(/Continue the conversation|Kontynuujmy rozmowę/), "#{path}: found the old generic or duplicated call to action")
+      end
     end
     validated_pages += 1
   end

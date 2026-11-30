@@ -1,5 +1,6 @@
 ---
 layout: repo-desc
+translation_key: history_blog_jekyll
 title:  "The blog itself with Jekyll"
 author: "Adam Miszczak"
 categories: [history]

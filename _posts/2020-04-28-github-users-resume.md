@@ -1,5 +1,6 @@
 ---
 layout: repo-desc
+translation_key: history_github_users_resume
 title:  "Github Users Resume"
 author: "Adam Miszczak"
 categories: [history]
