@@ -154,3 +154,7 @@ ai_visibility_report_contribution:
   en: /articles/ai-visibility-is-not-one-ranking
   pl: /pl/artykuly/widocznosc-ai-to-nie-jeden-ranking
   x_default: /articles/ai-visibility-is-not-one-ranking
+common_crawl_sitemap_discovery:
+  en: /articles/common-crawl-sitemap-discovery
+  pl: /pl/artykuly/mapa-witryny-dla-common-crawl
+  x_default: /articles/common-crawl-sitemap-discovery
