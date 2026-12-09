@@ -158,3 +158,7 @@ common_crawl_sitemap_discovery:
   en: /articles/common-crawl-sitemap-discovery
   pl: /pl/artykuly/mapa-witryny-dla-common-crawl
   x_default: /articles/common-crawl-sitemap-discovery
+link_building_ai_geo:
+  en: /articles/link-building-in-the-ai-geo-era
+  pl: /pl/artykuly/link-building-w-erze-ai-i-geo
+  x_default: /articles/link-building-in-the-ai-geo-era
