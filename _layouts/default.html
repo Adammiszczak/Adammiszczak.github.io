@@ -54,6 +54,7 @@
           <span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
           <span class="menu-toggle-label">{{ copy.menu }}</span>
         </button>
+        <pagefind-modal-trigger placeholder="{{ copy.search }}" shortcut="mod+k"></pagefind-modal-trigger>
         <nav id="site-navigation" aria-label="{{ navigation.aria_label }}" data-site-navigation>
           <ul class="site-nav">
             {% for item in navigation.items %}
@@ -61,11 +62,10 @@
             {% endfor %}
           </ul>
         </nav>
-        <div class="site-header-utility">
-          <pagefind-modal-trigger placeholder="{{ copy.search }}" shortcut="mod+k"></pagefind-modal-trigger>
-          {% include language-switch.html %}
-          {% include theme-toggle.html %}
-        </div>
+      </div>
+      <div class="site-header-utility">
+        {% include language-switch.html %}
+        {% include theme-toggle.html %}
       </div>
     </div>
   </header>
