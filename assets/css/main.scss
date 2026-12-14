@@ -150,7 +150,7 @@ html[data-theme="dark"] .theme-toggle-icon-moon { display: none; }
 .post-meta, .copyright { color: var(--muted); font-size: .9rem; }
 .prose { max-width: 760px; }
 .prose, .prose * { min-width: 0; }
-.prose :is(h2, h3, h4) { scroll-margin-top: 1.5rem; }
+.prose :is(h2, h3, h4) { scroll-margin-top: 8rem; }
 .prose img, .article-hero-image img { max-width: 100%; height: auto; }
 .inline-article-image { display: block; width: 100%; max-width: 100%; height: auto; margin-block: 2rem; }
 .prose a { overflow-wrap: anywhere; }
@@ -160,7 +160,7 @@ html[data-theme="dark"] .theme-toggle-icon-moon { display: none; }
 .article-page > .page-heading { grid-column: 1; }
 .article-page > .prose { grid-column: 1; }
 .article-page > :not(.page-heading):not(.prose):not(.article-toc) { grid-column: 1; }
-.article-toc { grid-column: 2; grid-row: 2; position: sticky; top: 1.5rem; max-height: calc(100vh - 3rem); overflow: auto; margin: 0; padding: 1.2rem 1.1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); box-shadow: 0 10px 28px rgba(24, 39, 44, .07); }
+.article-toc { grid-column: 2; grid-row: 2; position: sticky; top: 8rem; max-height: calc(100vh - 9.5rem); overflow: auto; margin: 0; padding: 1.2rem 1.1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); box-shadow: 0 10px 28px rgba(24, 39, 44, .07); }
 .article-toc summary { display: flex; align-items: center; justify-content: space-between; gap: .8rem; color: var(--ink); font: 700 1.05rem var(--serif); cursor: pointer; list-style: none; }
 .article-toc summary::-webkit-details-marker { display: none; }
 .article-toc summary::after { content: ""; width: .5rem; height: .5rem; border-right: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(45deg); transition: transform .18s ease; }
@@ -175,8 +175,8 @@ html[data-theme="dark"] .theme-toggle-icon-moon { display: none; }
 @media (max-width: 980px) {
   .article-page { display: flex; flex-direction: column; gap: 0; }
   .article-page > .page-heading, .article-page > .prose, .article-page > .article-toc { width: 100%; }
-  .article-page > .prose { order: 1; }
-  .article-toc { order: 2; position: static; max-height: none; margin: 0 0 1rem; padding: .9rem 1rem; }
+  .article-toc { box-sizing: border-box; width: 100%; max-width: 100%; order: 1; position: static; max-height: none; margin: 0 0 1rem; padding: .9rem 1rem; }
+  .article-page > .prose { order: 2; }
   .article-page > :not(.page-heading):not(.prose):not(.article-toc) { order: 3; }
   .article-toc:not([open]) nav { display: none; }
 }
