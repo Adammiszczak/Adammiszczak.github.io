@@ -150,6 +150,7 @@ html[data-theme="dark"] .theme-toggle-icon-moon { display: none; }
 .post-meta, .copyright { color: var(--muted); font-size: .9rem; }
 .prose { max-width: 760px; }
 .prose, .prose * { min-width: 0; }
+.article-page > .prose h2 { margin-top: 2.5rem; }
 .prose :is(h2, h3, h4) { scroll-margin-top: 8rem; }
 .prose img, .article-hero-image img { max-width: 100%; height: auto; }
 .inline-article-image { display: block; width: 100%; max-width: 100%; height: auto; margin-block: 2rem; }
@@ -425,6 +426,7 @@ html[data-theme="dark"] .article-callout-update { --callout-tint: #1d3830; }
   .expertise-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
+  .article-page > .prose h2 { margin-top: 2rem; }
   .article-discussion-actions { align-items: stretch; flex-direction: column; }
   .discussion-button { width: 100%; }
   .home-feature-heading { align-items: flex-start; flex-direction: column; }
