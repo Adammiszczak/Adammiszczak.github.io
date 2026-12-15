@@ -1,8 +1,8 @@
 ---
 layout: main-page
 translation_key: research_contributions
-title: "Badania, raporty i case studies | Adam Miszczak"
-description: "Raporty, badania i case studies z udziałem Adama Miszczaka dotyczące SEO e-commerce, GEO i AI Search."
+title: "Badania, raporty i case studies"
+description: "Udział Adama Miszczaka w badaniach i analizach dotyczących enterprise e-commerce, odkrywania produktów przez AI, GEO i AI Search."
 permalink: /pl/badania/
 lang: pl
 locale: pl_PL
@@ -21,7 +21,7 @@ Dzielę się perspektywą praktyka w badaniach dotyczących e-commerce, GEO i AI
 
 **PromptEye i Altavia Kamikaze + K2 · dane z października 2026 roku**
 
-Badanie rekomendacji AI w 12 głównych kategoriach zakupowych w Polsce. Dodałem komentarz ekspercki jako SEO & GEO executive w Allegro. Strona badania opisuje metodologię i wyniki dla poszczególnych kategorii.
+Badanie rekomendacji AI w 12 głównych kategoriach zakupowych w Polsce. Dodałem komentarz ekspercki jako Senior SEO Specialist w Allegro, dzieląc się perspektywą z obszaru SEO i GEO. Strona badania opisuje metodologię i wyniki dla poszczególnych kategorii.
 
 <figure class="article-hero-image">
   <img src="{{ '/assets/img/articles/raport-z-wizualizacja-ciemna.png' | relative_url }}" alt="Ciemna grafika raportu PromptEye E-commerce w rekomendacjach zakupowych AI w Polsce." loading="lazy">
@@ -32,7 +32,7 @@ Badanie rekomendacji AI w 12 głównych kategoriach zakupowych w Polsce. Dodałe
 - [Przeczytaj moją analizę: Widoczność w AI to nie jeden ranking]({{ '/pl/artykuly/widocznosc-ai-to-nie-jeden-ranking' | relative_url }})
 - [Przeczytaj mój oryginalny wpis na Substacku](https://amiszczak.substack.com/p/ai-visibility-is-not-one-ranking)
 
-![Grafika raportu przedstawiająca Adama Miszczaka i jego komentarz jako SEO & GEO executive w Allegro.]( {{ '/assets/img/articles/portret-ciemna.png' | relative_url }} ){: .inline-article-image }
+![Grafika raportu przedstawiająca Adama Miszczaka jako współautora komentarza do badania.]( {{ '/assets/img/articles/portret-ciemna.png' | relative_url }} ){: .inline-article-image }
 
 *Grafika z udziałem eksperta przygotowana przez PromptEye i Altavia Kamikaze + K2.*
 

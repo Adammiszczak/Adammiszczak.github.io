@@ -133,7 +133,7 @@ end
 
 root = File.read(File.join(SITE_DIR, "index.html"))
 check(alternate_pairs(root).include?(["x-default", "#{base_url}/"]), "English home page must be the root x-default")
-check(root.include?("Senior SEO / GEO &amp; AI Search Specialist") || root.include?("Senior SEO / GEO & AI Search Specialist"), "Root must remain the English home page")
+check(root.match?(/<h1[^>]*>SEO &amp; GEO Executive<\/h1>/), "Root must present Adam's SEO & GEO Executive identity")
 check(!root.include?("Choose a language"), "Root must not be a language selector page")
 check(!Dir.exist?(File.join(SITE_DIR, "en")), "English content must not be moved into an /en/ catalog")
 

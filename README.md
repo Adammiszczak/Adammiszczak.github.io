@@ -1,77 +1,78 @@
-# Adam Miszczak — Enterprise SEO, GEO & AI Search
+# Adam Miszczak | SEO & GEO Executive
 
-This repository contains Adam Miszczak's Jekyll technical blog and research lab. It supports his professional profile with practical analysis for international e-commerce, product, SEO and engineering teams. It is not the primary consulting sales site.
+Adam Miszczak is an SEO & GEO Executive focused on international enterprise e-commerce, AI-powered discovery, engineering, automation and cross-functional strategy. His professional approach connects enterprise search, product data, infrastructure, AI evaluation and scalable automation with end-to-end initiative ownership and business-oriented decisions.
 
-## Site structure
+**Enterprise Search · Strategy · Technology · Business Growth**
 
-- Main page source files are grouped under `pages/en/` and `pages/pl/`. Their explicit `permalink` values preserve the public routes independently of the source folders.
-- `/` is the English home page; `/about-me/`, `/articles/` and `/history/` remain at their established English URLs. English pages do not use an `/en/` prefix.
-- Polish content lives under `/pl/`, with localized paths such as `/pl/o-mnie/` and `/pl/artykuly/`. Preserve published URLs when editing or translating pages.
-- `/articles/` contains current expert articles. New English articles use `section: articles` and `categories: [articles]`.
-- `/history/` preserves earlier projects and posts. Keep their published URLs and history classification stable.
-- `/sitemap/` and `/pl/mapa-strony/` are the human-readable sitemaps. Jekyll generates `/sitemap.xml`; `robots.txt` allows all crawlers and points to it.
-- `/feed.xml` and `/pl/feed.xml` contain English and Polish posts respectively.
+Adam has worked in SEO since 2018 and currently works at Allegro as a **Senior SEO Specialist**. SEO & GEO Executive describes his professional positioning; it does not change his formal employment title.
 
-## Language and theme controls
+This repository contains the source code for Adam's bilingual professional website, technical research platform and article archive. It presents practical perspectives on enterprise search, emerging AI technologies, agentic commerce, scalable platform capabilities and the relationship between technology and business growth. The site is a public knowledge base and professional portfolio for business leaders, search practitioners, product teams, engineers and organisations working through changes in digital discovery.
 
-The language switch appears in the header and footer. It links to the equivalent page when a translation exists; otherwise, it links to the other language's home page. Navigation, repeated site copy and article calls to action are localized through the files in `_data/` and `_includes/`.
+## Professional areas of expertise
 
-The theme control also appears in the header and footer. Light mode is the default. A visitor's explicit choice is saved in that browser's `localStorage`; the site does not infer a theme from the operating system. Keep both controls keyboard accessible, clearly labeled in each language, and usable on narrow screens.
+- Enterprise SEO and GEO strategy connected to business priorities and measurable outcomes.
+- Cross-functional ownership and delivery across Product, Engineering, Data, Marketing and commercial teams.
+- International e-commerce and marketplace search, product discovery, Google Merchant Center and product data.
+- Technical SEO, programming, APIs, observability, infrastructure and reusable platform capabilities.
+- AI Search, automation, evaluation, quality assurance and agentic systems.
 
-Translated pages have a language-specific HTML `lang`, self-referencing canonical, and matching reciprocal `hreflang` entries. Each configured `x-default` points to the English equivalent. Do not add alternates for a translation that does not exist.
+## Website and selected publications
 
-## Authoring content
+- [Home](https://adammiszczak.github.io/)
+- [About Adam](https://adammiszczak.github.io/about-me/)
+- [Professional recommendations](https://adammiszczak.github.io/recommendations/)
+- [Research and contributions](https://adammiszczak.github.io/research/)
+- [Articles](https://adammiszczak.github.io/articles/)
+- [History archive](https://adammiszczak.github.io/history/)
+- [LinkedIn](https://www.linkedin.com/in/adam-miszczak/) · [Substack](https://amiszczak.substack.com/) · [GitHub](https://github.com/Adammiszczak)
 
-Use `_templates/article.md` for a new English expert article. Include a clear title, date, useful description, approved tags from `_data/taxonomy.yml`, an article-specific image with accurate alt text, the relevant LinkedIn URL, and the canonical URL of the full article on the primary Substack publication. Ground factual claims in public sources, preferably primary documentation, and label analysis or inference clearly.
+Selected writing:
 
-Create a Polish article as a separate post with a natural Polish title and translated slug under `/pl/artykuly/`. Give both versions the same stable `translation_key`, then add their paths and the English `x_default` to `_data/localized_pages.yml`. Keep Polish navigation and shared copy in `_data/navigation.yml` and `_data/site_copy.yml`; locale-specific destinations belong in `_data/locale_routes.yml`. Use established Polish professional terms naturally, retaining product and industry names such as AI Search, GEO, SEO, e-commerce and Google Merchant Center where appropriate.
+- [Managing SEO / GEO in an Enterprise E-commerce Platform](https://adammiszczak.github.io/articles/managing-seo-geo-enterprise-ecommerce)
+- [SEO and GEO Should Work as a System](https://adammiszczak.github.io/articles/seo-and-geo-should-work-as-a-system)
+- [AI SEO Automation Needs Evals, Not Vibes](https://adammiszczak.github.io/articles/ai-seo-automation-needs-evals-not-vibes)
+- [Advanced agent readiness for enterprise e-commerce platforms](https://adammiszczak.github.io/articles/advanced-agent-readiness-enterprise-ecommerce)
+- [How to Measure GEO Performance Beyond Prompt Monitoring](https://adammiszczak.github.io/articles/how-to-measure-geo-performance-beyond-prompt-monitoring)
 
-Do not add a second discussion call to action to an article's Markdown body: `_layouts/article.html` includes the localized block. Preserve existing post URLs and add redirects if an approved URL change requires one.
+## Repository structure
 
-This is a public repository. Do not put local paths, private workspace names or links to private research files in public content, metadata, documentation or generated pages. Research from other authorized workspaces may inform an article, but cite public sources and write the analysis in original wording.
+- `pages/en/` and `pages/pl/`: English and Polish site pages with explicit public permalinks.
+- `_posts/`: current expert articles and the preserved history archive.
+- `_templates/article.md`: starting point for new expert-article front matter; automated-import checks are in `_scripts/validate_article_import.rb`.
+- `_layouts/`, `_includes/` and `_data/`: shared page layouts, interface components, navigation, localized copy and route mappings.
+- `_plugins/`: Jekyll extensions for article schema and article archive pagination.
+- `assets/`: site styles, scripts, profile photography and article images.
+- `_scripts/`: localization, article-import, build and content-automation validation utilities.
+- `_docs/`: technical documentation for localization and publishing automation.
+- `.github/workflows/`: site build, pull-request preview, deployment and article-import workflows.
 
-## Editorial direction and publication channels
+## Localization and site architecture
 
-The content should position Adam as a senior Technical SEO, GEO and AI Search strategist who can connect Search, Product, Engineering, Data, Marketing and commercial outcomes. Write for senior practitioners and enterprise e-commerce leaders. Avoid generic SEO advice, hype and claims stronger than the evidence.
+The site uses Jekyll and GitHub Pages. English pages retain their existing root routes; Polish equivalents live under `/pl/`. `_data/localized_pages.yml` maps equivalent pages, while `_data/navigation.yml`, `_data/site_copy.yml` and `_data/locale_routes.yml` hold localized interface text and destinations. Translated pages have their own canonical URL and reciprocal language alternates; each configured `x-default` points to the English page. Translated posts share a stable `translation_key`. The language switch links to an equivalent only when one is configured and otherwise falls back to the other language's home page.
 
-Build articles through observation, verification, nuance, business implications and a practical operating model. Treat claims as confirmed, observed, hypothesis or unknown; verify current technical claims against official documentation and reliable primary sources. Keep crawling, discovery, retrieval, ranking, citations, referrals, transactions and model training distinct. Do not treat correlation as causation or traffic as the final business measure. Consider enterprise scale, international markets, data quality, implementation cost, ownership, monitoring and rollback.
+Language and theme controls appear in the header and footer. Light mode is the default, and an explicit theme choice is saved in `localStorage`. Keep the controls localized, keyboard accessible and usable on narrow screens.
 
-Content automation uses the Google Sheet as its publishing manifest, the Google Doc as the complete editorial source, and a Google Drive binary as the lead image source. Substack URLs are public publication references, and LinkedIn URLs are social/discussion references. The Telegram command `/publish <content_id>` triggers n8n to resolve the manifest and dispatch GitHub Actions; the workflow acquires the exact Drive versions, generates and validates the EN/PL article pair, and opens a normal pull request. GitHub Pages remains production, Cloudflare Pages serves PR previews, and a human merges each PR.
-
-Use `https://amiszczak.substack.com/p/<slug>` for a full article's canonical public reference. The workflow accepts only that host and article path; it never fetches Substack. `https://adammiszczak.substack.com` remains for short teasers that link to the full article. `https://substack.com/@adammiszczak` is for identity and discovery. LinkedIn posts and secondary-publication teasers are separate distribution assets. Keep LinkedIn concise and put its source list in the first comment. Keep a teaser short, avoid duplicating the full article, and link clearly to the primary canonical URL.
-
-For article visuals, use a landscape 16:9 editorial direction with a dark navy/near-black background, high-contrast white and cyan/turquoise accents, and one clear technical visual metaphor. Avoid generic stock imagery, robot imagery, unreadable fake dashboards and decorative visuals unrelated to the argument. The automated import uses a validated source image; it does not create new image concepts.
-
-See [AGENTS.md](AGENTS.md) for the full content, privacy and implementation rules, and [`_docs/localization-strategy.md`](_docs/localization-strategy.md) for the page and article localization workflow.
+Current expert articles use `section: articles` and `categories: [articles]`; earlier work remains in the history archive with its existing permalinks. `jekyll-seo-tag` supplies page-level SEO and social metadata. The local article-schema plugin extends its existing BlogPosting entity. Jekyll generates `sitemap.xml`, and Pagefind builds the client-side search index.
 
 ## Local development
 
-Install the Ruby version configured in `.github/workflows/build-and-release.yml`, then install the locked dependencies once:
+Use the Ruby version configured in `.github/workflows/build-and-release.yml` and the checked-in Bundler dependencies:
 
 ```bash
 bundle install
-```
-
-Start the local server from the repository root:
-
-```bash
 bundle exec jekyll serve --host 127.0.0.1 --livereload
 ```
 
-Open <http://127.0.0.1:4000/>. Jekyll rebuilds the site as files change; LiveReload refreshes the browser. Stop the server with `Ctrl+C`.
-
-To test search locally, build the site and let Pagefind index it, then start its local preview server:
+To build the production site and preview its search index locally:
 
 ```bash
 JEKYLL_ENV=production bundle exec jekyll build --trace
 npx --yes pagefind@1.5.2 --site ./_site --serve
 ```
 
-Open the local URL printed by Pagefind. Search queries stay in the browser modal; the build has no dedicated search-results route.
+## Build and verification
 
-## Build and verify
-
-Create a production build and check localized routes after the build has populated `_site/`:
+After content, route or metadata changes, run the production build and localization checks:
 
 ```bash
 JEKYLL_ENV=production bundle exec jekyll build --trace
@@ -80,12 +81,12 @@ ruby _scripts/check_localization.rb
 git -c core.whitespace=cr-at-eol diff --check
 ```
 
-The localization checker validates generated language attributes, canonical URLs, reciprocal alternates, local links on configured translated pages, language and theme controls, feeds, crawler access and sitemap membership. If a translation pair or locale route changes, update the owning data files and rerun the build and checker. Inspect the generated HTML for the affected page, including its metadata, article image and structured data.
+The localization checker inspects generated language attributes, canonicals, reciprocal alternates, configured local links, language and theme controls, feeds, crawler access and sitemap membership. Inspect affected HTML in `_site/` after the build. `_site/` is generated output and must not be committed.
 
-`_site/` is generated output and is ignored by Git. Do not commit it.
+## Publishing automation
 
-## GitHub Pages deployment
+The publishing workflow uses a Google Sheet manifest, Google Docs article source and version-checked Google Drive image. Telegram triggers n8n, GitHub Actions acquires and validates the source material, and the workflow opens a normal pull request for human review. Imports create the bilingual Jekyll article pair. GitHub Pages remains production; there is no automatic merge. See [content automation documentation](_docs/content-automation.md) for workflow contracts, permissions and operational details, and [localization strategy](_docs/localization-strategy.md) for translation and route requirements.
 
-The **Build and release** workflow is the deployment path. It runs a production Jekyll build and the localization checker for pull requests and pushes to `main` or `master`. Same-repository pull requests also receive a temporary Cloudflare Pages preview; pull requests never deploy to GitHub Pages. A successful push to either deployment branch, or a manual `workflow_dispatch`, uploads the built `_site/` artifact and deploys it to GitHub Pages. See [_docs/content-automation.md](_docs/content-automation.md) for Google Drive article acquisition and preview setup.
+## Deployment
 
-In the repository's **Settings → Pages**, set the build and deployment source to **GitHub Actions**. No separate `gh-pages` branch or committed `_site/` directory is needed. The workflow uses Bundler and the local Jekyll plugins; keep its Ruby version aligned with the version used for local builds and its deployment permissions limited to the Pages job.
+The **Build and release** GitHub Actions workflow builds and validates pull requests but does not deploy them to production. Same-repository pull requests may receive a Cloudflare Pages preview, which is checked for `X-Robots-Tag: noindex`. Production deployment occurs through GitHub Pages after a human-approved change reaches `main` or `master`, or through an explicitly dispatched workflow. Configure GitHub Pages to use **GitHub Actions**. Keep the workflow's least-privilege permissions and deployment guard intact.

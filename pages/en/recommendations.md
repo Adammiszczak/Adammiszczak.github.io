@@ -1,12 +1,12 @@
 ---
 layout: main-page
 translation_key: recommendations
-title: "Opinions about Adam Miszczak: International and Enterprise SEO & GEO"
-description: Professional recommendations for Adam Miszczak, covering enterprise SEO, GEO, AI Search, technical strategy and cross-functional leadership.
+title: "Professional recommendations and opinions"
+description: Colleague recommendations about Adam Miszczak's enterprise search expertise, business perspective, technical depth and cross-functional initiative ownership.
 permalink: /recommendations/
 ---
 
-# Opinions about Adam Miszczak
+# Professional recommendations and opinions
 
 These recommendations were shared by colleagues and professionals on LinkedIn. Reviewer names have been omitted. Read the [recommendations on LinkedIn](https://www.linkedin.com/in/adam-miszczak/details/recommendations/).
 

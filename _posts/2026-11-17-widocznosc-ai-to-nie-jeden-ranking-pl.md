@@ -39,7 +39,7 @@ Dodałem komentarz ekspercki do badania [*E-commerce w rekomendacjach zakupowych
 
 ![Grafika raportu przedstawiająca Adama Miszczaka i pytanie, czy AI rozumie, kiedy i dlaczego powinno polecić sklep.]( /assets/img/articles/portret-ciemna.png ){: .inline-article-image }
 
-*Grafika PromptEye i Altavia Kamikaze + K2, prezentująca mój komentarz jako SEO & GEO executive w Allegro.*
+*Grafika PromptEye i Altavia Kamikaze + K2, prezentująca mój komentarz ekspercki do badania.*
 
 ## Rekomendacja zależy od zadania zakupowego
 

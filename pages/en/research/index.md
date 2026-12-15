@@ -1,8 +1,8 @@
 ---
 layout: main-page
 translation_key: research_contributions
-title: "Research, reports and case studies | Adam Miszczak"
-description: "Reports, studies and case studies featuring Adam Miszczak's contributions to enterprise e-commerce SEO, GEO and AI Search."
+title: "Research, reports and case studies"
+description: "Research contributions and analysis by Adam Miszczak on enterprise e-commerce, AI-powered product discovery, GEO and AI Search."
 permalink: /research/
 lang: en
 locale: en_US
@@ -21,7 +21,7 @@ I contribute practitioner perspectives to research on e-commerce, GEO and AI Sea
 
 **PromptEye and Altavia Kamikaze + K2 · October 2026 data**
 
-A study of AI recommendations across 12 major shopping categories in Poland. I contributed an expert comment as SEO & GEO executive at Allegro. The study page presents its methodology and category findings.
+A study of AI recommendations across 12 major shopping categories in Poland. I contributed an expert comment as a Senior SEO Specialist at Allegro, drawing on my SEO and GEO perspective. The study page presents its methodology and category findings.
 
 <figure class="article-hero-image">
   <img src="{{ '/assets/img/articles/raport-z-wizualizacja-ciemna.png' | relative_url }}" alt="Dark report artwork showing the PromptEye study E-commerce in AI shopping recommendations in Poland." loading="lazy">
@@ -32,7 +32,7 @@ A study of AI recommendations across 12 major shopping categories in Poland. I c
 - [Read my analysis: AI visibility is not one ranking]({{ '/articles/ai-visibility-is-not-one-ranking' | relative_url }})
 - [Read my original Substack post](https://amiszczak.substack.com/p/ai-visibility-is-not-one-ranking)
 
-![Report artwork presenting Adam Miszczak and his contribution as SEO & GEO executive at Allegro.]( {{ '/assets/img/articles/portret-ciemna.png' | relative_url }} ){: .inline-article-image }
+![Report artwork featuring Adam Miszczak as a contributor to the study.]( {{ '/assets/img/articles/portret-ciemna.png' | relative_url }} ){: .inline-article-image }
 
 *Contributor visual by PromptEye and Altavia Kamikaze + K2.*
 

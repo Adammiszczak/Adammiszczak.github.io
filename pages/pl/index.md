@@ -4,63 +4,68 @@ lang: pl
 locale: pl_PL
 translation_key: home
 permalink: /pl/
-title: SEO dla enterprise e-commerce, GEO i AI Search — Adam Miszczak
-description: Adam Miszczak — specjalista SEO, GEO i AI Search. Międzynarodowy e-commerce, SEO techniczne, odkrywanie produktów i automatyzacja.
+title: Adam Miszczak | SEO & GEO Executive
+description: Adam Miszczak, SEO & GEO Executive. Strategia SEO i AI Search, technologia oraz rozwój biznesu w międzynarodowym e-commerce i marketplace’ach.
 author:
   name: Adam Miszczak
   url: https://adammiszczak.github.io/pl/o-mnie/
 image:
   path: /assets/img/adam-miszczak.jpg
-  alt: Adam Miszczak, specjalista SEO, GEO i AI Search, uśmiecha się na tle kolorowego muralu.
-hero_eyebrow: Adam Miszczak · SEO, GEO i AI Search
-hero_heading: SEO dla dużego e-commerce i AI Search
-hero_intro: Pomagam międzynarodowym firmom e-commerce i marketplace’om rozwiązywać złożone problemy związane z wyszukiwaniem i odkrywaniem produktów. Łączę SEO techniczne, współpracę między zespołami, inżynierię i rozwijające się systemy AI Search.
-hero_supporting: Od 2018 roku pracuję na styku SEO i technologii. Łączę analizę techniczną, uporządkowane badania i automatyzację z praktycznymi realiami wdrażania zmian na złożonych platformach.
-hero_image_alt: Adam Miszczak, specjalista SEO, GEO i AI Search, uśmiecha się na tle kolorowego muralu.
+  alt: Adam Miszczak, ekspert SEO, GEO i AI Search.
+hero_eyebrow: Adam Miszczak
+hero_heading: SEO & GEO Executive
+hero_intro: Łączę strategię wyszukiwania, technologię i rozwój biznesu w międzynarodowym e-commerce oraz na platformach marketplace. Zajmuję się strategią SEO i GEO, odkrywaniem produktów, inżynierią i realizacją inicjatyw we współpracy z różnymi zespołami.
+hero_supporting: Myślenie strategiczne. Techniczna wiedza. Praktyczna realizacja.
+hero_image_alt: Adam Miszczak, ekspert SEO, GEO i AI Search.
 ---
 
 {% include profile-hero.html %}
 
-## Obszary specjalizacji
+## Strategia SEO i rozwój biznesu w enterprise e-commerce
 
-### SEO techniczne dla dużych serwisów
+Pracuję nad złożonymi wyzwaniami wyszukiwania, które łączą cele handlowe, informacje o produktach, technologię i realizację działań w organizacji. Łączę szanse biznesowe z systemami i zespołami, które mogą na nie odpowiedzieć, a następnie określam, jak zweryfikować efekty.
 
-Dostępność witryny dla robotów wyszukiwarek, indeksacja, renderowanie, architektura dużych serwisów i diagnostyka techniczna. Analizuję, jak systemy wyszukiwania przetwarzają złożone witryny i co wpływa na ich widoczność.
+### Strategia i wpływ na biznes
 
-### Międzynarodowe SEO e-commerce
+Strategię enterprise SEO i GEO odnoszę do celów biznesowych, potrzeb klientów i priorytetów rynkowych. Oceniając możliwości, biorę pod uwagę dowody, potencjalny wpływ, poziom pewności, nakład pracy inżynieryjnej, skalowalność i ryzyko. Widoczność w wyszukiwarce to jeden z sygnałów; decyzje powinny też uwzględniać wartościowy popyt, odkrywanie produktów, zamówienia i inne miary związane z celem biznesowym.
 
-Widoczność w dużych katalogach produktów, na wielu rynkach i w środowisku marketplace’ów. Zajmuję się odkrywaniem produktów, danymi strukturalnymi, Google Merchant Center oraz spójnością informacji produktowych w różnych systemach.
+### Przywództwo i realizacja inicjatyw między zespołami
 
-### GEO i AI Search
+Biorę odpowiedzialność za złożone inicjatywy: doprecyzowuję problem, uzgadniam działania z interesariuszami, definiuję wymagania i zależności oraz prowadzę prace przez wdrożenie i weryfikację. Często oznacza to łączenie perspektyw Product, Engineering, Data, Marketing, Infrastructure, Security, Legal i Commercial, aby zespoły mogły podjąć praktyczną decyzję i przejść do działania.
 
-Badam, jak systemy wyszukiwania oparte na AI pobierają, interpretują i prezentują informacje. Interesują mnie m.in. retrieval, cytowania źródeł, odkrywanie produktów, AI Overviews oraz praktyczna ocena nowych funkcji wyszukiwania.
+### Enterprise SEO, GEO i AI Search
 
-### Wdrażanie SEO we współpracy z różnymi zespołami
+Moja praca obejmuje SEO w międzynarodowym e-commerce i marketplace’ach, techniczne podstawy, architekturę serwisów, crawling, renderowanie i indeksowanie. Analizuję też odkrywanie produktów w dużych katalogach, dane strukturalne, Google Merchant Center oraz sposób, w jaki systemy AI Search pobierają i prezentują informacje. Oddzielam funkcje potwierdzone w dokumentacji od obserwacji i hipotez, a pomiar rozszerzam poza pozycje i wzmianki.
 
-Łączę wymagania SEO z pracą zespołów produktu, inżynierii, infrastruktury, bezpieczeństwa, prawnych i innych interesariuszy. Porządkuję złożone inicjatywy, rozpoznaję zależności i przekładam ustalenia techniczne na jasne priorytety oraz wymagania wdrożeniowe.
+### Inżynieria, dane i infrastruktura
 
-### Programowanie, automatyzacja i ocena AI
+Programowanie i analiza techniczna pomagają mi zrozumieć systemy stojące za widocznością w wyszukiwarkach. Pracuję z danymi produktowymi, API, logami, renderowaniem, integracjami i obserwowalnością. Gdy ten sam problem dotyczy wielu stron, produktów lub rynków, szukam możliwości zbudowania wspólnej funkcji platformy. Dzięki wiedzy technicznej potrafię przekładać ustalenia SEO na wymagania, które zespoły mogą wdrożyć i utrzymywać.
 
-Wykorzystuję programowanie, API, analizę danych i automatyzację do badania problemów technicznych, usprawniania powtarzalnych procesów oraz oceny nowych możliwości AI. Doświadczenie inżynieryjne pomaga mi podchodzić do problemów praktycznie.
+### AI, automatyzacja i systemy agentowe
 
-## Od dowodów technicznych do praktycznych decyzji
+Korzystam z automatyzacji, API i ewaluacji AI, aby zwiększać niezawodność powtarzalnych procesów. W publikacjach analizuję workflow w n8n, kontrolę jakości, gotowość na agentów AI i warunki bezpiecznej realizacji zadań. Oceniam, gdzie AI przynosi praktyczną wartość, a gdzie bardziej przewidywalne są reguły i deterministyczna automatyzacja. Dotyczy to także procesów wykraczających poza SEO, jeśli uzasadnia je potrzeba biznesowa.
 
-Złożone problemy SEO rzadko występują w izolacji. Zmiana na dużej platformie e-commerce może wymagać współpracy kilku zespołów, uwzględnienia zależności technicznych i ograniczeń operacyjnych oraz uzgodnienia konkurujących priorytetów. Samo rozpoznanie problemu to dopiero część pracy.
+## Jak prowadzę złożone inicjatywy
 
-Łączę analizę z wdrożeniem:
+Łączę strategię z praktyczną realizacją:
 
-- **Poznaję system:** sprawdzam, jak wyszukiwarki i platformy AI uzyskują dostęp do informacji i je przetwarzają.
-- **Ustalam priorytety:** odróżniam istotne problemy od mniej ważnych obserwacji i niepotwierdzonych założeń.
-- **Uzgadniam działania:** przekładam wymagania techniczne na konkretne zadania dla zaangażowanych zespołów.
-- **Weryfikuję efekty:** korzystam z danych, testów i monitoringu, by ocenić, czy zmiana działa zgodnie z założeniami.
+1. Rozumiem cel biznesowy i system, którego dotyczy problem.
+2. Rozpoznaję możliwości, ograniczenia i zależności.
+3. Ustalam priorytety na podstawie wpływu, dowodów, nakładu pracy, skalowalności i ryzyka.
+4. Uzgadniam działania z interesariuszami oraz definiuję wymagania, odpowiedzialność i kryteria akceptacji.
+5. Prowadzę prace wdrożeniowe, a następnie sprawdzam, czy zmiana działa zgodnie z założeniami.
+6. Mierzę efekty, ulepszam podejście i rozwijam to, co okazuje się przydatne.
 
-Celem jest tworzenie rozwiązań SEO, które są poprawne technicznie, możliwe do wdrożenia i utrzymania w złożonym środowisku.
+## Badania i wybrane artykuły
 
-## Badania, eksperymenty i analizy techniczne
+W artykułach i badaniach analizuję strategię enterprise search, systemy techniczne, ewaluację AI i konsekwencje biznesowe. Przykłady:
 
-Publikuję badania i praktyczne analizy dotyczące SEO dla dużych serwisów, międzynarodowego e-commerce, GEO, AI Search, danych produktowych i automatyzacji. Oddzielam funkcje opisane w dokumentacji od obserwacji i hipotez, wyjaśniam ograniczenia metodologiczne i skupiam się na wnioskach przydatnych w decyzjach technicznych oraz strategicznych.
+- [Zarządzanie SEO / GEO na dużej platformie e-commerce]({{ '/pl/artykuly/zarzadzanie-seo-geo-na-platformie-e-commerce' | relative_url }})
+- [SEO i GEO powinny działać jako jeden system]({{ '/pl/artykuly/seo-i-geo-jako-jeden-system' | relative_url }})
+- [Automatyzacja SEO z AI potrzebuje ewaluacji, nie intuicji]({{ '/pl/artykuly/automatyzacja-seo-ai-potrzebuje-ewaluacji' | relative_url }})
+- [Zaawansowana gotowość platform e-commerce na agentów]({{ '/pl/artykuly/zaawansowana-gotowosc-platform-ecommerce-na-agentow' | relative_url }})
 
-[Zobacz najnowsze artykuły]({{ '/pl/artykuly/' | relative_url }}) · [Zobacz archiwum wcześniejszych projektów]({{ '/pl/historia/' | relative_url }})
+[Zobacz wszystkie artykuły]({{ '/pl/artykuly/' | relative_url }}) · [Poznaj mój udział w badaniach]({{ '/pl/badania/' | relative_url }})
 
 ### Najnowsze artykuły
 
@@ -77,20 +82,14 @@ Publikuję badania i praktyczne analizy dotyczące SEO dla dużych serwisów, mi
 </ul>
 {% endif %}
 
-## O moim doświadczeniu
+## Doświadczenie i rekomendacje
 
-Od 2018 roku pracuję w SEO, równolegle realizując projekty programistyczne i techniczne związane ze zbieraniem danych, rozszerzeniami przeglądarkowymi, API i automatyzacją procesów. To doświadczenie wpływa na sposób, w jaki analizuję problemy z widocznością: sprawdzam mechanizmy, ograniczenia i założenia, a potem szukam rozwiązań, które można utrzymać.
+Pracuję w SEO od 2018 roku, a obecnie pracuję w Allegro na stanowisku Senior SEO Specialist. Określenie SEO & GEO Executive opisuje mój profil zawodowy i strategiczny zakres pracy, a nie formalną nazwę stanowiska.
 
-Obecnie koncentruję się na międzynarodowym e-commerce, SEO technicznym, GEO i AI Search oraz na zmianach w sposobach odkrywania produktów.
-
-[Poznaj mnie bliżej]({{ '/pl/o-mnie/' | relative_url }}) · [Skontaktuj się ze mną na LinkedIn](https://www.linkedin.com/in/adam-miszczak/)
+Przeczytaj więcej o moim [doświadczeniu]({{ '/pl/o-mnie/' | relative_url }}), [rekomendacjach współpracowników]({{ '/pl/rekomendacje/' | relative_url }}) i [wcześniejszych projektach]({{ '/pl/historia/' | relative_url }}). Krótsze aktualizacje publikuję na [LinkedIn](https://www.linkedin.com/in/adam-miszczak/).
 
 ## Porozmawiajmy
 
-Chętnie porozmawiam o SEO dla dużych serwisów, międzynarodowym e-commerce, AI Search, strategii technicznej i złożonych projektach wymagających współpracy wielu zespołów.
+Chętnie porozmawiam o strategii enterprise search, międzynarodowym e-commerce, AI Search, systemach technicznych i złożonych inicjatywach wymagających współpracy wielu zespołów.
 
-[Napisz do mnie na LinkedIn](https://www.linkedin.com/in/adam-miszczak/)
-
-Adam Miszczak
-
-SEO dla dużych serwisów · Międzynarodowe e-commerce · GEO i AI Search · Inżynieria i automatyzacja
+[Skontaktuj się ze mną na LinkedIn](https://www.linkedin.com/in/adam-miszczak/)

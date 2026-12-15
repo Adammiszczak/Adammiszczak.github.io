@@ -4,17 +4,17 @@ lang: pl
 locale: pl_PL
 translation_key: recommendations
 permalink: /pl/rekomendacje/
-title: "Opinie o Adamie Miszczaku: międzynarodowe SEO i GEO dla dużych firm"
-description: Rekomendacje dotyczące pracy Adama Miszczaka w obszarach SEO dla dużych firm, GEO, AI Search, strategii technicznej i współpracy między zespołami.
+title: "Rekomendacje zawodowe i opinie"
+description: Rekomendacje współpracowników dotyczące kompetencji Adama Miszczaka w enterprise SEO i GEO, perspektywy biznesowej, wiedzy technicznej i prowadzenia inicjatyw między zespołami.
 author:
   name: Adam Miszczak
   url: https://adammiszczak.github.io/pl/o-mnie/
 image:
   path: /assets/img/adam-miszczak.jpg
-  alt: Adam Miszczak, specjalista SEO, GEO i AI Search dla międzynarodowego e-commerce.
+  alt: Adam Miszczak, ekspert SEO, GEO i AI Search.
 ---
 
-# Opinie o Adamie Miszczaku
+# Rekomendacje zawodowe i opinie
 
 Poniższe rekomendacje opublikowali na LinkedIn współpracownicy i osoby z branży. Imiona i nazwiska autorów zostały pominięte. [Zobacz rekomendacje na LinkedIn](https://www.linkedin.com/in/adam-miszczak/details/recommendations/).
 

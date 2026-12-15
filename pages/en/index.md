@@ -2,57 +2,62 @@
 layout: main-page
 translation_key: home
 permalink: /
-title: Enterprise SEO, GEO & AI Search | Adam Miszczak
-description: Senior SEO specialist working across international enterprise e-commerce, technical SEO, product discovery, GEO and AI Search.
-hero_eyebrow: Adam Miszczak · Enterprise SEO, GEO & AI Search
-hero_heading: Enterprise SEO and AI Search at scale
-hero_intro: I help international e-commerce and marketplace organisations solve complex search and product discovery challenges, connecting technical SEO, cross-functional delivery, engineering and emerging AI search systems.
-hero_supporting: Since 2018, I have worked at the intersection of SEO and technology. I combine technical investigation, structured research and automation with the practical realities of improving complex digital platforms.
-hero_image_alt: Adam Miszczak, enterprise SEO, GEO and AI Search specialist, smiling in front of a colourful graffiti wall.
+title: Adam Miszczak | SEO & GEO Executive
+description: SEO & GEO Executive connecting enterprise search strategy, technology and business growth across international e-commerce and marketplace environments.
+hero_eyebrow: Adam Miszczak
+hero_heading: SEO & GEO Executive
+hero_intro: I connect enterprise search, technology and business growth in international e-commerce and marketplace environments. My work spans SEO and GEO strategy, product discovery, engineering and cross-functional delivery.
+hero_supporting: Strategic thinking. Technical depth. Hands-on execution.
+hero_image_alt: Adam Miszczak, SEO, GEO and AI Search Expert
 ---
 
 {% include profile-hero.html %}
 
-## Areas of expertise
+## Expertise across enterprise search and business growth
 
-### Enterprise technical SEO
+I work on complex search challenges where commercial priorities, product information, technology and organisational delivery meet. My approach connects the opportunity to the systems and teams that can act on it, then defines how to validate the result.
 
-Crawlability, indexation, rendering, large-scale site architecture and technical diagnostics. I investigate how search systems interact with complex websites and what affects discoverability at scale.
+### Strategy and business impact
 
-### International e-commerce SEO
+I frame enterprise SEO and GEO around business objectives, customer needs and market priorities. Opportunity assessment considers evidence, potential impact, confidence, engineering effort, scalability and risk. Search visibility is one signal; decisions should also account for qualified demand, product discovery, orders and other measures that fit the business objective.
 
-Search visibility across large product catalogues, international markets and marketplace environments. My focus includes product discovery, structured data, Google Merchant Center and consistency of product information across systems.
+### Cross-functional leadership and execution
 
-### GEO and AI Search
+I take ownership of complex initiatives by clarifying the problem, aligning stakeholders, defining requirements and dependencies, and driving work through delivery and validation. That often means connecting Product, Engineering, Data, Marketing, Infrastructure, Security, Legal and Commercial perspectives so teams can make a practical decision and act on it.
 
-Research into how AI-powered search experiences access, interpret and present information. I explore retrieval, citations, product discovery, AI Overviews and practical ways to evaluate emerging search capabilities.
+### Enterprise SEO, GEO and AI Search
 
-### Cross-functional SEO delivery
+My work spans international e-commerce and marketplace SEO, technical foundations, site architecture, crawling, rendering and indexing. I also examine product discovery across catalogues, structured data and Google Merchant Center, alongside how AI Search experiences retrieve and present information. I separate documented capabilities from observations and hypotheses, and measure beyond rankings or mentions.
 
-Connecting SEO requirements with Product, Engineering, Infrastructure, Security, Legal and other stakeholders. I structure complex initiatives, identify dependencies and translate technical findings into clear priorities and implementation requirements.
+### Engineering, data and infrastructure
 
-### Programming, automation and AI evaluation
+Programming and technical investigation help me understand systems behind search behaviour. I work with product data, APIs, logs, rendering, integrations and observability, and look for reusable platform capabilities when the same issue affects many pages, products or markets. This technical depth helps turn an SEO finding into requirements teams can implement and maintain.
 
-Using programming, APIs, data analysis and automation to investigate technical problems, improve repeatable workflows and evaluate emerging AI capabilities. My engineering background supports practical problem-solving.
+### AI, automation and agentic systems
 
-## From technical evidence to practical decisions
+I use automation, APIs and AI evaluation to make repeatable work more reliable. My research covers n8n workflows, quality checks, agent readiness and the conditions needed for safe task completion. I consider where AI adds practical value and where deterministic rules are more predictable, including workflows beyond SEO when the business need supports them.
 
-Complex SEO challenges rarely exist in isolation. A change to a large e-commerce platform may involve several teams, technical dependencies, operational constraints and competing priorities. Identifying the issue is only one part of the work.
+## How I approach complex initiatives
 
-My approach connects investigation with implementation:
+My operating approach connects strategy with hands-on execution:
 
-- **Understand the system:** investigate how search engines and AI-powered platforms access and process information.
-- **Identify priorities:** distinguish material issues from lower-impact findings and unsupported assumptions.
-- **Align stakeholders:** translate technical requirements into clear actions for the teams involved.
-- **Validate the outcome:** use evidence, testing and monitoring to understand whether an improvement works as intended.
+1. Understand the business objective and the system behind the problem.
+2. Identify opportunities, constraints and dependencies.
+3. Prioritise using impact, evidence, implementation effort, scalability and risk.
+4. Align stakeholders and define clear requirements, owners and acceptance criteria.
+5. Drive implementation, then validate that the change works as intended.
+6. Measure the outcome, improve the approach and scale what proves useful.
 
-The objective is to make search improvements technically sound, practical to implement and maintainable across complex environments.
+## Research and selected writing
 
-## Research, experiments and technical insights
+My articles and research examine enterprise search strategy, technical systems, AI evaluation and business implications. Examples include:
 
-I publish research and practical analysis on enterprise SEO, international e-commerce, GEO, AI Search, product data and automation. I distinguish documented capabilities from observations and hypotheses, explain methodological limitations, and focus on conclusions that can support better technical and strategic decisions.
+- [Managing SEO / GEO in an Enterprise E-commerce Platform]({{ '/articles/managing-seo-geo-enterprise-ecommerce' | relative_url }})
+- [SEO and GEO Should Work as a System]({{ '/articles/seo-and-geo-should-work-as-a-system' | relative_url }})
+- [AI SEO Automation Needs Evals, Not Vibes]({{ '/articles/ai-seo-automation-needs-evals-not-vibes' | relative_url }})
+- [Advanced agent readiness for enterprise e-commerce platforms]({{ '/articles/advanced-agent-readiness-enterprise-ecommerce' | relative_url }})
 
-[Read my latest articles]({{ '/articles/' | relative_url }}) · [Explore my project history]({{ '/history/' | relative_url }})
+[Browse all articles]({{ '/articles/' | relative_url }}) · [Read about my research contributions]({{ '/research/' | relative_url }})
 
 ### Latest articles
 
@@ -69,20 +74,14 @@ I publish research and practical analysis on enterprise SEO, international e-com
 </ul>
 {% endif %}
 
-## About my background
+## Background and recommendations
 
-I have worked in SEO since 2018, alongside programming and technical projects involving data collection, browser extensions, APIs and workflow automation. That engineering background shapes how I investigate search problems: I look at underlying mechanisms, constraints and assumptions, and seek solutions that can be maintained over time.
+I have worked in SEO since 2018 and currently work at Allegro as a Senior SEO Specialist. My professional positioning as an SEO & GEO Executive describes the strategic and cross-functional scope of my work; it does not change my formal employment title.
 
-Today, my focus is international enterprise e-commerce, technical SEO, GEO and AI Search, including how product discovery is changing.
-
-[Read more about me]({{ '/about-me/' | relative_url }}) · [Connect on LinkedIn](https://www.linkedin.com/in/adam-miszczak/)
+Explore my [professional background]({{ '/about-me/' | relative_url }}), [colleague recommendations]({{ '/recommendations/' | relative_url }}) and [earlier projects]({{ '/history/' | relative_url }}). For shorter professional updates, connect with me on [LinkedIn](https://www.linkedin.com/in/adam-miszczak/).
 
 ## Let's connect
 
-I welcome conversations about enterprise SEO, international e-commerce, AI Search, technical strategy and complex cross-functional initiatives.
+I welcome conversations about enterprise search strategy, international e-commerce, AI Search, technical systems and complex initiatives that bring multiple teams together.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/adam-miszczak/)
-
-Adam Miszczak
-
-Enterprise SEO · International E-commerce · GEO & AI Search · Engineering & Automation

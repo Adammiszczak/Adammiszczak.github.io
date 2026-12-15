@@ -1,10 +1,10 @@
-title: "Adam Miszczak | Senior SEO / GEO & AI Search Specialist"
+title: "Adam Miszczak | SEO & GEO Executive"
 brand_name: Adam Miszczak
-tagline: "International enterprise E-commerce SEO / GEO / AI Search / Agentic Automation"
+tagline: "Enterprise Search · Strategy · Technology · Business Growth"
 lang: en
 locale: en_US
 email: adammiszczak1@gmail.com
-description: "Senior SEO, GEO and AI Search specialist focused on international enterprise e-commerce, product discovery and agentic automation."
+description: "SEO & GEO Executive connecting enterprise search strategy, technology and business growth across international e-commerce and marketplace environments."
 url: https://adammiszczak.github.io
 baseurl: ""
 github_username: AdamMiszczak
@@ -34,7 +34,7 @@ defaults:
       lang: en
       image:
         path: /assets/img/adam-miszczak.jpg
-        alt: "Adam Miszczak, Senior SEO / GEO & AI Search Specialist | International enterprise E-commerce SEO / GEO & Agentic Automation"
+        alt: "Adam Miszczak smiling with his arms crossed in front of a colourful graffiti wall."
   - scope:
       path: ""
       type: posts

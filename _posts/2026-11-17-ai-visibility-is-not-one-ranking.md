@@ -34,7 +34,7 @@ I contributed an expert comment to [*E-commerce w rekomendacjach zakupowych AI w
 
 ![Report artwork featuring Adam Miszczak and the question of whether AI understands when and why it should recommend a shop.]( /assets/img/articles/portret-ciemna.png ){: .inline-article-image }
 
-*Report artwork by PromptEye and Altavia Kamikaze + K2, featuring my contribution as SEO & GEO executive at Allegro.*
+*Report artwork by PromptEye and Altavia Kamikaze + K2, featuring my practitioner comment on the study.*
 
 ## A recommendation depends on the shopping task
 

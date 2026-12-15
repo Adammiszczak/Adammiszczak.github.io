@@ -11,7 +11,7 @@ author:
   url: https://adammiszczak.github.io/pl/o-mnie/
 image:
   path: /assets/img/adam-miszczak.jpg
-  alt: Adam Miszczak, specjalista SEO, GEO i AI Search dla międzynarodowego e-commerce.
+  alt: Adam Miszczak, ekspert SEO, GEO i AI Search
 ---
 
 # Mapa HTML
@@ -20,7 +20,8 @@ image:
 
 - [Strona główna]({{ '/pl/' | relative_url }})
 - [O mnie]({{ '/pl/o-mnie/' | relative_url }})
-- [Rekomendacje]({{ '/recommendations/' | relative_url }})
+- [Rekomendacje]({{ '/pl/rekomendacje/' | relative_url }})
+- [Badania]({{ '/pl/badania/' | relative_url }})
 - [Artykuły]({{ '/pl/artykuly/' | relative_url }})
 - [Archiwum wcześniejszych projektów]({{ '/pl/historia/' | relative_url }})
 - [LinkedIn](https://www.linkedin.com/in/adam-miszczak/)
