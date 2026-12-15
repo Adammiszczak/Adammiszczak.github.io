@@ -49,6 +49,12 @@ image_alt: "Describe the meaningful visible content of the article image."
 # Optional. Localize the caption separately for EN and PL when used.
 # image_caption: "Source or contextual description."
 
+# Optional multi-image gallery. Give every image its own accurate, localized alt text.
+# gallery:
+#   - path: /assets/img/articles/example-detail.jpg
+#     alt: "Describe what is visible in this photo."
+#     caption: "Optional context for readers."
+
 # Keep the exact supplied LinkedIn URL, including lnkd.in links.
 linkedin_url: "https://www.linkedin.com/posts/example"
 
@@ -57,6 +63,8 @@ substack_url: "https://amiszczak.substack.com/p/example-article"
 ---
 
 Write the complete article here.
+
+{% include article-gallery.html images=page.gallery %}
 
 Attribute external analysis and factual claims close to the relevant passage and link to the original public source when available.
 

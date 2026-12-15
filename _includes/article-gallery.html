@@ -1,0 +1,29 @@
+{% assign gallery_locale = include.locale | default: page.lang | default: 'en' %}
+{% if gallery_locale == 'pl' %}
+  {% assign gallery_label = 'Galeria zdjęć z gali Positive Spark' %}
+  {% assign previous_label = 'Poprzednie zdjęcie' %}
+  {% assign next_label = 'Następne zdjęcie' %}
+  {% assign slide_word = 'Zdjęcie' %}
+{% else %}
+  {% assign gallery_label = 'Photos from the Positive Spark awards' %}
+  {% assign previous_label = 'Previous photo' %}
+  {% assign next_label = 'Next photo' %}
+  {% assign slide_word = 'Photo' %}
+{% endif %}
+<section class="article-gallery" data-article-gallery aria-label="{{ gallery_label | escape }}">
+  <div class="article-gallery-slides">
+    {% for item in include.images %}
+      <figure class="article-gallery-slide" data-gallery-slide{% if forloop.first %} data-active="true"{% endif %}>
+        <img src="{{ item.path | relative_url }}" alt="{{ item.alt | escape }}" loading="lazy">
+        {% if item.caption %}<figcaption>{{ item.caption | escape }}</figcaption>{% endif %}
+      </figure>
+    {% endfor %}
+  </div>
+  {% if include.images.size > 1 %}
+    <div class="article-gallery-controls" hidden>
+      <button type="button" data-gallery-previous aria-label="{{ previous_label }}">‹</button>
+      <p data-gallery-status aria-live="polite" aria-atomic="true">{{ slide_word }} 1 / {{ include.images.size }}</p>
+      <button type="button" data-gallery-next aria-label="{{ next_label }}">›</button>
+    </div>
+  {% endif %}
+</section>
