@@ -56,6 +56,13 @@ Give these pillars priority in this order:
 
 ## Content standards
 
+### LinkedIn recommendations
+
+- On the website's recommendations pages, reproduce recommendation text without identifying the recommender. Omit names, profile links, job titles, employers, and other details that could identify the author, even when the LinkedIn source is public and shows the full version.
+- Keep the attribution general (for example, “shared by colleagues on LinkedIn”) and link to Adam's recommendations page on LinkedIn. Preserve the recommendation's meaning and qualifications; do not add claims while translating or editing it.
+- Apply the same anonymization to English and Polish versions. Do not infer identity from contextual details in the recommendation; generalize or omit identifying details where needed.
+- Keep recommendation entries in reverse chronological order by publication date, with the newest recommendation first. Insert each new entry in its date-appropriate position in both language versions; do not simply append newer entries to the end.
+
 Keep the home and About introductions consistent by using the shared `_includes/profile-hero.html` component. When updating its image, preserve meaningful page-specific alt text and responsive single-column behavior on narrow screens.
 
 1. Write new primary content in clear, specific English for international enterprise e-commerce. Use the exact specialties naturally: enterprise technical SEO, international e-commerce SEO, GEO, AI Search, Google Merchant Center, product discovery and agentic automation.

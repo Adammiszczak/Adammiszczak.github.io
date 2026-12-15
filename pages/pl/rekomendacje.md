@@ -18,6 +18,30 @@ image:
 
 Poniższe rekomendacje opublikowali na LinkedIn współpracownicy i osoby z branży. Imiona i nazwiska autorów zostały pominięte. [Zobacz rekomendacje na LinkedIn](https://www.linkedin.com/in/adam-miszczak/details/recommendations/).
 
+## Praktyczna automatyzacja AI i procesów
+
+*4 grudnia 2026 r.*
+
+> Choć pracujemy w różnych obszarach biznesowych, mogłem skorzystać z rozległej wiedzy technicznej Adama i jego praktycznego podejścia do automatyzacji. Pomógł mi przejść od konfiguracji narzędzi po integracje usług chmurowych i API oraz uruchomienie automatyzacji opartych na AI i rozwiązań tradycyjnych.
+>
+> Kompetencje Adama wykraczają daleko poza SEO i GEO. Jego wiedzę z zakresu programowania, ewaluacji AI, agentów AI i zautomatyzowanych workflow uzupełnia dobre zrozumienie złożoności procesów biznesowych i operacyjnych. Szczególnie cenię jego umiejętność objaśniania złożonych zagadnień technicznych, proponowania skutecznych rozwiązań i dzielenia się wiedzą ze współpracownikami z różnych obszarów.
+
+## Skalowalna automatyzacja i myślenie systemowe
+
+*4 grudnia 2026 r.*
+
+> Adam wyróżnia się znajomością n8n, automatyzacji opartych na AI, integracji API i projektowania skalowalnych workflow. Rozumie złożone procesy techniczne i biznesowe, dostrzega potencjalne problemy i proponuje skuteczne rozwiązania. Dzieli się też wiedzą, pomagając współpracownikom diagnozować problemy, usprawniać istniejące workflow i rozwijać nowe pomysły na automatyzację.
+>
+> Jego wiedza techniczna, myślenie systemowe, inicjatywa i gotowość do wspierania innych są cenne w środowisku enterprise. Adam łączy SEO, GEO i automatyzację marketingu ze skalowalnością, sprawnością operacyjną i wartością biznesową.
+
+## Automatyzacja, która wspiera biznes
+
+*3 grudnia 2026 r.*
+
+> Współpraca z Adamem przy automatyzacji procesów z wykorzystaniem AI i inicjatywach marketingowych była dla mnie bardzo wartościowa. Potrafi zrozumieć wyzwania biznesowe i znaleźć praktyczne sposoby ich rozwiązania za pomocą technologii.
+>
+> Jego doświadczenie w pracy z agentami AI, n8n, integracjami API i zaawansowaną automatyzacją pomogło ograniczyć powtarzalną pracę ręczną i jednocześnie poprawić jakość wyników. Adam działa z inicjatywą, dzieli się wiedzą i potrafi w przystępny sposób wyjaśniać zagadnienia techniczne zespołom biznesowym. Wie, jak przekładać nowe technologie na praktyczne narzędzia dla biznesu.
+
 ## Merytoryczna informacja zwrotna o AI Search
 
 *27 listopada 2026 r.*
@@ -47,6 +71,30 @@ Poniższe rekomendacje opublikowali na LinkedIn współpracownicy i osoby z bran
 > Adam komunikuje się bardzo precyzyjnie. Jego wymagania są **jasne, dobrze uporządkowane i łatwe do wdrożenia**, co ogranicza niepotrzebne wymiany wiadomości.
 >
 > Polecam Adama zespołom szukającym stratega, lidera lub menedżera SEO i GEO.
+
+## Praktyczna automatyzacja AI i procesów
+
+*4 grudnia 2026 r.*
+
+> Choć pracujemy w różnych obszarach biznesowych, mogłem skorzystać z rozległej wiedzy technicznej Adama i jego praktycznego podejścia do automatyzacji. Pomógł mi przejść od konfiguracji narzędzi po integracje usług chmurowych i API oraz uruchomienie automatyzacji opartych na AI i rozwiązań tradycyjnych.
+>
+> Kompetencje Adama wykraczają daleko poza SEO i GEO. Jego wiedzę z zakresu programowania, ewaluacji AI, agentów AI i zautomatyzowanych workflow uzupełnia dobre zrozumienie złożoności procesów biznesowych i operacyjnych. Szczególnie cenię jego umiejętność objaśniania złożonych zagadnień technicznych, proponowania skutecznych rozwiązań i dzielenia się wiedzą ze współpracownikami z różnych obszarów.
+
+## Skalowalna automatyzacja i myślenie systemowe
+
+*4 grudnia 2026 r.*
+
+> Adam wyróżnia się znajomością n8n, automatyzacji opartych na AI, integracji API i projektowania skalowalnych workflow. Rozumie złożone procesy techniczne i biznesowe, dostrzega potencjalne problemy i proponuje skuteczne rozwiązania. Dzieli się też wiedzą, pomagając współpracownikom diagnozować problemy, usprawniać istniejące workflow i rozwijać nowe pomysły na automatyzację.
+>
+> Jego wiedza techniczna, myślenie systemowe, inicjatywa i gotowość do wspierania innych są cenne w środowisku enterprise. Adam łączy SEO, GEO i automatyzację marketingu ze skalowalnością, sprawnością operacyjną i wartością biznesową.
+
+## Automatyzacja, która wspiera biznes
+
+*3 grudnia 2026 r.*
+
+> Współpraca z Adamem przy automatyzacji procesów z wykorzystaniem AI i inicjatywach marketingowych była dla mnie bardzo wartościowa. Potrafi zrozumieć wyzwania biznesowe i znaleźć praktyczne sposoby ich rozwiązania za pomocą technologii.
+>
+> Jego doświadczenie w pracy z agentami AI, n8n, integracjami API i zaawansowaną automatyzacją pomogło ograniczyć powtarzalną pracę ręczną i jednocześnie poprawić jakość wyników. Adam działa z inicjatywą, dzieli się wiedzą i potrafi w przystępny sposób wyjaśniać zagadnienia techniczne zespołom biznesowym. Wie, jak przekładać nowe technologie na praktyczne narzędzia dla biznesu.
 
 ## Wiedza domenowa i zaangażowanie
 

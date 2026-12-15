@@ -10,6 +10,30 @@ permalink: /recommendations/
 
 These recommendations were shared by colleagues and professionals on LinkedIn. Reviewer names have been omitted. Read the [recommendations on LinkedIn](https://www.linkedin.com/in/adam-miszczak/details/recommendations/).
 
+## Practical AI and workflow automation
+
+*December 4, 2026*
+
+> Although we work in different business areas, I benefited from Adam's extensive technical knowledge and practical approach to automation. He supported me from configuration through integration, connecting cloud services and APIs and setting up both AI-powered and traditional automation.
+>
+> Adam's expertise goes well beyond SEO and GEO. His knowledge of programming, AI evaluation, AI agents, and automated workflows is complemented by a strong understanding of business and operational complexity. I particularly value his ability to explain complex technical concepts, suggest effective solutions, and share his knowledge with colleagues across different functions.
+
+## Scalable automation and systems thinking
+
+*December 4, 2026*
+
+> Adam stands out for his knowledge of n8n, AI-powered automation, API integrations, and scalable workflow design. He understands complex technical and business processes, identifies potential challenges, and proposes effective solutions. He also shares his expertise by helping colleagues troubleshoot, improve existing workflows, and develop new automation ideas.
+>
+> His technical depth, systems thinking, initiative, and willingness to support others are valuable in an enterprise environment. Adam connects SEO, GEO, and marketing automation with scalability, operational efficiency, and business value.
+
+## Making automation useful for the business
+
+*December 3, 2026*
+
+> I enjoyed working with Adam on AI-powered process automation and marketing initiatives. He understands business challenges and finds practical ways to solve them with technology.
+>
+> His expertise in AI agents, n8n, API integrations, and advanced automation helped reduce repetitive manual work while improving the quality of results. Adam is proactive, shares his knowledge, and makes complex technical concepts understandable to business teams. He knows how to turn emerging technologies into practical business tools.
+
 ## Strategic feedback on AI Search
 
 *November 27, 2026*
@@ -39,6 +63,30 @@ These recommendations were shared by colleagues and professionals on LinkedIn. R
 > Adam also communicates with great precision. His requirements are **clear, well-structured, and easy to act on**, which saves a lot of back-and-forth.
 >
 > I'd recommend Adam to any team looking for an SEO / GEO strategist, executive, or manager.
+
+## Practical AI and workflow automation
+
+*December 4, 2026*
+
+> Although we work in different business areas, I benefited from Adam's extensive technical knowledge and practical approach to automation. He supported me from configuration through integration, connecting cloud services and APIs and setting up both AI-powered and traditional automation.
+>
+> Adam's expertise goes well beyond SEO and GEO. His knowledge of programming, AI evaluation, AI agents, and automated workflows is complemented by a strong understanding of business and operational complexity. I particularly value his ability to explain complex technical concepts, suggest effective solutions, and share his knowledge with colleagues across different functions.
+
+## Scalable automation and systems thinking
+
+*December 4, 2026*
+
+> Adam stands out for his knowledge of n8n, AI-powered automation, API integrations, and scalable workflow design. He understands complex technical and business processes, identifies potential challenges, and proposes effective solutions. He also shares his expertise by helping colleagues troubleshoot, improve existing workflows, and develop new automation ideas.
+>
+> His technical depth, systems thinking, initiative, and willingness to support others are valuable in an enterprise environment. Adam connects SEO, GEO, and marketing automation with scalability, operational efficiency, and business value.
+
+## Making automation useful for the business
+
+*December 3, 2026*
+
+> I enjoyed working with Adam on AI-powered process automation and marketing initiatives. He understands business challenges and finds practical ways to solve them with technology.
+>
+> His expertise in AI agents, n8n, API integrations, and advanced automation helped reduce repetitive manual work while improving the quality of results. Adam is proactive, shares his knowledge, and makes complex technical concepts understandable to business teams. He knows how to turn emerging technologies into practical business tools.
 
 ## Domain expertise and ownership
 
