@@ -48,6 +48,13 @@ My operating approach connects strategy with hands-on execution:
 5. Drive implementation, then validate that the change works as intended.
 6. Measure the outcome, improve the approach and scale what proves useful.
 
+<aside class="home-service-invitation">
+  <p class="eyebrow">Work with me</p>
+  <h2>Need an independent view of a search or delivery challenge?</h2>
+  <p>I offer personally delivered audits and scoped advisory across enterprise SEO, GEO, AI Search and automation. Start with a clear diagnosis, then decide what your team needs next.</p>
+  <p><a class="text-link" href="{{ '/services/seo-geo-audits/' | relative_url }}">Explore SEO &amp; GEO audits <span aria-hidden="true">→</span></a> <span aria-hidden="true">·</span> <a class="text-link" href="{{ '/services/' | relative_url }}">View all services</a></p>
+</aside>
+
 ## Research and selected writing
 
 My articles and research examine enterprise search strategy, technical systems, AI evaluation and business implications. Examples include:

@@ -20,6 +20,7 @@ This repository contains the source code for Adam's bilingual professional websi
 
 - [Home](https://adammiszczak.github.io/)
 - [About Adam](https://adammiszczak.github.io/about-me/)
+- [Services](https://adammiszczak.github.io/services/)
 - [Professional recommendations](https://adammiszczak.github.io/recommendations/)
 - [Research and contributions](https://adammiszczak.github.io/research/)
 - [Articles](https://adammiszczak.github.io/articles/)
@@ -37,6 +38,7 @@ Selected writing:
 ## Repository structure
 
 - `pages/en/` and `pages/pl/`: English and Polish site pages with explicit public permalinks.
+- `pages/en/services/`: English-only static services pages using the shared service layout; add Polish routes only when complete translations are ready.
 - `_posts/`: current expert articles and the preserved history archive.
 - `_templates/article.md`: starting point for new expert-article front matter; automated-import checks are in `_scripts/validate_article_import.rb`.
 - `_layouts/`, `_includes/` and `_data/`: shared page layouts, interface components, navigation, localized copy and route mappings.

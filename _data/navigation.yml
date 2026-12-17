@@ -5,6 +5,8 @@ en:
       url: /
     - title: About
       url: /about-me/
+    - title: Services
+      url: /services/
     - title: Recommendations
       url: /recommendations/
     - title: Research

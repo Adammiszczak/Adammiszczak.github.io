@@ -2,6 +2,8 @@
 {% assign locale_key = page.lang | default: 'en' %}
 {% assign copy = site.data.site_copy[locale_key] %}
 {% assign navigation = site.data.navigation[locale_key] %}
+{% assign active_nav_url = page.url %}
+{% if page.url contains '/services/' %}{% assign active_nav_url = '/services/' %}{% endif %}
 {% assign translation_group = site.data.localized_pages[page.translation_key] %}
 {% assign routes = site.data.locale_routes[locale_key] %}
 <html lang="{{ locale_key }}">
@@ -58,7 +60,7 @@
         <nav id="site-navigation" aria-label="{{ navigation.aria_label }}" data-site-navigation>
           <ul class="site-nav">
             {% for item in navigation.items %}
-            <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a></li>
+            <li><a href="{{ item.url | relative_url }}"{% if active_nav_url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a></li>
             {% endfor %}
           </ul>
         </nav>

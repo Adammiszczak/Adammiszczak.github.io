@@ -1,0 +1,6 @@
+<article class="service-card{% if include.featured %} service-card-featured{% endif %}">
+  {% if include.label %}<p class="service-card-label">{{ include.label | escape }}</p>{% endif %}
+  <h3><a href="{{ include.url | relative_url }}">{{ include.title | escape }}</a></h3>
+  <p>{{ include.description | escape }}</p>
+  {% if include.output %}<p class="service-card-output"><strong>Typical output:</strong> {{ include.output | escape }}</p>{% endif %}
+</article>

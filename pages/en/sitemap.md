@@ -12,11 +12,22 @@ permalink: /sitemap/
 
 - [Home]({{ '/' | relative_url }})
 - [About Adam]({{ '/about-me/' | relative_url }})
+- [Services]({{ '/services/' | relative_url }})
 - [Recommendations]({{ '/recommendations/' | relative_url }})
 - [Articles]({{ '/articles/' | relative_url }})
 - [History archive]({{ '/history/' | relative_url }})
 - [LinkedIn](https://www.linkedin.com/in/adam-miszczak/)
 - [Substack](https://substack.com/@adammiszczak)
+
+## Services
+
+- [Enterprise SEO, GEO & Automation Consulting]({{ '/services/' | relative_url }})
+- [Enterprise SEO & GEO Audits]({{ '/services/seo-geo-audits/' | relative_url }})
+- [Enterprise & International SEO Consulting]({{ '/services/seo/' | relative_url }})
+- [GEO & AI Search Consulting]({{ '/services/geo-ai-search/' | relative_url }})
+- [Business & Marketing Automation]({{ '/services/automation/' | relative_url }})
+- [Local SEO, GEO & Google Business Profile Management]({{ '/services/local-seo-geo/' | relative_url }})
+- [Product Management for SEO & GEO]({{ '/services/seo-geo-product-management/' | relative_url }})
 
 ## Articles
 
