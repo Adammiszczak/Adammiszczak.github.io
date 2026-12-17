@@ -1,6 +1,7 @@
 ---
 layout: service
 permalink: /services/automation/
+translation_key: service_automation
 lang: en
 locale: en_US
 title: Business & Marketing Automation

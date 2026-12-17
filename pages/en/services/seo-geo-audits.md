@@ -1,6 +1,7 @@
 ---
 layout: service
 permalink: /services/seo-geo-audits/
+translation_key: service_audits
 lang: en
 locale: en_US
 title: Enterprise SEO & GEO Audits

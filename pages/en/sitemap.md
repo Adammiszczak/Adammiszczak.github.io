@@ -26,7 +26,7 @@ permalink: /sitemap/
 - [Enterprise & International SEO Consulting]({{ '/services/seo/' | relative_url }})
 - [GEO & AI Search Consulting]({{ '/services/geo-ai-search/' | relative_url }})
 - [Business & Marketing Automation]({{ '/services/automation/' | relative_url }})
-- [Local SEO, GEO & Google Business Profile Management]({{ '/services/local-seo-geo/' | relative_url }})
+- [Local SEO, GEO & Google Maps Profile Management]({{ '/services/local-seo-geo/' | relative_url }})
 - [Product Management for SEO & GEO]({{ '/services/seo-geo-product-management/' | relative_url }})
 
 ## Articles

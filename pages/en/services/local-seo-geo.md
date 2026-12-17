@@ -1,6 +1,7 @@
 ---
 layout: service
 permalink: /services/local-seo-geo/
+translation_key: service_local_seo_geo
 lang: en
 locale: en_US
 title: Local SEO & Google Business Profile Management

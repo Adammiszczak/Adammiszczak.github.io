@@ -1,6 +1,7 @@
 ---
 layout: service
 permalink: /services/seo/
+translation_key: service_seo
 lang: en
 locale: en_US
 title: Enterprise & International SEO Consulting

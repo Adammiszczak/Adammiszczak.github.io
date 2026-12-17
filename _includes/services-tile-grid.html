@@ -1,0 +1,8 @@
+{% assign service_hub = site.pages | where: "service_hub", true | where: "lang", page.lang | first %}
+{% if service_hub %}
+<div class="service-card-grid">
+{% for service in service_hub.services %}
+  {% include service-card-link.html title=service.title url=service.url label=service.label description=service.description output=service.output featured=service.featured %}
+{% endfor %}
+</div>
+{% endif %}

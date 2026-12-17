@@ -1,6 +1,7 @@
 ---
 layout: service
 permalink: /services/geo-ai-search/
+translation_key: service_geo_ai_search
 lang: en
 locale: en_US
 title: GEO & AI Search Consulting

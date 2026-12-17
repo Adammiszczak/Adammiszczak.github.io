@@ -1,6 +1,7 @@
 ---
 layout: service
 permalink: /services/seo-geo-product-management/
+translation_key: service_product_management
 lang: en
 locale: en_US
 title: Product Management for SEO & GEO

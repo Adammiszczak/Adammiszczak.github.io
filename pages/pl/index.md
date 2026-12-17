@@ -56,6 +56,12 @@ Korzystam z automatyzacji, API i ewaluacji AI, aby zwiększać niezawodność po
 5. Prowadzę prace wdrożeniowe, a następnie sprawdzam, czy zmiana działa zgodnie z założeniami.
 6. Mierzę efekty, ulepszam podejście i rozwijam to, co okazuje się przydatne.
 
+## Poznaj zakres usług
+
+Wybierz audyt albo wsparcie specjalistyczne odpowiadające obecnym priorytetom. Na stronie każdej usługi opisuję jej zakres i praktyczne rezultaty.
+
+{% include services-tile-grid.html %}
+
 ## Badania i wybrane artykuły
 
 W artykułach i badaniach analizuję strategię enterprise search, systemy techniczne, ewaluację AI i konsekwencje biznesowe. Przykłady:

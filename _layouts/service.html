@@ -2,13 +2,13 @@
 layout: default
 ---
 <div class="service-shell">
-  <nav class="service-breadcrumbs" aria-label="Breadcrumb">
+  <nav class="service-breadcrumbs" aria-label="{% if page.lang == 'pl' %}Okruszki nawigacyjne{% else %}Breadcrumb{% endif %}">
     <ol>
-      <li><a href="{{ '/' | relative_url }}">Home</a></li>
+      <li><a href="{% if page.lang == 'pl' %}{{ '/pl/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{% if page.lang == 'pl' %}Strona główna{% else %}Home{% endif %}</a></li>
       {% if page.service_hub %}
-      <li aria-current="page">Services</li>
+      <li aria-current="page">{% if page.lang == 'pl' %}Usługi{% else %}Services{% endif %}</li>
       {% else %}
-      <li><a href="{{ '/services/' | relative_url }}">Services</a></li>
+      <li><a href="{% if page.lang == 'pl' %}{{ '/pl/uslugi/' | relative_url }}{% else %}{{ '/services/' | relative_url }}{% endif %}">{% if page.lang == 'pl' %}Usługi{% else %}Services{% endif %}</a></li>
       <li aria-current="page">{{ page.h1 | escape }}</li>
       {% endif %}
     </ol>
@@ -34,34 +34,35 @@ layout: default
   </div>
 
   {% if page.related_services %}
-  <nav class="service-related" aria-label="Related services">
-    <h2>Related services</h2>
+  <nav class="service-related" aria-label="{% if page.lang == 'pl' %}Powiązane usługi{% else %}Related services{% endif %}">
+    <h2>{% if page.lang == 'pl' %}Powiązane usługi{% else %}Related services{% endif %}</h2>
     <ul>
       {% for service in page.related_services %}
       <li><a href="{{ service.url | relative_url }}">{{ service.label | escape }}</a></li>
       {% endfor %}
-      <li><a href="{{ '/services/' | relative_url }}">Browse all services</a></li>
+      <li><a href="{% if page.lang == 'pl' %}{{ '/pl/uslugi/' | relative_url }}{% else %}{{ '/services/' | relative_url }}{% endif %}">{% if page.lang == 'pl' %}Zobacz wszystkie usługi{% else %}Browse all services{% endif %}</a></li>
     </ul>
   </nav>
   {% endif %}
 
   <section id="contact" class="service-contact" aria-labelledby="service-contact-title">
-    <p class="eyebrow">Next step</p>
+    <p class="eyebrow">{% if page.lang == 'pl' %}Kolejny krok{% else %}Next step{% endif %}</p>
     <h2 id="service-contact-title">{{ page.cta_heading | escape }}</h2>
     <p>{{ page.cta_text | escape }}</p>
     <div class="service-hero-actions">
       {% if page.cta_path %}
       <a class="service-button service-button-primary" href="{{ page.cta_path | relative_url }}">{{ page.cta_label | escape }}</a>
-      <a class="service-button service-button-secondary" href="mailto:{{ site.email | uri_escape }}?subject={{ page.cta_subject | uri_escape }}&amp;body={{ page.cta_prompt | uri_escape }}">Email about another challenge</a>
+      <a class="service-button service-button-secondary" href="mailto:{{ site.email | uri_escape }}?subject={{ page.cta_subject | uri_escape }}&amp;body={{ page.cta_prompt | uri_escape }}">{% if page.lang == 'pl' %}Napisz o innym wyzwaniu{% else %}Email about another challenge{% endif %}</a>
       {% else %}
       <a class="service-button service-button-primary" href="mailto:{{ site.email | uri_escape }}?subject={{ page.cta_subject | uri_escape }}&amp;body={{ page.cta_prompt | uri_escape }}">{{ page.cta_label | escape }}</a>
-      <a class="service-button service-button-secondary" href="https://www.linkedin.com/in/adam-miszczak/">Connect on LinkedIn</a>
+      <a class="service-button service-button-secondary" href="https://www.linkedin.com/in/adam-miszczak/">{% if page.lang == 'pl' %}Skontaktuj się na LinkedIn{% else %}Connect on LinkedIn{% endif %}</a>
       {% endif %}
     </div>
-    <p class="service-contact-email">Or email <a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>. {% if page.cta_path %}<a href="https://www.linkedin.com/in/adam-miszczak/">Connect on LinkedIn</a> as another option for a general enquiry.{% else %}{{ page.cta_note | escape }}{% endif %}</p>
+    <p class="service-contact-email">{% if page.lang == 'pl' %}Możesz też napisać na adres{% else %}Or email{% endif %} <a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>. {% if page.cta_path %}<a href="https://www.linkedin.com/in/adam-miszczak/">{% if page.lang == 'pl' %}Skontaktuj się na LinkedIn{% else %}Connect on LinkedIn{% endif %}</a> {% if page.lang == 'pl' %}w sprawie ogólnego zapytania.{% else %}as another option for a general enquiry.{% endif %}{% else %}{{ page.cta_note | escape }}{% endif %}</p>
   </section>
 </div>
 
+{% if page.lang == 'pl' %}{% assign breadcrumb_home = 'Strona główna' %}{% assign breadcrumb_services = 'Usługi' %}{% assign breadcrumb_home_url = '/pl/' %}{% assign breadcrumb_services_url = '/pl/uslugi/' %}{% else %}{% assign breadcrumb_home = 'Home' %}{% assign breadcrumb_services = 'Services' %}{% assign breadcrumb_home_url = '/' %}{% assign breadcrumb_services_url = '/services/' %}{% endif %}
 {% if page.service_schema %}
 <script type="application/ld+json">
 {
@@ -74,7 +75,7 @@ layout: default
   "provider": {
     "@type": "Person",
     "name": "Adam Miszczak",
-    "url": "https://adammiszczak.github.io/about-me/"
+    "url": "{% if page.lang == 'pl' %}https://adammiszczak.github.io/pl/o-mnie/{% else %}https://adammiszczak.github.io/about-me/{% endif %}"
   }
 }
 </script>
@@ -85,8 +86,8 @@ layout: default
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
-    {"@type": "ListItem", "position": 2, "name": "Services", "item": {{ '/services/' | absolute_url | jsonify }} }{% unless page.service_hub %},
+    {"@type": "ListItem", "position": 1, "name": {{ breadcrumb_home | jsonify }}, "item": {{ breadcrumb_home_url | absolute_url | jsonify }}},
+    {"@type": "ListItem", "position": 2, "name": {{ breadcrumb_services | jsonify }}, "item": {{ breadcrumb_services_url | absolute_url | jsonify }} }{% unless page.service_hub %},
     {"@type": "ListItem", "position": 3, "name": {{ page.h1 | jsonify }}, "item": {{ page.url | absolute_url | jsonify }} }{% endunless %}
   ]
 }

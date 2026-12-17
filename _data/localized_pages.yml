@@ -22,6 +22,34 @@ history_archive:
   en: /history/
   pl: /pl/historia/
   x_default: /history/
+services_hub:
+  en: /services/
+  pl: /pl/uslugi/
+  x_default: /services/
+service_audits:
+  en: /services/seo-geo-audits/
+  pl: /pl/uslugi/audyty-seo-geo/
+  x_default: /services/seo-geo-audits/
+service_seo:
+  en: /services/seo/
+  pl: /pl/uslugi/seo-dla-duzych-i-miedzynarodowych-serwisow/
+  x_default: /services/seo/
+service_geo_ai_search:
+  en: /services/geo-ai-search/
+  pl: /pl/uslugi/geo-ai-search/
+  x_default: /services/geo-ai-search/
+service_automation:
+  en: /services/automation/
+  pl: /pl/uslugi/automatyzacja/
+  x_default: /services/automation/
+service_local_seo_geo:
+  en: /services/local-seo-geo/
+  pl: /pl/uslugi/lokalne-seo-geo-i-profile-w-mapach-google/
+  x_default: /services/local-seo-geo/
+service_product_management:
+  en: /services/seo-geo-product-management/
+  pl: /pl/uslugi/zarzadzanie-produktem-seo-geo/
+  x_default: /services/seo-geo-product-management/
 history_initial_post:
   en: /other/seo-initial-post
   pl: /pl/historia/pierwszy-wpis-seo

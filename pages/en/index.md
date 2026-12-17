@@ -55,6 +55,12 @@ My operating approach connects strategy with hands-on execution:
   <p><a class="text-link" href="{{ '/services/seo-geo-audits/' | relative_url }}">Explore SEO &amp; GEO audits <span aria-hidden="true">→</span></a> <span aria-hidden="true">·</span> <a class="text-link" href="{{ '/services/' | relative_url }}">View all services</a></p>
 </aside>
 
+## Explore services
+
+Choose a focused audit or the kind of specialist support that fits your current priorities. Each service page explains the scope and practical outputs.
+
+{% include services-tile-grid.html %}
+
 ## Research and selected writing
 
 My articles and research examine enterprise search strategy, technical systems, AI evaluation and business implications. Examples include:

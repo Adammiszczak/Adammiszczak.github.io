@@ -1,6 +1,7 @@
 ---
 layout: service
 permalink: /services/
+translation_key: services_hub
 lang: en
 locale: en_US
 title: Enterprise SEO, GEO & Automation Consulting

@@ -4,6 +4,7 @@
 {% assign navigation = site.data.navigation[locale_key] %}
 {% assign active_nav_url = page.url %}
 {% if page.url contains '/services/' %}{% assign active_nav_url = '/services/' %}{% endif %}
+{% if page.url contains '/pl/uslugi/' %}{% assign active_nav_url = '/pl/uslugi/' %}{% endif %}
 {% assign translation_group = site.data.localized_pages[page.translation_key] %}
 {% assign routes = site.data.locale_routes[locale_key] %}
 <html lang="{{ locale_key }}">
