@@ -26,7 +26,7 @@
 5. The article layout supplies one localized discussion call to action from `_includes/article-discussion.html`. Do not add a second copy of that call to action to the Markdown body.
 6. Build the site and run the localization checker. Inspect the generated pair, article JSON-LD, social metadata, image references, feeds, and both sitemaps before publishing.
 
-For English-to-Polish article work, use the quality stages in `AGENTS.md`: draft the complete translation first, then perform a standalone validation pass as a separate second step against the full English source. This validation checks completeness, factual and technical accuracy, idiomatic Polish, terminology, metadata, images, captions, links and synchronization before build verification.
+For English-to-Polish content work, use the quality stages in `AGENTS.md` and the [Polish editorial guide](polish-editorial-guide.md). The guide applies to service pages and cards, articles and imports, archive excerpts, shared UI and metadata. After drafting or revising Polish copy, first review the Polish on its own without the English page beside it; then compare it separately with the full English source for meaning, facts, scope and qualifications. A side-by-side English preview is not needed for the Polish-language review, but the English source remains the reference for checking the pair. For article translations, complete the standalone validation pass as a separate second step before build verification.
 
 ## On-page SEO and GEO
 

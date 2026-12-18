@@ -47,3 +47,4 @@ defaults:
 exclude:
   - testsite
   - logs_*
+  - AGENTS.md
