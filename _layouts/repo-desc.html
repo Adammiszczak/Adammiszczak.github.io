@@ -9,4 +9,5 @@ layout: default
     {% if page.technologies %}<p class="tag-list">{% for technology in page.technologies %}<span>{{ technology | escape }}</span>{% endfor %}</p>{% endif %}
   </header>
   <div class="prose">{{ content }}</div>
+  {% include article-services.html %}
 </article>

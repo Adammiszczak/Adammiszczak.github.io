@@ -102,3 +102,5 @@ Chętnie porozmawiam o strategii enterprise search, międzynarodowym e-commerce,
 {% include social-links.html %}
 
 [Skontaktuj się ze mną na LinkedIn](https://www.linkedin.com/in/adam-miszczak/)
+
+{% include article-services.html %}

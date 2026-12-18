@@ -121,3 +121,5 @@ These recommendations were shared by colleagues and professionals on LinkedIn. R
 ---
 
 [View or read more recommendations on LinkedIn](https://www.linkedin.com/in/adam-miszczak/details/recommendations/).
+
+{% include article-services.html %}

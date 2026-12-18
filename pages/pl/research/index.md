@@ -39,3 +39,5 @@ Badanie rekomendacji AI w 12 głównych kategoriach zakupowych w Polsce. Dodałe
 ## Jak korzystam z badań
 
 Szukam w nich danych, które pomagają zrozumieć, jak kupujący formułują potrzeby, jak systemy AI opisują sklepy i produkty oraz jakie informacje mogą wpływać na ich odkrywanie. Wyniki należy oceniać z uwzględnieniem próby, metody, kategorii produktów i ograniczeń. To podstawa do stawiania lepszych pytań i weryfikacji, a nie obietnica rankingów, cytowań ani efektów biznesowych.
+
+{% include article-services.html %}

@@ -1,0 +1,13 @@
+{% assign service_hub = site.pages | where: "service_hub", true | where: "lang", page.lang | first %}
+{% if service_hub %}
+<nav class="article-services" aria-labelledby="article-services-heading">
+  <h2 id="article-services-heading">{% if page.lang == 'pl' %}Usługi SEO, GEO i automatyzacji{% else %}SEO, GEO and automation services{% endif %}</h2>
+  <div class="service-card-grid">
+    {% for service in service_hub.services %}
+    <article class="service-card">
+      <h3><a href="{{ service.url | relative_url }}">{{ service.title | escape }}</a></h3>
+    </article>
+    {% endfor %}
+  </div>
+</nav>
+{% endif %}

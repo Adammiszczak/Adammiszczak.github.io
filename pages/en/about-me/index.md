@@ -97,3 +97,5 @@ I welcome conversations about enterprise search strategy, international e-commer
 {% include social-links.html %}
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/adam-miszczak/)
+
+{% include article-services.html %}

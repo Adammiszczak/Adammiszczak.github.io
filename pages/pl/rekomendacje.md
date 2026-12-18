@@ -129,3 +129,5 @@ Poniższe rekomendacje opublikowali na LinkedIn współpracownicy i osoby z bran
 ---
 
 [Zobacz pozostałe rekomendacje na LinkedIn](https://www.linkedin.com/in/adam-miszczak/details/recommendations/).
+
+{% include article-services.html %}

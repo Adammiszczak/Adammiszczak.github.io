@@ -7,4 +7,5 @@ layout: default
     {% if page.date %}<p class="post-meta">Published {{ page.date | date: "%B %-d, %Y" }} · Adam Miszczak</p>{% endif %}
   </header>
   <div class="prose">{{ content }}</div>
+  {% include article-services.html %}
 </article>

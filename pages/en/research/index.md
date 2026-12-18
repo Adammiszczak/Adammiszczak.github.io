@@ -39,3 +39,5 @@ A study of AI recommendations across 12 major shopping categories in Poland. I c
 ## How I use research
 
 I look for evidence that helps teams understand how shoppers express needs, how AI systems represent retailers and products, and which information may influence discovery. Results need to be read with their sample, method, product context and limitations in mind. They are a basis for better questions and validation, not a promise of rankings, citations or commercial outcomes.
+
+{% include article-services.html %}
