@@ -16,11 +16,6 @@ credibility: Workflow w n8n i przez API · AI oraz automatyzacja regułowa · Ew
 service_schema: true
 service_name: Automatyzacja procesów biznesowych i marketingu
 service_type: Doradztwo i wdrażanie automatyzacji procesów biznesowych, marketingowych i workflow
-related_services:
-  - label: GEO i AI Search
-    url: /pl/uslugi/geo-ai-search/
-  - label: Zarządzanie inicjatywami SEO i GEO
-    url: /pl/uslugi/zarzadzanie-produktem-seo-geo/
 cta_heading: Porozmawiajmy o procesie, który chcesz usprawnić
 cta_text: Opisz obecne zadanie, używane narzędzia i oczekiwany efekt. Krótki zarys wystarczy, by omówić dopasowanie i zakres.
 cta_label: Napisz o projekcie automatyzacji

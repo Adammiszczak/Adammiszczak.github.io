@@ -16,11 +16,6 @@ credibility: Doświadczenie w obsłudze 5000 profili jednej firmy · API i opera
 service_schema: true
 service_name: Lokalne SEO, GEO i profile firm w Mapach Google
 service_type: Lokalne SEO oraz obsługa profili firm w Google
-related_services:
-  - label: SEO dla dużych i międzynarodowych serwisów e-commerce
-    url: /pl/uslugi/seo-dla-duzych-i-miedzynarodowych-serwisow/
-  - label: Audyty SEO i GEO
-    url: /pl/uslugi/audyty-seo-geo/
 cta_heading: Porozmawiajmy o lokalizacjach i profilach
 cta_text: Podaj publiczne linki do profili, przybliżoną liczbę lokalizacji i główny problem do rozwiązania. To wystarczy, by omówić kwalifikację, dostęp i praktyczny zakres współpracy.
 cta_label: Napisz o lokalnym SEO

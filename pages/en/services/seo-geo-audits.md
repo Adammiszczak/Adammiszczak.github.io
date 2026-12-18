@@ -16,11 +16,6 @@ credibility: SEO since 2018 · International marketplace focus · Technical and 
 service_schema: true
 service_name: Enterprise SEO & GEO Audits
 service_type: Independent SEO and GEO diagnostic assessment
-related_services:
-  - label: Enterprise SEO consulting
-    url: /services/seo/
-  - label: GEO & AI Search consulting
-    url: /services/geo-ai-search/
 cta_heading: Discuss your audit scope
 cta_text: Share the website, target markets and decision the audit should support. I will use that context to discuss a suitable scope and commercial terms before any work begins.
 cta_label: Email about an audit scope

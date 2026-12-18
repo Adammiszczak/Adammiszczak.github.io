@@ -16,11 +16,6 @@ credibility: SEO od 2018 roku · Międzynarodowe marketplace'y · Kontekst techn
 service_schema: true
 service_name: Audyty enterprise SEO i GEO
 service_type: Niezależna diagnostyka SEO i GEO
-related_services:
-  - label: SEO dla dużych i międzynarodowych serwisów e-commerce
-    url: /pl/uslugi/seo-dla-duzych-i-miedzynarodowych-serwisow/
-  - label: GEO i AI Search
-    url: /pl/uslugi/geo-ai-search/
 cta_heading: Ustalmy zakres audytu
 cta_text: Podaj adres serwisu, rynki docelowe i decyzję, którą ma wesprzeć audyt. Na tej podstawie omówimy odpowiedni zakres i warunki współpracy przed rozpoczęciem prac.
 cta_label: Napisz o zakresie audytu

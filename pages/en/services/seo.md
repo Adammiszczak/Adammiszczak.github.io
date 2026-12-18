@@ -16,11 +16,6 @@ credibility: SEO since 2018 · International e-commerce and marketplace focus ·
 service_schema: true
 service_name: Enterprise & International SEO Consulting
 service_type: Enterprise SEO strategy and implementation advisory
-related_services:
-  - label: SEO & GEO audits
-    url: /services/seo-geo-audits/
-  - label: Product Management for SEO & GEO
-    url: /services/seo-geo-product-management/
 cta_heading: Discuss your SEO priorities
 cta_text: Share your website, target markets and the main constraint affecting organic discovery. A short description is enough to start discussing scope and the teams involved.
 cta_label: Email about SEO priorities

@@ -16,11 +16,6 @@ credibility: Podstawy enterprise SEO · Analiza i ocena AI Search · Pomiar wykr
 service_schema: true
 service_name: Doradztwo GEO i AI Search
 service_type: Doradztwo w zakresie Generative Engine Optimisation i AI Search
-related_services:
-  - label: Audyty SEO i GEO
-    url: /pl/uslugi/audyty-seo-geo/
-  - label: Automatyzacja procesów i marketingu
-    url: /pl/uslugi/automatyzacja/
 cta_heading: Porozmawiajmy o priorytetach AI Search
 cta_text: Napisz, jakie decyzje klientów, marki lub produkty są ważne, na których rynkach działasz i co do tej pory zaobserwował zespół. Możemy zaplanować konkretną ocenę przed rozmową o szerszym programie.
 cta_label: Napisz o priorytetach AI Search

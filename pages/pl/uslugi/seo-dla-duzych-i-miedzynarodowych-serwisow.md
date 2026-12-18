@@ -16,11 +16,6 @@ credibility: SEO od 2018 roku · Międzynarodowy e-commerce i marketplace'y · W
 service_schema: true
 service_name: SEO dla dużych i międzynarodowych serwisów e-commerce
 service_type: Strategia SEO dla dużych serwisów i doradztwo wdrożeniowe
-related_services:
-  - label: Audyty SEO i GEO
-    url: /pl/uslugi/audyty-seo-geo/
-  - label: Zarządzanie inicjatywami SEO i GEO
-    url: /pl/uslugi/zarzadzanie-produktem-seo-geo/
 cta_heading: Porozmawiajmy o priorytetach SEO
 cta_text: Podaj adres serwisu, rynki docelowe i główne ograniczenie widoczności organicznej. Krótki opis wystarczy, by zacząć rozmowę o zakresie i zaangażowanych zespołach.
 cta_label: Napisz o priorytetach SEO

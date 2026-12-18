@@ -16,11 +16,6 @@ credibility: Experience managing 5,000 profiles for one company · Google Maps A
 service_schema: true
 service_name: Local SEO, GEO & Google Maps Profile Management
 service_type: Local SEO and Google Business Profile support
-related_services:
-  - label: Enterprise SEO consulting
-    url: /services/seo/
-  - label: SEO & GEO audits
-    url: /services/seo-geo-audits/
 cta_heading: Discuss your locations and profiles
 cta_text: Share public profile links, the approximate number of locations and the main issue you want to address. This is enough to discuss eligibility, access and a practical scope.
 cta_label: Email about local SEO support

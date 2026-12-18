@@ -16,11 +16,6 @@ credibility: Ocena potencjału · Koordynacja między zespołami · Od wymagań 
 service_schema: true
 service_name: Zarządzanie inicjatywami SEO i GEO
 service_type: Wsparcie zarządzania produktowego i realizacji inicjatyw SEO oraz GEO
-related_services:
-  - label: Audyty SEO i GEO
-    url: /pl/uslugi/audyty-seo-geo/
-  - label: SEO dla dużych i międzynarodowych serwisów e-commerce
-    url: /pl/uslugi/seo-dla-duzych-i-miedzynarodowych-serwisow/
 cta_heading: Porozmawiajmy o roadmapie
 cta_text: Napisz, która inicjatywa utknęła, jakie zespoły są zaangażowane i jaka decyzja jest teraz potrzebna. Omówimy, czy pomoże przegląd, warsztat czy ograniczone wsparcie realizacji.
 cta_label: Napisz o roadmapie

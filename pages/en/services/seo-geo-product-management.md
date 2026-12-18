@@ -16,11 +16,6 @@ credibility: Opportunity framing · Cross-functional coordination · Requirement
 service_schema: true
 service_name: Product Management for SEO & GEO
 service_type: SEO and GEO product management and delivery advisory
-related_services:
-  - label: SEO & GEO audits
-    url: /services/seo-geo-audits/
-  - label: Enterprise SEO consulting
-    url: /services/seo/
 cta_heading: Discuss your roadmap
 cta_text: Tell me which initiative is stalled, which teams are involved and what decision is needed next. We can discuss whether a focused review, workshop or bounded delivery engagement would help.
 cta_label: Email about your roadmap

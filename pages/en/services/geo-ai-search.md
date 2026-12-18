@@ -16,11 +16,6 @@ credibility: Enterprise SEO foundations · AI Search research and evaluation · 
 service_schema: true
 service_name: GEO & AI Search Consulting
 service_type: Generative Engine Optimisation and AI Search advisory
-related_services:
-  - label: SEO & GEO audits
-    url: /services/seo-geo-audits/
-  - label: Business & marketing automation
-    url: /services/automation/
 cta_heading: Discuss your AI Search priorities
 cta_text: Tell me which customer decisions, brands or products matter, which markets you serve and what your team has observed so far. We can define a focused evaluation before discussing any broader programme.
 cta_label: Email about AI Search priorities

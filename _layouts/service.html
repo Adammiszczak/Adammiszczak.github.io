@@ -33,17 +33,20 @@ layout: default
     {{ content }}
   </div>
 
-  {% if page.related_services %}
+  {% unless page.service_hub %}
+  {% assign localized_services = site.pages | where: "layout", "service" | where: "lang", page.lang | where_exp: "service", "service.service_hub != true" | sort_natural: "service_name" %}
   <nav class="service-related" aria-label="{% if page.lang == 'pl' %}Powiązane usługi{% else %}Related services{% endif %}">
     <h2>{% if page.lang == 'pl' %}Powiązane usługi{% else %}Related services{% endif %}</h2>
     <ul>
-      {% for service in page.related_services %}
-      <li><a href="{{ service.url | relative_url }}">{{ service.label | escape }}</a></li>
+      {% for service in localized_services %}
+      {% unless service.url == page.url %}
+      <li><a href="{{ service.url | relative_url }}">{{ service.service_name | escape }}</a></li>
+      {% endunless %}
       {% endfor %}
       <li><a href="{% if page.lang == 'pl' %}{{ '/pl/uslugi/' | relative_url }}{% else %}{{ '/services/' | relative_url }}{% endif %}">{% if page.lang == 'pl' %}Zobacz wszystkie usługi{% else %}Browse all services{% endif %}</a></li>
     </ul>
   </nav>
-  {% endif %}
+  {% endunless %}
 
   <section id="contact" class="service-contact" aria-labelledby="service-contact-title">
     <p class="eyebrow">{% if page.lang == 'pl' %}Kolejny krok{% else %}Next step{% endif %}</p>

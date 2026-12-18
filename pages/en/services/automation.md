@@ -16,11 +16,6 @@ credibility: n8n and API-based workflows · AI and deterministic automation · E
 service_schema: true
 service_name: Business & Marketing Automation
 service_type: Business process, marketing and workflow automation advisory and implementation
-related_services:
-  - label: GEO & AI Search consulting
-    url: /services/geo-ai-search/
-  - label: Product Management for SEO & GEO
-    url: /services/seo-geo-product-management/
 cta_heading: Discuss a process you want to improve
 cta_text: Describe the current task, the tools involved and what a better process should achieve. A short overview is enough to discuss fit and scope.
 cta_label: Email about an automation project
