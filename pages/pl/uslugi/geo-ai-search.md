@@ -39,7 +39,7 @@ Punktem wyjścia są potrzeby klientów i sposób, w jaki istotne informacje są
 
 <div class="service-card-grid">
   <article class="service-card"><h3>Gdzie pojawia się marka?</h3><p>Przy jakich potrzebach klientów i kontekstach rynkowych firma jest wymieniana lub rekomendowana, a gdzie jej brakuje?</p></article>
-  <article class="service-card"><h3>Czy informacje są poprawne?</h3><p>Czy odpowiedzi prawidłowo opisują firmę, produkty, dostępność i zgodność z potrzebami w badanych scenariuszach?</p></article>
+  <article class="service-card"><h3>Czy informacje są poprawne?</h3><p>Czy odpowiedzi prawidłowo opisują firmę, produkty, ich dostępność i kompatybilność w badanych scenariuszach?</p></article>
   <article class="service-card"><h3>Jakie źródła wspierają odpowiedzi?</h3><p>Czy widać cytowane źródła i czy zawierają one trafne, spójne informacje?</p></article>
   <article class="service-card"><h3>Co warto przetestować?</h3><p>Jakie zmiany w treściach, danych produktowych lub dostępności informacji mogą pomóc i dają się zweryfikować?</p></article>
 </div>
@@ -64,11 +64,11 @@ Pytania o produkty pokazują, czy dane są wystarczająco dobre. Porównuję inf
 
 <div class="service-compact-grid">
   <section class="service-compact-block"><h3>Dobór i porównanie</h3><p>Ocena, czy kluczowe cechy produktów są kompletne i przydatne w porównaniach, które klienci muszą przeprowadzić.</p></section>
-  <section class="service-compact-block"><h3>Warianty i kompatybilność</h3><p>Sprawdzenie spójności informacji o rozmiarze, modelu, dopasowaniu i kompatybilności, by ograniczyć niejednoznaczność obserwowanych odpowiedzi.</p></section>
-  <section class="service-compact-block"><h3>Spójność katalogu i feedu</h3><p>Porównanie widocznych informacji o produkcie z danymi strukturalnymi i Google Merchant Center w uzgodnionym zakresie.</p></section>
+  <section class="service-compact-block"><h3>Warianty i kompatybilność</h3><p>Sprawdzam spójność informacji o rozmiarze, modelu i kompatybilności produktów, by ograniczyć niejednoznaczność obserwowanych odpowiedzi.</p></section>
+  <section class="service-compact-block"><h3>Spójność katalogu i feedu</h3><p>Porównuję widoczne informacje o produkcie z danymi strukturalnymi i Google Merchant Center, jeśli pozwalają na to uzgodniony zakres i dostęp.</p></section>
 </div>
 
-Dokumentacja Google o [danych produktowych](https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google) wyjaśnia rolę feedów i danych strukturalnych w usługach Google. Nie opisuje, jak korzystają z nich inne narzędzia AI; gotowość na zadania agentów ocenia się osobno.
+Dokumentacja Google o [danych produktowych](https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google) wyjaśnia rolę feedów i danych strukturalnych w usługach Google. Nie opisuje, jak korzystają z nich inne narzędzia AI. Osobno możemy ocenić, czy agent AI poradzi sobie z zadaniem wymagającym kilku kroków.
 
 ## Rezultaty współpracy
 
@@ -87,11 +87,12 @@ Obserwacje widoczności opisują próbę odpowiedzi. Ruch z poleceń i konwersje
   <table class="service-table">
     <thead><tr><th>Sygnał</th><th>Co może wskazywać</th><th>Czego sam nie dowodzi</th></tr></thead>
     <tbody>
-      <tr><td>Wzmianka o marce</td><td>Czy marka pojawiła się w badanej odpowiedzi.</td><td>Że wielu klientów ją zobaczyło albo że wzmianka spowodowała popyt.</td></tr>
-      <tr><td>Cytowane źródło</td><td>Jaki link pokazano w danej obserwacji.</td><td>Że to źródło spowodowało rekomendację lub wynik biznesowy.</td></tr>
-      <tr><td>Trafność rekomendacji</td><td>Czy wybrane informacje o firmie lub produkcie zgadzają się z uzgodnionymi faktami.</td><td>Że każda odpowiedź, model, rynek lub przyszły wynik będzie poprawny.</td></tr>
-      <tr><td>Ruch z polecenia</td><td>Wizyty przypisane dostawcy lub doświadczeniu polecającemu w dostępnej analityce.</td><td>Że da się zidentyfikować wszystkie wizyty lub że są przyrostowe.</td></tr>
-      <tr><td>Zaobserwowana konwersja</td><td>Działania powiązane z mierzonymi sesjami lub kampaniami według wybranego modelu atrybucji.</td><td>Efektu przyrostowego bez odpowiedniego porównania lub eksperymentu.</td></tr>
+      <tr><td>Wzmianka o marce</td><td>Czy marka pojawiła się w badanej odpowiedzi.</td><td>Że wielu klientów ją zobaczyło albo że wzmianka zwiększyła popyt.</td></tr>
+      <tr><td>Źródło</td><td>Na jakie źródło odpowiedź wskazała lub do jakiego linku prowadziła.</td><td>Że wskazane źródło spowodowało rekomendację lub wynik biznesowy.</td></tr>
+      <tr><td>Rekomendacja</td><td>Czy system polecił firmę lub produkt i czy opis zgadzał się z uzgodnionymi faktami.</td><td>Że każda odpowiedź, model, rynek lub przyszły wynik będzie równie trafny.</td></tr>
+      <tr><td>Wizyta z polecenia</td><td>Wizyty przypisane dostawcy lub funkcji AI w dostępnej analityce.</td><td>Że da się zidentyfikować wszystkie takie wizyty albo że są przyrostowe.</td></tr>
+      <tr><td>Konwersja</td><td>Działania powiązane z mierzonymi sesjami lub kampaniami według wybranego modelu atrybucji.</td><td>Efektu przyrostowego bez odpowiedniego porównania lub eksperymentu.</td></tr>
+      <tr><td>Efekt przyrostowy</td><td>Różnicę względem odpowiedniego scenariusza porównawczego w dobrze zaprojektowanym eksperymencie.</td><td>Że sam wzrost widoczności, cytowanie albo konwersja przypisana według modelu atrybucji dowodzą przyrostu.</td></tr>
     </tbody>
   </table>
 </div>
@@ -107,6 +108,6 @@ Obserwacje widoczności opisują próbę odpowiedzi. Ruch z poleceń i konwersje
 
 ## Powiązane materiały
 
-- [Jak mierzyć efekty GEO poza monitorowaniem promptów]({{ '/pl/artykuly/jak-mierzyc-wyniki-geo-poza-monitorowaniem-promptow' | relative_url }})
-- [Obserwowalność botów AI: więcej niż monitorowanie promptów]({{ '/pl/artykuly/obserwowalnosc-botow-ai-wiecej-niz-monitorowanie-promptow' | relative_url }})
-- [SEO w e-commerce staje się problemem danych produktowych]({{ '/pl/artykuly/seo-e-commerce-problem-danych-produktowych' | relative_url }})
+- [Jak mierzyć wyniki GEO poza monitorowaniem promptów]({{ '/pl/artykuly/jak-mierzyc-wyniki-geo-poza-monitorowaniem-promptow' | relative_url }})
+- [Więcej niż monitorowanie promptów: dlaczego obserwowalność botów AI ma znaczenie dla SEO i GEO]({{ '/pl/artykuly/obserwowalnosc-botow-ai-wiecej-niz-monitorowanie-promptow' | relative_url }})
+- [SEO e-commerce coraz bardziej zależy od jakości danych produktowych]({{ '/pl/artykuly/seo-e-commerce-problem-danych-produktowych' | relative_url }})
