@@ -1,15 +1,9 @@
 {% assign gallery_locale = include.locale | default: page.lang | default: 'en' %}
-{% if gallery_locale == 'pl' %}
-  {% assign gallery_label = 'Galeria zdjęć z gali Positive Spark' %}
-  {% assign previous_label = 'Poprzednie zdjęcie' %}
-  {% assign next_label = 'Następne zdjęcie' %}
-  {% assign slide_word = 'Zdjęcie' %}
-{% else %}
-  {% assign gallery_label = 'Photos from the Positive Spark awards' %}
-  {% assign previous_label = 'Previous photo' %}
-  {% assign next_label = 'Next photo' %}
-  {% assign slide_word = 'Photo' %}
-{% endif %}
+{% if gallery_locale == 'pl' %}{% assign default_gallery_label = 'Galeria zdjęć z gali Positive Spark' %}{% assign default_previous_label = 'Poprzednie zdjęcie' %}{% assign default_next_label = 'Następne zdjęcie' %}{% assign default_slide_word = 'Zdjęcie' %}{% else %}{% assign default_gallery_label = 'Photos from the Positive Spark awards' %}{% assign default_previous_label = 'Previous photo' %}{% assign default_next_label = 'Next photo' %}{% assign default_slide_word = 'Photo' %}{% endif %}
+{% assign gallery_label = include.label | default: default_gallery_label %}
+{% assign previous_label = include.previous_label | default: default_previous_label %}
+{% assign next_label = include.next_label | default: default_next_label %}
+{% assign slide_word = include.slide_word | default: default_slide_word %}
 <section class="article-gallery" data-article-gallery aria-label="{{ gallery_label | escape }}">
   <div class="article-gallery-slides">
     {% for item in include.images %}
