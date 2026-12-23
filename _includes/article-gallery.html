@@ -1,14 +1,45 @@
 {% assign gallery_locale = include.locale | default: page.lang | default: 'en' %}
-{% if gallery_locale == 'pl' %}{% assign default_gallery_label = 'Galeria zdjęć z gali Positive Spark' %}{% assign default_previous_label = 'Poprzednie zdjęcie' %}{% assign default_next_label = 'Następne zdjęcie' %}{% assign default_slide_word = 'Zdjęcie' %}{% else %}{% assign default_gallery_label = 'Photos from the Positive Spark awards' %}{% assign default_previous_label = 'Previous photo' %}{% assign default_next_label = 'Next photo' %}{% assign default_slide_word = 'Photo' %}{% endif %}
+{% if gallery_locale == 'pl' %}
+  {% assign default_gallery_label = 'Galeria zdjęć' %}
+  {% assign default_previous_label = 'Poprzednie zdjęcie' %}
+  {% assign default_next_label = 'Następne zdjęcie' %}
+  {% assign default_slide_word = 'Zdjęcie' %}
+  {% assign default_open_label = 'Otwórz pełny obraz' %}
+  {% assign default_dialog_label = 'Podgląd obrazu w pełnym rozmiarze' %}
+  {% assign default_close_label = 'Zamknij podgląd' %}
+  {% assign default_zoom_in_label = 'Powiększ obraz' %}
+  {% assign default_zoom_out_label = 'Dopasuj obraz do ekranu' %}
+  {% assign default_view_hint = 'Otwórz pełny obraz' %}
+{% else %}
+  {% assign default_gallery_label = 'Image gallery' %}
+  {% assign default_previous_label = 'Previous image' %}
+  {% assign default_next_label = 'Next image' %}
+  {% assign default_slide_word = 'Image' %}
+  {% assign default_open_label = 'Open full image' %}
+  {% assign default_dialog_label = 'Full-size image viewer' %}
+  {% assign default_close_label = 'Close image viewer' %}
+  {% assign default_zoom_in_label = 'Zoom in' %}
+  {% assign default_zoom_out_label = 'Fit image to screen' %}
+  {% assign default_view_hint = 'View full image' %}
+{% endif %}
 {% assign gallery_label = include.label | default: default_gallery_label %}
 {% assign previous_label = include.previous_label | default: default_previous_label %}
 {% assign next_label = include.next_label | default: default_next_label %}
 {% assign slide_word = include.slide_word | default: default_slide_word %}
+{% assign open_label = include.open_label | default: default_open_label %}
+{% assign dialog_label = include.dialog_label | default: default_dialog_label %}
+{% assign close_label = include.close_label | default: default_close_label %}
+{% assign zoom_in_label = include.zoom_in_label | default: default_zoom_in_label %}
+{% assign zoom_out_label = include.zoom_out_label | default: default_zoom_out_label %}
+{% assign view_hint = include.view_hint | default: default_view_hint %}
 <section class="article-gallery" data-article-gallery aria-label="{{ gallery_label | escape }}">
   <div class="article-gallery-slides">
     {% for item in include.images %}
       <figure class="article-gallery-slide" data-gallery-slide{% if forloop.first %} data-active="true"{% endif %}>
-        <img src="{{ item.path | relative_url }}" alt="{{ item.alt | escape }}" loading="lazy">
+        <button type="button" class="article-gallery-image-button" data-gallery-open aria-label="{{ open_label | escape }}: {{ item.alt | escape }}" aria-haspopup="dialog">
+          <img src="{{ item.path | relative_url }}" alt="{{ item.alt | escape }}" loading="lazy">
+          <span class="article-gallery-view-hint" aria-hidden="true">{{ view_hint | escape }}</span>
+        </button>
         {% if item.caption %}<figcaption>{{ item.caption | escape }}</figcaption>{% endif %}
       </figure>
     {% endfor %}
@@ -16,8 +47,28 @@
   {% if include.images.size > 1 %}
     <div class="article-gallery-controls" hidden>
       <button type="button" data-gallery-previous aria-label="{{ previous_label }}">‹</button>
-      <p data-gallery-status aria-live="polite" aria-atomic="true">{{ slide_word }} 1 / {{ include.images.size }}</p>
+      <p data-gallery-status data-slide-word="{{ slide_word | escape }}" aria-live="polite" aria-atomic="true">{{ slide_word }} 1 / {{ include.images.size }}</p>
       <button type="button" data-gallery-next aria-label="{{ next_label }}">›</button>
     </div>
   {% endif %}
+  <dialog class="article-gallery-dialog" data-gallery-dialog aria-label="{{ dialog_label | escape }}">
+    <div class="article-gallery-dialog-content">
+      <div class="article-gallery-dialog-toolbar">
+        <p data-gallery-dialog-status aria-live="polite" aria-atomic="true"></p>
+        <div class="article-gallery-dialog-actions">
+          <button type="button" data-gallery-zoom data-zoom-in-label="{{ zoom_in_label | escape }}" data-zoom-out-label="{{ zoom_out_label | escape }}" aria-label="{{ zoom_in_label | escape }}" title="{{ zoom_in_label | escape }}" aria-pressed="false">+</button>
+          <button type="button" data-gallery-close aria-label="{{ close_label | escape }}" title="{{ close_label | escape }}">×</button>
+        </div>
+      </div>
+      <div class="article-gallery-dialog-stage" data-gallery-stage tabindex="0" aria-label="{{ dialog_label | escape }}">
+        <img data-gallery-dialog-image alt="">
+      </div>
+      {% if include.images.size > 1 %}
+        <div class="article-gallery-dialog-navigation">
+          <button type="button" data-gallery-dialog-previous aria-label="{{ previous_label | escape }}">‹</button>
+          <button type="button" data-gallery-dialog-next aria-label="{{ next_label | escape }}">›</button>
+        </div>
+      {% endif %}
+    </div>
+  </dialog>
 </section>
